@@ -1,0 +1,96 @@
+# ModularFuture - Modular Housing Platform
+
+## Overview
+
+ModularFuture is a modern full-stack web application for showcasing and managing modular homes. The platform serves as a digital storefront for a modular housing company, featuring home galleries, contact forms, newsletter subscriptions, and appointment scheduling. Built with a React frontend and Express backend, the application emphasizes user experience with modern UI components and smooth animations.
+
+## System Architecture
+
+The application follows a monorepo structure with clear separation between client and server code:
+
+- **Frontend**: React-based single-page application with TypeScript
+- **Backend**: Express.js REST API server with TypeScript
+- **Database**: PostgreSQL with Drizzle ORM for data persistence
+- **Build System**: Vite for frontend bundling and development
+- **Styling**: Tailwind CSS with shadcn/ui component library
+- **Deployment**: Configured for Replit with autoscale deployment
+
+## Key Components
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript
+- **Routing**: Wouter for client-side routing
+- **State Management**: TanStack Query for server state management
+- **UI Library**: shadcn/ui components built on Radix UI primitives
+- **Styling**: Tailwind CSS with custom design tokens
+- **Animations**: Framer Motion for smooth transitions and interactions
+- **Forms**: React Hook Form with Zod validation
+
+### Backend Architecture
+- **Framework**: Express.js with TypeScript
+- **Database ORM**: Drizzle with PostgreSQL dialect
+- **Validation**: Zod schemas shared between client and server
+- **Storage**: Dual implementation (memory and database) with interface abstraction
+- **Development**: Hot reload with Vite integration in development mode
+
+### Database Schema
+The application manages four main entities:
+- **Users**: Authentication system (prepared but not fully implemented)
+- **Contacts**: Lead capture from contact forms
+- **Newsletter Subscriptions**: Email list management
+- **Appointments**: Scheduling system for home consultations
+
+## Data Flow
+
+1. **Client Requests**: React components make API calls using TanStack Query
+2. **API Layer**: Express routes handle validation and business logic
+3. **Data Layer**: Drizzle ORM manages database interactions
+4. **Response**: JSON data flows back through the same layers
+5. **UI Updates**: TanStack Query automatically updates UI state
+
+The application uses optimistic updates and automatic cache invalidation for a responsive user experience.
+
+## External Dependencies
+
+### Core Dependencies
+- **@neondatabase/serverless**: PostgreSQL connection for Neon database
+- **drizzle-orm**: Type-safe database ORM
+- **@tanstack/react-query**: Server state management
+- **framer-motion**: Animation library
+- **wouter**: Lightweight React router
+
+### UI Dependencies
+- **@radix-ui/**: Accessible component primitives
+- **tailwindcss**: Utility-first CSS framework
+- **class-variance-authority**: Component variant management
+- **react-hook-form**: Form state management
+
+### Development Dependencies
+- **vite**: Build tool and development server
+- **typescript**: Type checking
+- **tsx**: TypeScript execution for server
+
+## Deployment Strategy
+
+The application is configured for deployment on Replit with the following setup:
+
+- **Environment**: Node.js 20 with PostgreSQL 16
+- **Development**: `npm run dev` starts both client and server with hot reload
+- **Production Build**: Vite builds client assets, esbuild bundles server
+- **Deployment**: Autoscale deployment target with automatic builds
+- **Port Configuration**: Server runs on port 5000, exposed as port 80
+
+The deployment uses a parallel workflow system where the development server handles both API routes and serves the Vite development build in development mode, while production serves static assets and API from the built application.
+
+## Changelog
+
+```
+Changelog:
+- June 18, 2025. Initial setup
+```
+
+## User Preferences
+
+```
+Preferred communication style: Simple, everyday language.
+```
