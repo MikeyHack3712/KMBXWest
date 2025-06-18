@@ -30,8 +30,8 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          The Future of Living<br/>
-          <span className="text-gradient">is Modular</span>
+          Fast Builds.<br/>
+          <span className="text-gradient">Forever Homes.</span>
         </motion.h1>
         
         <motion.p 
