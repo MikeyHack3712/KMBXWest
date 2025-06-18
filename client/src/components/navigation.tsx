@@ -13,9 +13,13 @@ const Navigation = () => {
   const navItems = [
     { href: '/', label: 'Home' },
     { href: '/why-modular', label: 'Why Modular' },
-    { href: '/gallery', label: 'Our Homes' },
+    { href: '/homes', label: 'Our Homes' },
+    { href: '/gallery', label: 'Gallery' },
     { href: '/about', label: 'About' },
+    { href: '/schedule-tour', label: 'Schedule Tour' },
+    { href: '/testimonials', label: 'Reviews' },
     { href: '/contact', label: 'Contact' },
+    { href: '/blog', label: 'Blog' },
   ];
 
   const isScrolled = scrollPosition > 50;
