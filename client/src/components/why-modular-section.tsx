@@ -8,7 +8,7 @@ const WhyModularSection = () => {
       icon: Zap,
       title: 'Lightning Fast Construction',
       description: 'Built in controlled factory environments, then assembled on-site in weeks, not months.',
-      gradient: 'from-earth-primary to-earth-secondary'
+      gradient: 'from-gray-800 to-gray-900'
     },
     {
       icon: Shield,
@@ -79,8 +79,8 @@ const WhyModularSection = () => {
             >
               <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
                 <CardContent className="p-8">
-                  <div className={`w-16 h-16 bg-gradient-to-br ${benefit.gradient} rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                    <benefit.icon className="text-white text-2xl w-8 h-8" />
+                  <div className={`w-16 h-16 bg-gradient-to-br ${benefit.gradient} rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                    <benefit.icon className="text-white w-8 h-8 drop-shadow-lg" />
                   </div>
                   <h3 className="text-xl font-semibold mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                     {benefit.title}

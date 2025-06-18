@@ -99,6 +99,7 @@ Changelog:
 - June 18, 2025. Added YouTube video integration with custom video components and embedded client's video (tui3ig3GZg0) on homepage
 - June 18, 2025. Updated founders' last name from Thompson to Wellington throughout the website
 - June 18, 2025. Removed specific statistics and dates from about section to keep content more generic and authentic
+- June 18, 2025. Fixed missing icons and numbers in process/benefits sections by updating gradients to dark themes for better visibility
 ```
 
 ## User Preferences
