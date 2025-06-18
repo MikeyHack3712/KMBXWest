@@ -16,6 +16,7 @@ import Blog from "@/pages/blog";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import LiveChatWidget from "@/components/live-chat-widget";
+import AIChatbot from "@/components/ai-chatbot";
 
 function Router() {
   return (
@@ -44,7 +45,7 @@ function App() {
             <Router />
           </main>
           <Footer />
-          <LiveChatWidget />
+          <AIChatbot />
           <Toaster />
         </div>
       </TooltipProvider>
