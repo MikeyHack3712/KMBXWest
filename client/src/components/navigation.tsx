@@ -33,7 +33,7 @@ const Navigation = () => {
           {/* Logo */}
           <Link href="/">
             <div className="font-bold text-xl text-dark-primary cursor-pointer" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              ModularFuture
+              KMBX West Homes
             </div>
           </Link>
 

@@ -31,7 +31,7 @@ const About = () => {
     {
       year: '2019',
       title: 'Company Founded',
-      description: 'Sandra and Rod Thompson established ModularFuture with a vision to revolutionize homebuilding.'
+      description: 'Sandra and Rod Thompson established KMBX West Homes with a vision to revolutionize homebuilding.'
     },
     {
       year: '2020',
@@ -67,7 +67,7 @@ const About = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              About ModularFuture
+              About KMBX West Homes
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               We're passionate about making high-quality, sustainable housing accessible to everyone through innovative modular construction

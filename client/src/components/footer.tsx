@@ -87,7 +87,7 @@ const Footer = () => {
             viewport={{ once: true }}
           >
             <div className="font-bold text-2xl mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              ModularFuture
+              KMBX West Homes
             </div>
             <p className="text-gray-300 mb-6">
               Building the future of sustainable, affordable housing through innovative modular construction.

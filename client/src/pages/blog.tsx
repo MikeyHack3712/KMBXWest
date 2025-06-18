@@ -51,7 +51,7 @@ const Blog = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              ModularFuture Blog
+              KMBX West Homes Blog
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Stay informed about modular home trends, sustainability, smart living solutions, and the future of housing
