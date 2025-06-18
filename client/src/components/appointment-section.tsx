@@ -73,7 +73,7 @@ const AppointmentSection = () => {
                   <h3 className="text-lg font-semibold mb-3 text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                     {benefit.title}
                   </h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">{benefit.description}</p>
+                  <p className="text-gray-800 text-sm leading-relaxed">{benefit.description}</p>
                 </CardContent>
               </Card>
             </motion.div>
@@ -100,7 +100,7 @@ const AppointmentSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-dark-primary mb-2">Model Home Tour</h4>
-                    <p className="text-gray-600">Walk through our fully furnished display homes to see the quality and craftsmanship up close.</p>
+                    <p className="text-gray-800">Walk through our fully furnished display homes to see the quality and craftsmanship up close.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -109,7 +109,7 @@ const AppointmentSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-dark-primary mb-2">Design Consultation</h4>
-                    <p className="text-gray-600">Meet with our design team to discuss your vision and explore customization options.</p>
+                    <p className="text-gray-800">Meet with our design team to discuss your vision and explore customization options.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -118,7 +118,7 @@ const AppointmentSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-dark-primary mb-2">Pricing & Timeline</h4>
-                    <p className="text-gray-600">Get detailed information about costs, financing options, and project timelines.</p>
+                    <p className="text-gray-800">Get detailed information about costs, financing options, and project timelines.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -127,7 +127,7 @@ const AppointmentSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-dark-primary mb-2">Next Steps</h4>
-                    <p className="text-gray-600">Learn about the building process and how to get started on your modular home journey.</p>
+                    <p className="text-gray-800">Learn about the building process and how to get started on your modular home journey.</p>
                   </div>
                 </div>
               </div>
@@ -145,7 +145,7 @@ const AppointmentSection = () => {
                   Schedule Your Tour
                 </Button>
               </motion.div>
-              <p className="text-sm text-gray-500 mt-4">
+              <p className="text-sm text-gray-700 mt-4">
                 Tours typically last 60-90 minutes
               </p>
             </div>
