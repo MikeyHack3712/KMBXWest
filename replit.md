@@ -30,7 +30,7 @@ The application follows a monorepo structure with clear separation between clien
 - **Framework**: Express.js with TypeScript
 - **Database ORM**: Drizzle with PostgreSQL dialect
 - **Validation**: Zod schemas shared between client and server
-- **Storage**: Dual implementation (memory and database) with interface abstraction
+- **Storage**: PostgreSQL database with Drizzle ORM for persistent data storage
 - **Development**: Hot reload with Vite integration in development mode
 
 ### Database Schema
@@ -90,6 +90,7 @@ Changelog:
 - June 18, 2025. Updated founder names to Sandra and Rod Thompson
 - June 18, 2025. Added functional appointment booking system with modal form
 - June 18, 2025. Fixed navigation warnings and implemented Schedule Tour button functionality
+- June 18, 2025. Integrated PostgreSQL database to replace in-memory storage for persistent data
 ```
 
 ## User Preferences
