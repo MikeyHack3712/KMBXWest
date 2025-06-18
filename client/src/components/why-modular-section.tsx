@@ -103,36 +103,96 @@ const WhyModularSection = () => {
 
         {/* Comparison Chart */}
         <motion.div 
-          className="bg-white rounded-2xl shadow-xl overflow-hidden"
+          className="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <div className="px-8 py-6 bg-gradient-to-r from-earth-primary to-earth-secondary text-white">
-            <h3 className="text-2xl font-semibold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Modular vs Traditional Construction
-            </h3>
+          <div className="px-10 py-8 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-r from-earth-primary/20 to-earth-secondary/20"></div>
+            <div className="relative z-10">
+              <h3 className="text-3xl font-bold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                Modular vs Traditional Construction
+              </h3>
+              <p className="text-slate-300 text-lg">Comprehensive comparison across key factors</p>
+            </div>
           </div>
+          
           <div className="overflow-x-auto">
             <table className="w-full">
-              <thead className="bg-gray-50">
+              <thead className="bg-gradient-to-r from-gray-50 to-slate-50">
                 <tr>
-                  <th className="px-6 py-4 text-left font-semibold">Feature</th>
-                  <th className="px-6 py-4 text-center font-semibold text-earth-primary">Modular Homes</th>
-                  <th className="px-6 py-4 text-center font-semibold text-gray-500">Traditional Homes</th>
+                  <th className="px-8 py-6 text-left font-bold text-lg text-slate-800" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    Feature
+                  </th>
+                  <th className="px-8 py-6 text-center font-bold text-lg text-earth-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    <div className="flex items-center justify-center space-x-2">
+                      <div className="w-3 h-3 bg-green-500 rounded-full"></div>
+                      <span>Modular Homes</span>
+                    </div>
+                  </th>
+                  <th className="px-8 py-6 text-center font-bold text-lg text-slate-600" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    <div className="flex items-center justify-center space-x-2">
+                      <div className="w-3 h-3 bg-slate-400 rounded-full"></div>
+                      <span>Traditional Homes</span>
+                    </div>
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-100">
                 {comparisonData.map((row, index) => (
-                  <tr key={index} className={index % 2 === 1 ? 'bg-gray-25' : ''}>
-                    <td className="px-6 py-4 font-medium">{row.feature}</td>
-                    <td className={`px-6 py-4 text-center ${row.modularColor}`}>{row.modular}</td>
-                    <td className={`px-6 py-4 text-center ${row.traditionalColor}`}>{row.traditional}</td>
-                  </tr>
+                  <motion.tr 
+                    key={index} 
+                    className={`group hover:bg-gray-50 transition-all duration-300 ${index % 2 === 1 ? 'bg-slate-25' : 'bg-white'}`}
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.5, delay: index * 0.05 }}
+                    viewport={{ once: true }}
+                  >
+                    <td className="px-8 py-6 font-semibold text-slate-800 border-r border-gray-100 group-hover:text-slate-900 transition-colors">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-earth-primary rounded-full opacity-60"></div>
+                        <span>{row.feature}</span>
+                      </div>
+                    </td>
+                    <td className={`px-8 py-6 text-center font-medium ${row.modularColor} group-hover:scale-105 transition-transform`}>
+                      <div className="bg-green-50 rounded-lg py-3 px-4 border border-green-100">
+                        {row.modular}
+                      </div>
+                    </td>
+                    <td className={`px-8 py-6 text-center font-medium ${row.traditionalColor} group-hover:scale-105 transition-transform`}>
+                      <div className={`rounded-lg py-3 px-4 border ${
+                        row.traditionalColor === 'text-red-500' 
+                          ? 'bg-red-50 border-red-100' 
+                          : row.traditionalColor === 'text-yellow-500'
+                          ? 'bg-yellow-50 border-yellow-100'
+                          : 'bg-green-50 border-green-100'
+                      }`}>
+                        {row.traditional}
+                      </div>
+                    </td>
+                  </motion.tr>
                 ))}
               </tbody>
             </table>
+          </div>
+          
+          <div className="px-10 py-6 bg-gradient-to-r from-slate-50 to-gray-50 border-t border-gray-100">
+            <div className="flex items-center justify-center space-x-8 text-sm text-slate-600">
+              <div className="flex items-center space-x-2">
+                <div className="w-3 h-3 bg-green-500 rounded-full"></div>
+                <span>Advantage</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                <span>Neutral</span>
+              </div>
+              <div className="flex items-center space-x-2">
+                <div className="w-3 h-3 bg-red-500 rounded-full"></div>
+                <span>Disadvantage</span>
+              </div>
+            </div>
           </div>
         </motion.div>
       </div>
