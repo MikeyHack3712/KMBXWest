@@ -70,6 +70,70 @@ const HomeSelector = () => {
           </p>
         </motion.div>
 
+        {/* Size Examples Section */}
+        <motion.div 
+          className="mb-16"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+        >
+          <h3 className="text-2xl font-bold text-dark-primary mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            Size Comparison Guide
+          </h3>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Small */}
+            <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6 text-center">
+              <div className="w-full h-32 bg-blue-200 rounded-lg mb-4 relative overflow-hidden">
+                <div className="absolute inset-2 bg-blue-300 rounded opacity-50"></div>
+                <div className="absolute bottom-2 left-2 right-2 h-6 bg-blue-400 rounded"></div>
+              </div>
+              <h4 className="font-bold text-dark-primary mb-2">Small</h4>
+              <p className="text-sm text-gray-600 mb-2">480-650 sq ft</p>
+              <p className="text-xs text-gray-500">Perfect for singles or couples</p>
+            </div>
+
+            {/* Medium */}
+            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6 text-center">
+              <div className="w-full h-32 bg-green-200 rounded-lg mb-4 relative overflow-hidden">
+                <div className="absolute inset-1 bg-green-300 rounded opacity-50"></div>
+                <div className="absolute bottom-1 left-1 right-1 h-8 bg-green-400 rounded"></div>
+                <div className="absolute top-1 left-1 right-12 h-6 bg-green-400 rounded"></div>
+              </div>
+              <h4 className="font-bold text-dark-primary mb-2">Medium</h4>
+              <p className="text-sm text-gray-600 mb-2">960-1,400 sq ft</p>
+              <p className="text-xs text-gray-500">Ideal for small families</p>
+            </div>
+
+            {/* Large */}
+            <div className="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-6 text-center">
+              <div className="w-full h-32 bg-purple-200 rounded-lg mb-4 relative overflow-hidden">
+                <div className="absolute inset-1 bg-purple-300 rounded opacity-50"></div>
+                <div className="absolute bottom-1 left-1 right-1 h-10 bg-purple-400 rounded"></div>
+                <div className="absolute top-1 left-1 right-8 h-8 bg-purple-400 rounded"></div>
+                <div className="absolute top-1 right-1 w-6 h-12 bg-purple-400 rounded"></div>
+              </div>
+              <h4 className="font-bold text-dark-primary mb-2">Large</h4>
+              <p className="text-sm text-gray-600 mb-2">1,680-2,200 sq ft</p>
+              <p className="text-xs text-gray-500">Spacious for growing families</p>
+            </div>
+
+            {/* Extra Large */}
+            <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6 text-center">
+              <div className="w-full h-32 bg-orange-200 rounded-lg mb-4 relative overflow-hidden">
+                <div className="absolute inset-0.5 bg-orange-300 rounded opacity-50"></div>
+                <div className="absolute bottom-0.5 left-0.5 right-0.5 h-12 bg-orange-400 rounded"></div>
+                <div className="absolute top-0.5 left-0.5 right-6 h-10 bg-orange-400 rounded"></div>
+                <div className="absolute top-0.5 right-0.5 w-5 h-16 bg-orange-400 rounded"></div>
+                <div className="absolute top-12 right-6 w-8 h-8 bg-orange-400 rounded"></div>
+              </div>
+              <h4 className="font-bold text-dark-primary mb-2">Extra Large</h4>
+              <p className="text-sm text-gray-600 mb-2">2,400-3,200 sq ft</p>
+              <p className="text-xs text-gray-500">Luxury estates & commercial</p>
+            </div>
+          </div>
+        </motion.div>
+
         {/* Filter Controls */}
         <motion.div 
           className="mb-12"
