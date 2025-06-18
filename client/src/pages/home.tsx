@@ -17,7 +17,7 @@ const Home = () => {
       <VideoSection 
         title="See Our Homes Come to Life"
         description="Watch virtual tours and learn about our construction process"
-        videoId="placeholder"
+        videoId="tui3ig3GZg0"
       />
       <AboutSection />
       <ContactSection />

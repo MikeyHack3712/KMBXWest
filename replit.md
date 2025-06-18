@@ -96,6 +96,7 @@ Changelog:
 - June 18, 2025. Enhanced Schedule Tour button readability with improved contrast and styling
 - June 18, 2025. Improved all text colors for better readability with high contrast throughout the website
 - June 18, 2025. Updated company name from ModularFuture to KMBX West Homes throughout the website
+- June 18, 2025. Added YouTube video integration with custom video components and embedded client's video (tui3ig3GZg0) on homepage
 ```
 
 ## User Preferences
