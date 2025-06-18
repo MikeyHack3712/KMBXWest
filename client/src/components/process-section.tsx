@@ -61,8 +61,8 @@ const ProcessSection = () => {
               transition={{ duration: 0.6, delay: index * 0.2 }}
               viewport={{ once: true }}
             >
-              <div className={`w-24 h-24 bg-gradient-to-br ${step.gradient} rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                <span className="text-white text-2xl font-bold">{step.number}</span>
+              <div className={`w-24 h-24 bg-gradient-to-br ${step.gradient} rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                <span className="text-white text-2xl font-bold drop-shadow-lg">{step.number}</span>
               </div>
               <div className="mb-6">
                 <img 
