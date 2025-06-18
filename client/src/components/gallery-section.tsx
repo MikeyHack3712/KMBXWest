@@ -3,12 +3,14 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Bed, Bath, Square } from 'lucide-react';
+import { Bed, Bath, Square, ArrowRight } from 'lucide-react';
 import { homes, type HomeData } from '@/data/homes';
 import { Link } from 'wouter';
+import HomeDetailModal from './home-detail-modal';
 
 const GallerySection = () => {
   const [activeFilter, setActiveFilter] = useState<string>('all');
+  const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
 
   const filters = [
     { id: 'all', label: 'All Homes' },
@@ -135,8 +137,12 @@ const GallerySection = () => {
                       {home.squareFeet.toLocaleString()} sq ft
                     </span>
                   </div>
-                  <Button className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300">
+                  <Button 
+                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
+                    onClick={() => setSelectedHome(home)}
+                  >
                     View Details
+                    <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                   </Button>
                 </CardContent>
               </Card>
@@ -161,6 +167,12 @@ const GallerySection = () => {
           </Link>
         </motion.div>
       </div>
+
+      <HomeDetailModal 
+        home={selectedHome}
+        isOpen={!!selectedHome}
+        onClose={() => setSelectedHome(null)}
+      />
     </section>
   );
 };

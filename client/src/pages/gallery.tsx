@@ -5,6 +5,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Bed, Bath, Square, ArrowRight } from 'lucide-react';
 import { homes, type HomeData } from '@/data/homes';
+import HomeDetailModal from '@/components/home-detail-modal';
 
 const Gallery = () => {
   const [activeFilter, setActiveFilter] = useState<string>('all');
@@ -181,6 +182,12 @@ const Gallery = () => {
           )}
         </div>
       </section>
+
+      <HomeDetailModal 
+        home={selectedHome}
+        isOpen={!!selectedHome}
+        onClose={() => setSelectedHome(null)}
+      />
     </div>
   );
 };
