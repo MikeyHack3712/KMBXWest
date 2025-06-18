@@ -52,11 +52,23 @@ const Navigation = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Link href="/contact">
-              <Button className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105">
-                Schedule Tour
-              </Button>
-            </Link>
+            <Button 
+              className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+              onClick={() => {
+                // If we're on contact page, scroll to contact section
+                if (location === '/contact') {
+                  const contactSection = document.querySelector('#contact-section');
+                  if (contactSection) {
+                    contactSection.scrollIntoView({ behavior: 'smooth' });
+                  }
+                } else {
+                  // Navigate to contact page
+                  window.location.href = '/contact';
+                }
+              }}
+            >
+              Schedule Tour
+            </Button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -83,14 +95,23 @@ const Navigation = () => {
                       </span>
                     </Link>
                   ))}
-                  <Link href="/contact">
-                    <Button 
-                      className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white mt-4"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Schedule Tour
-                    </Button>
-                  </Link>
+                  <Button 
+                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white mt-4"
+                    onClick={() => {
+                      setIsMobileMenuOpen(false);
+                      // Navigate to contact page or scroll to contact section
+                      if (location === '/contact') {
+                        const contactSection = document.querySelector('#contact-section');
+                        if (contactSection) {
+                          contactSection.scrollIntoView({ behavior: 'smooth' });
+                        }
+                      } else {
+                        window.location.href = '/contact';
+                      }
+                    }}
+                  >
+                    Schedule Tour
+                  </Button>
                 </div>
               </SheetContent>
             </Sheet>

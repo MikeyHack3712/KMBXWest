@@ -118,9 +118,9 @@ const Footer = () => {
               {quickLinks.map((link, index) => (
                 <li key={index}>
                   <Link href={link.href}>
-                    <a className="hover:text-white transition-colors duration-300">
+                    <span className="hover:text-white transition-colors duration-300 cursor-pointer">
                       {link.label}
-                    </a>
+                    </span>
                   </Link>
                 </li>
               ))}

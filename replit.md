@@ -86,11 +86,15 @@ The deployment uses a parallel workflow system where the development server hand
 
 ```
 Changelog:
-- June 18, 2025. Initial setup
+- June 18, 2025. Initial setup - Complete Tesla-inspired modular homes website
+- June 18, 2025. Updated founder names to Sandra and Rod Thompson
+- June 18, 2025. Added functional appointment booking system with modal form
+- June 18, 2025. Fixed navigation warnings and implemented Schedule Tour button functionality
 ```
 
 ## User Preferences
 
 ```
 Preferred communication style: Simple, everyday language.
+Company founders: Sandra and Rod Thompson (updated from Sarah and Mike)
 ```

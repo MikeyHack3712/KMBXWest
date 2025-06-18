@@ -14,9 +14,10 @@ import { Calendar, Clock, MapPin, Users, Car, Phone, Mail, MapPinIcon, ClockIcon
 import { apiRequest } from '@/lib/queryClient';
 import { useToast } from '@/hooks/use-toast';
 import { insertContactSchema } from '@shared/schema';
+import AppointmentForm from '@/components/appointment-form';
 
 const ContactSection = () => {
-  const [isCalendarOpen, setIsCalendarOpen] = useState(false);
+  const [isAppointmentFormOpen, setIsAppointmentFormOpen] = useState(false);
   const { toast } = useToast();
   const queryClient = useQueryClient();
 
@@ -72,7 +73,7 @@ const ContactSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-gray-50">
+    <section id="contact-section" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16"
@@ -241,9 +242,9 @@ const ContactSection = () => {
                     <p className="text-gray-600 mb-4">Select your preferred date and time</p>
                     <Button 
                       className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300"
-                      onClick={() => setIsCalendarOpen(true)}
+                      onClick={() => setIsAppointmentFormOpen(true)}
                     >
-                      Open Calendar
+                      Schedule Tour
                     </Button>
                   </div>
                 </div>
@@ -278,6 +279,12 @@ const ContactSection = () => {
           </motion.div>
         </div>
       </div>
+
+      {/* Appointment Form Modal */}
+      <AppointmentForm 
+        isOpen={isAppointmentFormOpen} 
+        onClose={() => setIsAppointmentFormOpen(false)} 
+      />
     </section>
   );
 };
