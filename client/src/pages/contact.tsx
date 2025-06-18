@@ -82,7 +82,7 @@ const Contact = () => {
             <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Contact Us
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-800 max-w-3xl mx-auto">
               Ready to start your modular home journey? Our team is here to help you every step of the way
             </p>
           </motion.div>

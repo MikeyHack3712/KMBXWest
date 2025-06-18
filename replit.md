@@ -94,6 +94,7 @@ Changelog:
 - June 18, 2025. Enhanced Schedule Tour button to scroll directly to appointment booking section
 - June 18, 2025. Fixed View Details buttons - now open detailed home information modals with pricing and features
 - June 18, 2025. Enhanced Schedule Tour button readability with improved contrast and styling
+- June 18, 2025. Improved all text colors for better readability with high contrast throughout the website
 ```
 
 ## User Preferences

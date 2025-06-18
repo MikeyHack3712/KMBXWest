@@ -62,7 +62,7 @@ const Gallery = () => {
             <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Our Modular Homes
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-800 max-w-3xl mx-auto">
               Explore our complete collection of beautifully designed modular homes, each crafted with precision and attention to detail
             </p>
           </motion.div>
@@ -81,7 +81,7 @@ const Gallery = () => {
                 className={`px-6 py-3 rounded-full font-medium transition-all duration-300 hover:shadow-lg ${
                   activeFilter === filter.id
                     ? 'bg-earth-primary text-white'
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                    : 'bg-gray-100 text-gray-900 hover:bg-gray-200'
                 }`}
               >
                 {filter.label}
@@ -124,8 +124,8 @@ const Gallery = () => {
                     <h3 className="text-xl font-semibold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {home.name}
                     </h3>
-                    <p className="text-gray-600 mb-4">{home.description}</p>
-                    <div className="flex justify-between items-center text-sm text-gray-500 mb-4">
+                    <p className="text-gray-800 mb-4">{home.description}</p>
+                    <div className="flex justify-between items-center text-sm text-gray-700 mb-4">
                       <span className="flex items-center">
                         <Bed className="w-4 h-4 mr-1" />
                         {home.bedrooms} Bedroom{home.bedrooms !== 1 ? 's' : ''}
@@ -142,7 +142,7 @@ const Gallery = () => {
                     
                     {/* Features */}
                     <div className="mb-4">
-                      <h4 className="text-sm font-semibold text-gray-700 mb-2">Key Features:</h4>
+                      <h4 className="text-sm font-semibold text-gray-800 mb-2">Key Features:</h4>
                       <div className="flex flex-wrap gap-1">
                         {home.features.slice(0, 2).map((feature, idx) => (
                           <Badge key={idx} variant="outline" className="text-xs">
@@ -177,7 +177,7 @@ const Gallery = () => {
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6 }}
             >
-              <p className="text-xl text-gray-500">No homes found in this category.</p>
+              <p className="text-xl text-gray-700">No homes found in this category.</p>
             </motion.div>
           )}
         </div>
