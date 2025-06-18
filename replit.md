@@ -103,7 +103,6 @@ Changelog:
 - June 18, 2025. Added elegant testimonials section with customer reviews and statistics to fill empty space in homepage layout
 - June 18, 2025. Restructured single-page website into separate dedicated pages for better navigation and user experience
 - June 18, 2025. Added Tesla-style home selection system with modular and container homes featuring clean filtering interface
-- June 18, 2025. Implemented 360° simulated construction process viewer with interactive controls and stage navigation
 ```
 
 ## User Preferences

@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import WhyModularSection from '@/components/why-modular-section';
 import ProcessSection from '@/components/process-section';
-import Process360Viewer from '@/components/process-360-viewer';
 
 const WhyModular = () => {
   return (
@@ -13,7 +12,6 @@ const WhyModular = () => {
       >
         <WhyModularSection />
         <ProcessSection />
-        <Process360Viewer />
       </motion.div>
     </div>
   );
