@@ -43,10 +43,19 @@ const WhyModularSection = () => {
   ];
 
   const comparisonData = [
-    { feature: 'Construction Time', modular: '2-4 months', traditional: '6-12 months', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
-    { feature: 'Weather Impact', modular: 'Minimal', traditional: 'Significant delays', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
-    { feature: 'Quality Control', modular: 'Factory precision', traditional: 'Variable', modularColor: 'text-green-600', traditionalColor: 'text-yellow-500' },
-    { feature: 'Waste Generation', modular: '15% less', traditional: 'Higher', modularColor: 'text-green-600', traditionalColor: 'text-red-500' }
+    { feature: 'Build Time', modular: '30–50% faster (often 3–5 months total)', traditional: 'Can take 9–18 months depending on complexity & weather', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Construction Method', modular: 'Built indoors in a controlled factory setting', traditional: 'Built on-site, exposed to weather and delays', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Cost Efficiency', modular: 'Typically 10–20% cheaper due to streamlined process', traditional: 'Higher labor and material costs', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Quality Control', modular: 'Consistent inspections throughout in a factory environment', traditional: 'Quality varies; dependent on crew and site conditions', modularColor: 'text-green-600', traditionalColor: 'text-yellow-500' },
+    { feature: 'Environmental Impact', modular: 'Less waste, more energy-efficient, sustainable materials', traditional: 'More waste, less energy-efficient by default', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Customization', modular: 'Highly customizable with flexible design options', traditional: 'Also customizable, but can be more expensive', modularColor: 'text-green-600', traditionalColor: 'text-yellow-500' },
+    { feature: 'Durability', modular: 'Engineered to meet or exceed building codes (for transport and installation)', traditional: 'Meets local building codes, less standardized', modularColor: 'text-green-600', traditionalColor: 'text-yellow-500' },
+    { feature: 'Financing & Appraisal', modular: 'Now eligible for conventional mortgages and appraisals', traditional: 'Well-established financing and appraisal system', modularColor: 'text-green-600', traditionalColor: 'text-green-600' },
+    { feature: 'Inspection Delays', modular: 'Fewer inspections required during on-site assembly', traditional: 'Multiple inspections throughout entire build', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Weather Delays', modular: 'None during factory build', traditional: 'Common and often cause major schedule shifts', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Move-In Ready Timeline', modular: 'Faster move-in, often within weeks after site prep', traditional: 'Extended timeline, delays more frequent', modularColor: 'text-green-600', traditionalColor: 'text-red-500' },
+    { feature: 'Modern Appeal', modular: 'Tech-forward, sleek, and energy-efficient design options', traditional: 'Traditional look and feel, less futuristic appeal', modularColor: 'text-green-600', traditionalColor: 'text-yellow-500' },
+    { feature: 'Investment Potential', modular: 'Growing demand and resale potential', traditional: 'Stable but slower-changing market', modularColor: 'text-green-600', traditionalColor: 'text-yellow-500' }
   ];
 
   return (
