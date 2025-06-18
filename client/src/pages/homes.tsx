@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import GallerySection from '@/components/gallery-section';
+import HomeSelector from '@/components/home-selector';
 
 const Homes = () => {
   return (
@@ -9,7 +9,7 @@ const Homes = () => {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
       >
-        <GallerySection />
+        <HomeSelector />
       </motion.div>
     </div>
   );

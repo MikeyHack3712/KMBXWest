@@ -3,7 +3,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/u
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
-import { Bed, Bath, Square, Calendar, DollarSign, Home, X } from 'lucide-react';
+import { Bed, Bath, Square, Calendar, DollarSign, Home, X, Clock, Zap, Settings } from 'lucide-react';
 import { useState } from 'react';
 import AppointmentForm from './appointment-form';
 import type { HomeData } from '@/data/homes';
