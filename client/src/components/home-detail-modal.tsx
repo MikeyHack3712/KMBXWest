@@ -27,6 +27,8 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
         return 'bg-blue-500';
       case 'luxury':
         return 'bg-purple-500';
+      case 'commercial':
+        return 'bg-orange-500';
       default:
         return 'bg-gray-500';
     }
@@ -40,9 +42,20 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
         return 'Family';
       case 'luxury':
         return 'Luxury';
+      case 'commercial':
+        return 'Commercial';
       default:
         return 'Home';
     }
+  };
+
+  const formatPrice = (price: number) => {
+    return new Intl.NumberFormat('en-US', {
+      style: 'currency',
+      currency: 'USD',
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 0,
+    }).format(price);
   };
 
   return (
