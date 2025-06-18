@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
+import { useEffect } from 'react';
 import ContactSection from '@/components/contact-section';
+import AppointmentSection from '@/components/appointment-section';
 import { Card, CardContent } from '@/components/ui/card';
 import { Clock, MapPin, Phone, Mail } from 'lucide-react';
 
@@ -54,6 +56,18 @@ const Contact = () => {
     }
   ];
 
+  // Handle hash navigation to scroll to schedule tour section
+  useEffect(() => {
+    if (window.location.hash === '#schedule-tour') {
+      setTimeout(() => {
+        const scheduleTourSection = document.querySelector('#schedule-tour-section');
+        if (scheduleTourSection) {
+          scheduleTourSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      }, 100);
+    }
+  }, []);
+
   return (
     <div className="pt-16 min-h-screen bg-white">
       {/* Hero Section */}
@@ -99,6 +113,9 @@ const Contact = () => {
           </div>
         </div>
       </section>
+
+      {/* Appointment Booking Section */}
+      <AppointmentSection />
 
       {/* Main Contact Section */}
       <ContactSection />

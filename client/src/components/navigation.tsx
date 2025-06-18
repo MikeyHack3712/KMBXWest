@@ -55,15 +55,15 @@ const Navigation = () => {
             <Button 
               className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105"
               onClick={() => {
-                // If we're on contact page, scroll to contact section
+                // If we're on contact page, scroll to schedule tour section
                 if (location === '/contact') {
-                  const contactSection = document.querySelector('#contact-section');
-                  if (contactSection) {
-                    contactSection.scrollIntoView({ behavior: 'smooth' });
+                  const scheduleTourSection = document.querySelector('#schedule-tour-section');
+                  if (scheduleTourSection) {
+                    scheduleTourSection.scrollIntoView({ behavior: 'smooth' });
                   }
                 } else {
-                  // Navigate to contact page
-                  window.location.href = '/contact';
+                  // Navigate to contact page with hash to scroll to schedule tour section
+                  window.location.href = '/contact#schedule-tour';
                 }
               }}
             >
@@ -99,14 +99,14 @@ const Navigation = () => {
                     className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white mt-4"
                     onClick={() => {
                       setIsMobileMenuOpen(false);
-                      // Navigate to contact page or scroll to contact section
+                      // Navigate to contact page or scroll to schedule tour section
                       if (location === '/contact') {
-                        const contactSection = document.querySelector('#contact-section');
-                        if (contactSection) {
-                          contactSection.scrollIntoView({ behavior: 'smooth' });
+                        const scheduleTourSection = document.querySelector('#schedule-tour-section');
+                        if (scheduleTourSection) {
+                          scheduleTourSection.scrollIntoView({ behavior: 'smooth' });
                         }
                       } else {
-                        window.location.href = '/contact';
+                        window.location.href = '/contact#schedule-tour';
                       }
                     }}
                   >

@@ -91,6 +91,7 @@ Changelog:
 - June 18, 2025. Added functional appointment booking system with modal form
 - June 18, 2025. Fixed navigation warnings and implemented Schedule Tour button functionality
 - June 18, 2025. Integrated PostgreSQL database to replace in-memory storage for persistent data
+- June 18, 2025. Enhanced Schedule Tour button to scroll directly to appointment booking section
 ```
 
 ## User Preferences
