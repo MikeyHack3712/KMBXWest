@@ -8,7 +8,7 @@ const ProcessSection = () => {
       title: 'Design & Plan',
       description: 'Customize your home with our design team and finalize all specifications',
       image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
-      gradient: 'from-earth-primary to-earth-secondary'
+      gradient: 'from-gray-800 to-gray-900'
     },
     {
       number: 2,
