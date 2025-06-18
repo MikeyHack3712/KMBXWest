@@ -49,7 +49,7 @@ const AppointmentSection = () => {
           </p>
           <Button 
             onClick={() => setIsFormOpen(true)}
-            className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+            className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-lg border border-white/20"
           >
             Book Your Tour Now
           </Button>
@@ -140,7 +140,7 @@ const AppointmentSection = () => {
               >
                 <Button 
                   onClick={() => setIsFormOpen(true)}
-                  className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-12 py-6 rounded-full text-xl font-semibold hover:shadow-xl transition-all duration-300"
+                  className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-lg border border-white/20"
                 >
                   Schedule Your Tour
                 </Button>

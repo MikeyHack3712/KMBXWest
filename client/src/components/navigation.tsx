@@ -53,7 +53,7 @@ const Navigation = () => {
           {/* CTA Button */}
           <div className="hidden md:block">
             <Button 
-              className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+              className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105 shadow-md"
               onClick={() => {
                 // If we're on contact page, scroll to schedule tour section
                 if (location === '/contact') {
@@ -96,7 +96,7 @@ const Navigation = () => {
                     </Link>
                   ))}
                   <Button 
-                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white mt-4"
+                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold mt-4 shadow-md"
                     onClick={() => {
                       setIsMobileMenuOpen(false);
                       // Navigate to contact page or scroll to schedule tour section

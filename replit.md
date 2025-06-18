@@ -93,6 +93,7 @@ Changelog:
 - June 18, 2025. Integrated PostgreSQL database to replace in-memory storage for persistent data
 - June 18, 2025. Enhanced Schedule Tour button to scroll directly to appointment booking section
 - June 18, 2025. Fixed View Details buttons - now open detailed home information modals with pricing and features
+- June 18, 2025. Enhanced Schedule Tour button readability with improved contrast and styling
 ```
 
 ## User Preferences
