@@ -46,7 +46,7 @@ const ProcessSection = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Our Process
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-800 max-w-3xl mx-auto">
             From concept to completion, see how we bring your modular home to life
           </p>
         </motion.div>

@@ -23,7 +23,7 @@ const AboutSection = () => {
             <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Our Story
             </h2>
-            <div className="space-y-6 text-lg text-gray-600">
+            <div className="space-y-6 text-lg text-gray-800">
               <p>
                 We're Sandra and Rod Thompson, a couple passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
               </p>
@@ -46,7 +46,7 @@ const AboutSection = () => {
                   viewport={{ once: true }}
                 >
                   <div className="text-3xl font-bold text-earth-primary">{stat.number}</div>
-                  <div className="text-sm text-gray-500">{stat.label}</div>
+                  <div className="text-sm text-gray-700">{stat.label}</div>
                 </motion.div>
               ))}
             </div>

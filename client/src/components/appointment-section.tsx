@@ -44,7 +44,7 @@ const AppointmentSection = () => {
           <h2 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Schedule Your Tour
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+          <p className="text-xl text-gray-800 max-w-3xl mx-auto mb-8">
             Experience the future of home building. Book a personalized tour of our model homes and discover why modular is the smart choice for modern living.
           </p>
           <Button 

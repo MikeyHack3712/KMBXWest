@@ -5,32 +5,32 @@
 
 :root {
   --background: hsl(0, 0%, 100%);
-  --foreground: hsl(20, 14.3%, 4.1%);
+  --foreground: hsl(0, 0%, 10%);
   --muted: hsl(60, 4.8%, 95.9%);
-  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --muted-foreground: hsl(0, 0%, 20%);
   --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --popover-foreground: hsl(0, 0%, 10%);
   --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --card-foreground: hsl(0, 0%, 10%);
   --border: hsl(20, 5.9%, 90%);
   --input: hsl(20, 5.9%, 90%);
   --primary: hsl(207, 90%, 54%);
   --primary-foreground: hsl(211, 100%, 99%);
   --secondary: hsl(60, 4.8%, 95.9%);
-  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --secondary-foreground: hsl(0, 0%, 5%);
   --accent: hsl(60, 4.8%, 95.9%);
-  --accent-foreground: hsl(24, 9.8%, 10%);
+  --accent-foreground: hsl(0, 0%, 5%);
   --destructive: hsl(0, 84.2%, 60.2%);
   --destructive-foreground: hsl(60, 9.1%, 97.8%);
-  --ring: hsl(20, 14.3%, 4.1%);
+  --ring: hsl(0, 0%, 10%);
   --radius: 0.5rem;
 
   /* Custom earth tones and tech colors */
   --earth-primary: hsl(25, 45%, 35%);
   --earth-secondary: hsl(35, 50%, 45%);
   --tech-blue: hsl(204, 94%, 94%);
-  --tech-silver: hsl(214, 13%, 59%);
-  --dark-primary: hsl(220, 26%, 14%);
+  --tech-silver: hsl(214, 13%, 40%);
+  --dark-primary: hsl(0, 0%, 5%);
 }
 
 .dark {
