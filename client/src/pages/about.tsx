@@ -31,7 +31,7 @@ const About = () => {
     {
       year: '2019',
       title: 'Company Founded',
-      description: 'Sandra and Rod Thompson established KMBX West Homes with a vision to revolutionize homebuilding.'
+      description: 'Sandra and Rod Wellington established KMBX West Homes with a vision to revolutionize homebuilding.'
     },
     {
       year: '2020',

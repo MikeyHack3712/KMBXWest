@@ -97,11 +97,12 @@ Changelog:
 - June 18, 2025. Improved all text colors for better readability with high contrast throughout the website
 - June 18, 2025. Updated company name from ModularFuture to KMBX West Homes throughout the website
 - June 18, 2025. Added YouTube video integration with custom video components and embedded client's video (tui3ig3GZg0) on homepage
+- June 18, 2025. Updated founders' last name from Thompson to Wellington throughout the website
 ```
 
 ## User Preferences
 
 ```
 Preferred communication style: Simple, everyday language.
-Company founders: Sandra and Rod Thompson (updated from Sarah and Mike)
+Company founders: Sandra and Rod Wellington (updated from Sarah and Mike, then from Thompson)
 ```

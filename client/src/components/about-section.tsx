@@ -25,7 +25,7 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-6 text-lg text-gray-800">
               <p>
-                We're Sandra and Rod Thompson, a couple passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
+                We're Sandra and Rod Wellington, a couple passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
               </p>
               <p>
                 Our vision is simple: make high-quality, sustainable housing accessible to everyone through innovative modular construction. We believe that the future of living is modular – faster, greener, and more affordable without compromising on quality or design.
