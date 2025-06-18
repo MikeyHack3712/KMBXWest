@@ -70,7 +70,7 @@ const HomeSelector = () => {
           </p>
         </motion.div>
 
-        {/* Size Examples Section */}
+        {/* Size Comparison Guide */}
         <motion.div 
           className="mb-16"
           initial={{ opacity: 0, y: 30 }}
@@ -78,58 +78,124 @@ const HomeSelector = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-2xl font-bold text-dark-primary mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-            Size Comparison Guide
-          </h3>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Small */}
-            <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6 text-center">
-              <div className="w-full h-32 bg-blue-200 rounded-lg mb-4 relative overflow-hidden">
-                <div className="absolute inset-2 bg-blue-300 rounded opacity-50"></div>
-                <div className="absolute bottom-2 left-2 right-2 h-6 bg-blue-400 rounded"></div>
+          <div className="bg-gray-50 rounded-3xl p-8">
+            <h3 className="text-2xl font-bold text-dark-primary mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              Size Comparison Guide
+            </h3>
+            
+            {/* Visual Scale Comparison */}
+            <div className="bg-white rounded-2xl p-8 mb-8 shadow-sm">
+              <h4 className="text-lg font-semibold text-center mb-6 text-gray-700">Relative Size Comparison</h4>
+              <div className="flex items-end justify-center gap-4 h-40">
+                {/* Small */}
+                <div className="flex flex-col items-center">
+                  <div className="w-12 h-16 bg-gradient-to-t from-blue-500 to-blue-400 rounded-t shadow-md mb-2 relative">
+                    <div className="absolute inset-1 bg-blue-300 rounded opacity-60"></div>
+                  </div>
+                  <div className="text-xs font-semibold text-blue-600">Small</div>
+                  <div className="text-xs text-gray-500">480-650 sq ft</div>
+                </div>
+                
+                {/* Medium */}
+                <div className="flex flex-col items-center">
+                  <div className="w-16 h-24 bg-gradient-to-t from-green-500 to-green-400 rounded-t shadow-md mb-2 relative">
+                    <div className="absolute inset-1 bg-green-300 rounded opacity-60"></div>
+                    <div className="absolute bottom-1 left-1 right-1 h-3 bg-green-600 rounded opacity-80"></div>
+                  </div>
+                  <div className="text-xs font-semibold text-green-600">Medium</div>
+                  <div className="text-xs text-gray-500">960-1,400 sq ft</div>
+                </div>
+                
+                {/* Large */}
+                <div className="flex flex-col items-center">
+                  <div className="w-20 h-32 bg-gradient-to-t from-purple-500 to-purple-400 rounded-t shadow-md mb-2 relative">
+                    <div className="absolute inset-1 bg-purple-300 rounded opacity-60"></div>
+                    <div className="absolute bottom-1 left-1 right-1 h-4 bg-purple-600 rounded opacity-80"></div>
+                    <div className="absolute top-1 left-1 right-6 h-3 bg-purple-600 rounded opacity-80"></div>
+                  </div>
+                  <div className="text-xs font-semibold text-purple-600">Large</div>
+                  <div className="text-xs text-gray-500">1,680-2,200 sq ft</div>
+                </div>
+                
+                {/* Extra Large */}
+                <div className="flex flex-col items-center">
+                  <div className="w-24 h-40 bg-gradient-to-t from-orange-500 to-orange-400 rounded-t shadow-md mb-2 relative">
+                    <div className="absolute inset-1 bg-orange-300 rounded opacity-60"></div>
+                    <div className="absolute bottom-1 left-1 right-1 h-6 bg-orange-600 rounded opacity-80"></div>
+                    <div className="absolute top-1 left-1 right-6 h-4 bg-orange-600 rounded opacity-80"></div>
+                    <div className="absolute top-6 right-1 w-4 h-8 bg-orange-600 rounded opacity-80"></div>
+                  </div>
+                  <div className="text-xs font-semibold text-orange-600">Extra Large</div>
+                  <div className="text-xs text-gray-500">2,400-3,200 sq ft</div>
+                </div>
               </div>
-              <h4 className="font-bold text-dark-primary mb-2">Small</h4>
-              <p className="text-sm text-gray-600 mb-2">480-650 sq ft</p>
-              <p className="text-xs text-gray-500">Perfect for singles or couples</p>
             </div>
 
-            {/* Medium */}
-            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6 text-center">
-              <div className="w-full h-32 bg-green-200 rounded-lg mb-4 relative overflow-hidden">
-                <div className="absolute inset-1 bg-green-300 rounded opacity-50"></div>
-                <div className="absolute bottom-1 left-1 right-1 h-8 bg-green-400 rounded"></div>
-                <div className="absolute top-1 left-1 right-12 h-6 bg-green-400 rounded"></div>
+            {/* Detailed Size Information */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {/* Small */}
+              <div className="bg-white rounded-xl p-6 text-center shadow-sm border-l-4 border-blue-500">
+                <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                  <span className="text-white font-bold text-lg">S</span>
+                </div>
+                <h4 className="font-bold text-dark-primary mb-2 text-lg">Small</h4>
+                <div className="space-y-2 mb-4">
+                  <p className="text-lg font-semibold text-blue-600">480-650 sq ft</p>
+                  <p className="text-sm text-gray-600">1 bed, 1 bath</p>
+                  <p className="text-sm text-gray-500">Perfect for singles or couples</p>
+                </div>
+                <div className="bg-blue-50 rounded-lg p-3">
+                  <p className="text-xs text-blue-700 font-medium">Starting from $65,000</p>
+                </div>
               </div>
-              <h4 className="font-bold text-dark-primary mb-2">Medium</h4>
-              <p className="text-sm text-gray-600 mb-2">960-1,400 sq ft</p>
-              <p className="text-xs text-gray-500">Ideal for small families</p>
-            </div>
 
-            {/* Large */}
-            <div className="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-6 text-center">
-              <div className="w-full h-32 bg-purple-200 rounded-lg mb-4 relative overflow-hidden">
-                <div className="absolute inset-1 bg-purple-300 rounded opacity-50"></div>
-                <div className="absolute bottom-1 left-1 right-1 h-10 bg-purple-400 rounded"></div>
-                <div className="absolute top-1 left-1 right-8 h-8 bg-purple-400 rounded"></div>
-                <div className="absolute top-1 right-1 w-6 h-12 bg-purple-400 rounded"></div>
+              {/* Medium */}
+              <div className="bg-white rounded-xl p-6 text-center shadow-sm border-l-4 border-green-500">
+                <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                  <span className="text-white font-bold text-lg">M</span>
+                </div>
+                <h4 className="font-bold text-dark-primary mb-2 text-lg">Medium</h4>
+                <div className="space-y-2 mb-4">
+                  <p className="text-lg font-semibold text-green-600">960-1,400 sq ft</p>
+                  <p className="text-sm text-gray-600">2-3 bed, 1.5-2 bath</p>
+                  <p className="text-sm text-gray-500">Ideal for small families</p>
+                </div>
+                <div className="bg-green-50 rounded-lg p-3">
+                  <p className="text-xs text-green-700 font-medium">Starting from $95,000</p>
+                </div>
               </div>
-              <h4 className="font-bold text-dark-primary mb-2">Large</h4>
-              <p className="text-sm text-gray-600 mb-2">1,680-2,200 sq ft</p>
-              <p className="text-xs text-gray-500">Spacious for growing families</p>
-            </div>
 
-            {/* Extra Large */}
-            <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6 text-center">
-              <div className="w-full h-32 bg-orange-200 rounded-lg mb-4 relative overflow-hidden">
-                <div className="absolute inset-0.5 bg-orange-300 rounded opacity-50"></div>
-                <div className="absolute bottom-0.5 left-0.5 right-0.5 h-12 bg-orange-400 rounded"></div>
-                <div className="absolute top-0.5 left-0.5 right-6 h-10 bg-orange-400 rounded"></div>
-                <div className="absolute top-0.5 right-0.5 w-5 h-16 bg-orange-400 rounded"></div>
-                <div className="absolute top-12 right-6 w-8 h-8 bg-orange-400 rounded"></div>
+              {/* Large */}
+              <div className="bg-white rounded-xl p-6 text-center shadow-sm border-l-4 border-purple-500">
+                <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                  <span className="text-white font-bold text-lg">L</span>
+                </div>
+                <h4 className="font-bold text-dark-primary mb-2 text-lg">Large</h4>
+                <div className="space-y-2 mb-4">
+                  <p className="text-lg font-semibold text-purple-600">1,680-2,200 sq ft</p>
+                  <p className="text-sm text-gray-600">3-4 bed, 2.5-3 bath</p>
+                  <p className="text-sm text-gray-500">Spacious for growing families</p>
+                </div>
+                <div className="bg-purple-50 rounded-lg p-3">
+                  <p className="text-xs text-purple-700 font-medium">Starting from $185,000</p>
+                </div>
               </div>
-              <h4 className="font-bold text-dark-primary mb-2">Extra Large</h4>
-              <p className="text-sm text-gray-600 mb-2">2,400-3,200 sq ft</p>
-              <p className="text-xs text-gray-500">Luxury estates & commercial</p>
+
+              {/* Extra Large */}
+              <div className="bg-white rounded-xl p-6 text-center shadow-sm border-l-4 border-orange-500">
+                <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                  <span className="text-white font-bold text-lg">XL</span>
+                </div>
+                <h4 className="font-bold text-dark-primary mb-2 text-lg">Extra Large</h4>
+                <div className="space-y-2 mb-4">
+                  <p className="text-lg font-semibold text-orange-600">2,400-3,200 sq ft</p>
+                  <p className="text-sm text-gray-600">4-5 bed, 4+ bath</p>
+                  <p className="text-sm text-gray-500">Luxury estates & commercial</p>
+                </div>
+                <div className="bg-orange-50 rounded-lg p-3">
+                  <p className="text-xs text-orange-700 font-medium">Starting from $275,000</p>
+                </div>
+              </div>
             </div>
           </div>
         </motion.div>
