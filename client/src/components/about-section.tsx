@@ -31,7 +31,7 @@ const AboutSection = () => {
                 Our vision is simple: make high-quality, sustainable housing accessible to everyone through innovative modular construction. We believe that the future of living is modular – faster, greener, and more affordable without compromising on quality or design.
               </p>
               <p>
-                Since 2019, we've helped over 200 families across the region realize their dream of homeownership through our carefully curated selection of modular homes from the industry's most trusted manufacturers.
+                We're dedicated to helping families across the region realize their dream of homeownership through our carefully curated selection of modular homes from the industry's most trusted manufacturers.
               </p>
             </div>
             

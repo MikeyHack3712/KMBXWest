@@ -98,6 +98,7 @@ Changelog:
 - June 18, 2025. Updated company name from ModularFuture to KMBX West Homes throughout the website
 - June 18, 2025. Added YouTube video integration with custom video components and embedded client's video (tui3ig3GZg0) on homepage
 - June 18, 2025. Updated founders' last name from Thompson to Wellington throughout the website
+- June 18, 2025. Removed specific statistics and dates from about section to keep content more generic and authentic
 ```
 
 ## User Preferences
