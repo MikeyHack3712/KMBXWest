@@ -31,7 +31,7 @@ const About = () => {
     {
       year: '2019',
       title: 'Company Founded',
-      description: 'Sarah and Mike Thompson established ModularFuture with a vision to revolutionize homebuilding.'
+      description: 'Sandra and Rod Thompson established ModularFuture with a vision to revolutionize homebuilding.'
     },
     {
       year: '2020',

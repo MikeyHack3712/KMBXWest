@@ -25,7 +25,7 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-6 text-lg text-gray-600">
               <p>
-                We're Sarah and Mike Thompson, a couple passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
+                We're Sandra and Rod Thompson, a couple passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
               </p>
               <p>
                 Our vision is simple: make high-quality, sustainable housing accessible to everyone through innovative modular construction. We believe that the future of living is modular – faster, greener, and more affordable without compromising on quality or design.
@@ -62,7 +62,7 @@ const AboutSection = () => {
           >
             <img 
               src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-              alt="Sarah and Mike Thompson, founders" 
+              alt="Sandra and Rod Thompson, founders" 
               className="rounded-2xl shadow-2xl w-full"
             />
             
@@ -82,7 +82,7 @@ const AboutSection = () => {
                 </div>
               </div>
               <p className="text-gray-600 text-sm mb-3">
-                "Sarah and Mike made our dream home a reality. The process was seamless and the quality exceeded our expectations."
+                "Sandra and Rod made our dream home a reality. The process was seamless and the quality exceeded our expectations."
               </p>
               <div className="text-sm font-semibold text-dark-primary">
                 - Jennifer & Tom R.

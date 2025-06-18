@@ -41,11 +41,11 @@ const Navigation = () => {
           <div className="hidden md:flex space-x-8">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <a className={`text-gray-700 hover:text-earth-primary transition-colors duration-300 font-medium ${
+                <span className={`text-gray-700 hover:text-earth-primary transition-colors duration-300 font-medium cursor-pointer ${
                   location === item.href ? 'text-earth-primary' : ''
                 }`}>
                   {item.label}
-                </a>
+                </span>
               </Link>
             ))}
           </div>
@@ -71,8 +71,8 @@ const Navigation = () => {
                 <div className="flex flex-col space-y-6 mt-8">
                   {navItems.map((item) => (
                     <Link key={item.href} href={item.href}>
-                      <a 
-                        className={`text-lg font-medium transition-colors duration-300 ${
+                      <span 
+                        className={`text-lg font-medium transition-colors duration-300 cursor-pointer ${
                           location === item.href 
                             ? 'text-earth-primary' 
                             : 'text-gray-700 hover:text-earth-primary'
@@ -80,7 +80,7 @@ const Navigation = () => {
                         onClick={() => setIsMobileMenuOpen(false)}
                       >
                         {item.label}
-                      </a>
+                      </span>
                     </Link>
                   ))}
                   <Link href="/contact">
