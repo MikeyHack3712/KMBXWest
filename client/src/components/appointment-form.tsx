@@ -251,7 +251,7 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
                 </Button>
                 <Button 
                   type="submit" 
-                  className="flex-1 bg-gradient-to-r from-earth-primary to-earth-secondary text-white hover:shadow-lg transition-all duration-300"
+                  className="flex-1 bg-gradient-to-r from-gray-800 to-gray-900 text-white hover:shadow-xl transition-all duration-300 border-2 border-gray-700 hover:from-gray-900 hover:to-black shadow-lg"
                   disabled={appointmentMutation.isPending}
                 >
                   {appointmentMutation.isPending ? 'Scheduling...' : 'Schedule Tour'}
