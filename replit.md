@@ -100,6 +100,7 @@ Changelog:
 - June 18, 2025. Updated founders' last name from Thompson to Wellington throughout the website
 - June 18, 2025. Removed specific statistics and dates from about section to keep content more generic and authentic
 - June 18, 2025. Fixed missing icons and numbers in process/benefits sections by updating gradients to dark themes for better visibility
+- June 18, 2025. Added elegant testimonials section with customer reviews and statistics to fill empty space in homepage layout
 ```
 
 ## User Preferences

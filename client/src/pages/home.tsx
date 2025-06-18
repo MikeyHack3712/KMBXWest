@@ -5,6 +5,7 @@ import ProcessSection from '@/components/process-section';
 import VideoSection from '@/components/video-section';
 import AboutSection from '@/components/about-section';
 import AppointmentSection from '@/components/appointment-section';
+import TestimonialsSection from '@/components/testimonials-section';
 import ContactSection from '@/components/contact-section';
 import BlogSection from '@/components/blog-section';
 
@@ -22,6 +23,7 @@ const Home = () => {
       />
       <AboutSection />
       <AppointmentSection />
+      <TestimonialsSection />
       <ContactSection />
       <BlogSection />
     </div>
