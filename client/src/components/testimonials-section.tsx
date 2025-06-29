@@ -5,10 +5,10 @@ import { Card, CardContent } from '@/components/ui/card';
 const TestimonialsSection = () => {
   const testimonials = [
     {
-      name: "Mike and Cori E.",
+      name: "Mike & Cori E.",
       location: "Altedena, CA",
       rating: 5,
-      text: "Our KMBX West home exceeded every expectation. The quality is incredible and the process was so much smoother than traditional construction.",
+      text: "KMBX West Homes made our dream home a reality. The process was seamless and the quality exceeded our expectations.",
       image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
     },
     {
@@ -110,7 +110,7 @@ const TestimonialsSection = () => {
               transition={{ duration: 0.6, delay: index * 0.2 }}
               viewport={{ once: true }}
             >
-              <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 relative bg-white/80 backdrop-blur-sm border border-white/20">
+              <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 relative bg-white/20 backdrop-blur-sm border border-white/40 shadow-lg">
                 <CardContent className="p-8 text-center">
                   <div className="absolute top-4 right-4 text-gray-200">
                     <Quote className="w-8 h-8" />
@@ -124,7 +124,7 @@ const TestimonialsSection = () => {
                   </div>
 
                   {/* Testimonial Text */}
-                  <p className="text-gray-700 mb-6 text-lg leading-relaxed italic">
+                  <p className="text-gray-900 mb-6 text-lg leading-relaxed italic font-medium">
                     "{testimonial.text}"
                   </p>
 
