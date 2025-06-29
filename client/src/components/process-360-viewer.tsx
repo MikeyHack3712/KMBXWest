@@ -19,7 +19,7 @@ const Process360Viewer = () => {
       id: 'design',
       title: 'Design & Planning',
       description: 'Architects and engineers create detailed blueprints and 3D models',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
       duration: '2-4 weeks',
       highlights: ['Custom floor plans', '3D modeling', 'Engineering analysis', 'Permit preparation']
     },
@@ -27,7 +27,7 @@ const Process360Viewer = () => {
       id: 'foundation',
       title: 'Site Preparation',
       description: 'Foundation and utilities are prepared at the installation site',
-      image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
       duration: '1-2 weeks',
       highlights: ['Site survey', 'Foundation pouring', 'Utility connections', 'Access preparation']
     },
@@ -35,7 +35,7 @@ const Process360Viewer = () => {
       id: 'factory',
       title: 'Factory Construction',
       description: 'Modules are built in controlled factory environment with precision',
-      image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
       duration: '6-10 weeks',
       highlights: ['Climate-controlled assembly', 'Quality inspections', 'Interior finishing', 'System testing']
     },
@@ -43,7 +43,7 @@ const Process360Viewer = () => {
       id: 'transport',
       title: 'Transportation',
       description: 'Completed modules are carefully transported to the site',
-      image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671d66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
       duration: '1-3 days',
       highlights: ['Specialized transport', 'Route planning', 'Careful handling', 'Delivery coordination']
     },
@@ -51,7 +51,7 @@ const Process360Viewer = () => {
       id: 'assembly',
       title: 'On-Site Assembly',
       description: 'Modules are positioned and connected to create the complete home',
-      image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1503387837-b154d5074bd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
       duration: '2-5 days',
       highlights: ['Crane placement', 'Module connection', 'Sealing and finishing', 'System integration']
     },
@@ -59,7 +59,7 @@ const Process360Viewer = () => {
       id: 'completion',
       title: 'Final Inspection',
       description: 'Quality checks and final touches before handover',
-      image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
       duration: '1 week',
       highlights: ['Quality inspection', 'Final walkthrough', 'Documentation', 'Key handover']
     }
