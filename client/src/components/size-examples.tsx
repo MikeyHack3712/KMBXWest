@@ -18,7 +18,7 @@ const SizeExamples = () => {
           bedrooms: 1,
           bathrooms: 1,
           price: 65000,
-          image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671d66?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         },
         {
           name: 'Studio Essential',
@@ -27,7 +27,7 @@ const SizeExamples = () => {
           bedrooms: 1,
           bathrooms: 1,
           price: 89000,
-          image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         }
       ],
       floorPlan: (
@@ -61,7 +61,7 @@ const SizeExamples = () => {
           bedrooms: 2,
           bathrooms: 1.5,
           price: 95000,
-          image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         },
         {
           name: 'Family Comfort',
@@ -70,7 +70,7 @@ const SizeExamples = () => {
           bedrooms: 3,
           bathrooms: 2,
           price: 155000,
-          image: 'https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         }
       ],
       floorPlan: (
@@ -110,7 +110,7 @@ const SizeExamples = () => {
           bedrooms: 3,
           bathrooms: 2.5,
           price: 185000,
-          image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         },
         {
           name: 'Luxury Estate',
@@ -119,7 +119,7 @@ const SizeExamples = () => {
           bedrooms: 4,
           bathrooms: 3,
           price: 285000,
-          image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         }
       ],
       floorPlan: (
@@ -162,7 +162,7 @@ const SizeExamples = () => {
           bedrooms: 0,
           bathrooms: 4,
           price: 275000,
-          image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         },
         {
           name: 'Executive Manor',
@@ -171,7 +171,7 @@ const SizeExamples = () => {
           bedrooms: 5,
           bathrooms: 4,
           price: 425000,
-          image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         }
       ],
       floorPlan: (
