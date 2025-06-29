@@ -107,6 +107,7 @@ Changelog:
 - June 18, 2025. Expanded modular vs traditional homes comparison chart with 13 comprehensive data points
 - June 21, 2025. Replaced all founder names (Sandra and Rod Wellington) with KMBX West Homes branding throughout the website
 - June 29, 2025. Combined "Why Modular" page content with Home page for streamlined single-page experience
+- June 29, 2025. Merged "Our Homes" and "Gallery" pages into unified home showcase with Tesla-style filtering and detailed gallery view
 ```
 
 ## User Preferences

@@ -13,7 +13,6 @@ const Navigation = () => {
   const navItems = [
     { href: '/', label: 'Home' },
     { href: '/homes', label: 'Our Homes' },
-    { href: '/gallery', label: 'Gallery' },
     { href: '/about', label: 'About' },
     { href: '/schedule-tour', label: 'Schedule Tour' },
     { href: '/testimonials', label: 'Reviews' },
