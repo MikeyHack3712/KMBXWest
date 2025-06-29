@@ -19,7 +19,7 @@ export const blogPosts: BlogPost[] = [
     author: 'KMBX West Homes',
     date: 'Dec 15, 2023',
     category: 'Technology',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
     readTime: 5
   },
   {
@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
     author: 'KMBX West Homes',
     date: 'Dec 10, 2023',
     category: 'Sustainability',
-    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
     readTime: 7
   },
   {
@@ -41,7 +41,7 @@ export const blogPosts: BlogPost[] = [
     author: 'Guest Expert',
     date: 'Dec 5, 2023',
     category: 'Finance',
-    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
     readTime: 6
   }
 ];
