@@ -9,21 +9,21 @@ const TestimonialsSection = () => {
       location: "Austin, TX",
       rating: 5,
       text: "Our KMBX West home exceeded every expectation. The quality is incredible and the process was so much smoother than traditional construction.",
-      image: "https://images.unsplash.com/photo-1494790108755-2616b612b47c?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+      image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
     },
     {
       name: "David Chen",
       location: "Denver, CO", 
       rating: 5,
       text: "We saved months of construction time and the energy efficiency is amazing. Best decision we ever made for our family.",
-      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
     },
     {
       name: "Sarah Thompson",
       location: "Phoenix, AZ",
       rating: 5,
       text: "The customization options were endless and the team guided us through every step. Our home is exactly what we dreamed of.",
-      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+      image: "https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
     }
   ];
 

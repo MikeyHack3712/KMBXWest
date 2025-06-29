@@ -61,8 +61,8 @@ const AboutSection = () => {
             viewport={{ once: true }}
           >
             <img 
-              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-              alt="Sandra and Rod Thompson, founders" 
+              src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+              alt="KMBX West Homes team" 
               className="rounded-2xl shadow-2xl w-full"
             />
             
