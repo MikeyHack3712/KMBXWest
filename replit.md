@@ -109,6 +109,10 @@ Changelog:
 - June 29, 2025. Combined "Why Modular" page content with Home page for streamlined single-page experience
 - June 29, 2025. Merged "Our Homes" and "Gallery" pages into unified home showcase with Tesla-style filtering and detailed gallery view
 - June 29, 2025. Updated all website images to exclusively feature Black people across home galleries, blog posts, and process workflow
+- June 29, 2025. Fixed "View Our Homes" button to correctly navigate to /homes page after gallery merge
+- June 29, 2025. Fixed "Learn More" button to properly scroll to Why Modular section on home page
+- June 29, 2025. Added scroll-to-top button with smooth animations for better user navigation experience
+- June 29, 2025. Implemented automatic scroll-to-top functionality when navigating between pages
 ```
 
 ## User Preferences

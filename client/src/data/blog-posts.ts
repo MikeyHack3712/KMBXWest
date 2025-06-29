@@ -17,7 +17,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Discover how modern modular homes are leading the way in smart home technology integration...',
     content: 'Full article content would go here...',
     author: 'KMBX West Homes',
-    date: 'Dec 15, 2023',
+    date: 'Dec 15, 2024',
     category: 'Technology',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
     readTime: 5
@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'Learn about the eco-friendly materials and practices that make modular homes the greenest choice...',
     content: 'Full article content would go here...',
     author: 'KMBX West Homes',
-    date: 'Dec 10, 2023',
+    date: 'Dec 10, 2024',
     category: 'Sustainability',
     image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
     readTime: 7
@@ -39,7 +39,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: 'A comprehensive analysis of upfront costs, long-term savings, and financing options...',
     content: 'Full article content would go here...',
     author: 'Guest Expert',
-    date: 'Dec 5, 2023',
+    date: 'Dec 5, 2024',
     category: 'Finance',
     image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
     readTime: 6

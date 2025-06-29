@@ -17,6 +17,8 @@ import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import LiveChatWidget from "@/components/live-chat-widget";
 import SmartChatbot from "@/components/smart-chatbot";
+import ScrollToTop from "@/components/scroll-to-top";
+import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 
 function Router() {
   return (
@@ -36,6 +38,8 @@ function Router() {
 }
 
 function App() {
+  useScrollToTop();
+  
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
@@ -46,6 +50,7 @@ function App() {
           </main>
           <Footer />
           <SmartChatbot />
+          <ScrollToTop />
           <Toaster />
         </div>
       </TooltipProvider>
