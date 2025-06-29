@@ -162,7 +162,7 @@ const SizeExamples = () => {
           bedrooms: 0,
           bathrooms: 4,
           price: 275000,
-          image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         },
         {
           name: 'Executive Manor',
@@ -171,7 +171,7 @@ const SizeExamples = () => {
           bedrooms: 5,
           bathrooms: 4,
           price: 425000,
-          image: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+          image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
         }
       ],
       floorPlan: (
