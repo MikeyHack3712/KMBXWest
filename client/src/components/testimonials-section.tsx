@@ -110,14 +110,14 @@ const TestimonialsSection = () => {
               transition={{ duration: 0.6, delay: index * 0.2 }}
               viewport={{ once: true }}
             >
-              <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 relative bg-white">
-                <CardContent className="p-8">
+              <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 relative bg-white/80 backdrop-blur-sm border border-white/20">
+                <CardContent className="p-8 text-center">
                   <div className="absolute top-4 right-4 text-gray-200">
                     <Quote className="w-8 h-8" />
                   </div>
                   
                   {/* Stars */}
-                  <div className="flex mb-6">
+                  <div className="flex justify-center mb-6">
                     {[...Array(testimonial.rating)].map((_, i) => (
                       <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
                     ))}
@@ -129,11 +129,11 @@ const TestimonialsSection = () => {
                   </p>
 
                   {/* Author */}
-                  <div className="flex items-center">
+                  <div className="flex flex-col items-center">
                     <img 
                       src={testimonial.image} 
                       alt={testimonial.name}
-                      className="w-12 h-12 rounded-full object-cover mr-4"
+                      className="w-12 h-12 rounded-full object-cover mb-3"
                     />
                     <div>
                       <div className="font-semibold text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>

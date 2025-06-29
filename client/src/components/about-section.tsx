@@ -85,7 +85,7 @@ const AboutSection = () => {
                 "KMBX West Homes made our dream home a reality. The process was seamless and the quality exceeded our expectations."
               </p>
               <div className="text-sm font-semibold text-dark-primary">
-                - Jennifer & Tom R.
+                - Mike & Cori E.
               </div>
             </motion.div>
           </motion.div>
