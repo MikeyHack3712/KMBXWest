@@ -105,11 +105,12 @@ Changelog:
 - June 18, 2025. Added Tesla-style home selection system with modular and container homes featuring clean filtering interface
 - June 18, 2025. Updated main hero headline from "The Future of Living is Modular" to "Fast Builds. Forever Homes."
 - June 18, 2025. Expanded modular vs traditional homes comparison chart with 13 comprehensive data points
+- June 21, 2025. Replaced all founder names (Sandra and Rod Wellington) with KMBX West Homes branding throughout the website
 ```
 
 ## User Preferences
 
 ```
 Preferred communication style: Simple, everyday language.
-Company founders: Sandra and Rod Wellington (updated from Sarah and Mike, then from Thompson)
+Company branding: KMBX West Homes (removed individual founder names per user request)
 ```
