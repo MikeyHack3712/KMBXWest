@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
-import WhyModular from "@/pages/why-modular";
+
 import Homes from "@/pages/homes";
 import Gallery from "@/pages/gallery";
 import About from "@/pages/about";
@@ -22,7 +22,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/why-modular" component={WhyModular} />
+
       <Route path="/homes" component={Homes} />
       <Route path="/gallery" component={Gallery} />
       <Route path="/about" component={About} />

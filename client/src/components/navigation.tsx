@@ -12,7 +12,6 @@ const Navigation = () => {
 
   const navItems = [
     { href: '/', label: 'Home' },
-    { href: '/why-modular', label: 'Why Modular' },
     { href: '/homes', label: 'Our Homes' },
     { href: '/gallery', label: 'Gallery' },
     { href: '/about', label: 'About' },

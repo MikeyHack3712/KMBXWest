@@ -106,6 +106,7 @@ Changelog:
 - June 18, 2025. Updated main hero headline from "The Future of Living is Modular" to "Fast Builds. Forever Homes."
 - June 18, 2025. Expanded modular vs traditional homes comparison chart with 13 comprehensive data points
 - June 21, 2025. Replaced all founder names (Sandra and Rod Wellington) with KMBX West Homes branding throughout the website
+- June 29, 2025. Combined "Why Modular" page content with Home page for streamlined single-page experience
 ```
 
 ## User Preferences
