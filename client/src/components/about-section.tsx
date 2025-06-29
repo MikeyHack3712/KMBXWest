@@ -66,28 +66,7 @@ const AboutSection = () => {
               className="rounded-2xl shadow-2xl w-full"
             />
             
-            {/* Floating Testimonial Card */}
-            <motion.div 
-              className="absolute -bottom-8 -left-8 bg-white rounded-xl shadow-xl p-6 max-w-sm animate-float"
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: true }}
-            >
-              <div className="flex items-center mb-3">
-                <div className="flex text-yellow-400 text-sm">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-current" />
-                  ))}
-                </div>
-              </div>
-              <p className="text-gray-600 text-sm mb-3">
-                "KMBX West Homes made our dream home a reality. The process was seamless and the quality exceeded our expectations."
-              </p>
-              <div className="text-sm font-semibold text-dark-primary">
-                - Mike & Cori E.
-              </div>
-            </motion.div>
+
           </motion.div>
         </div>
       </div>

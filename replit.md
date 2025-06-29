@@ -113,6 +113,7 @@ Changelog:
 - June 29, 2025. Fixed "Learn More" button to properly scroll to Why Modular section on home page
 - June 29, 2025. Added scroll-to-top button with smooth animations for better user navigation experience
 - June 29, 2025. Implemented automatic scroll-to-top functionality when navigating between pages
+- June 29, 2025. Removed floating testimonial card from About section per user request
 ```
 
 ## User Preferences
