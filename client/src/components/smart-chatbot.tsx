@@ -100,9 +100,9 @@ const SmartChatbot = () => {
       return 'Site preparation and foundation work are handled locally before your modular home arrives. We work with trusted local contractors to ensure proper foundation and utilities are ready. This is typically completed while your home is being built in our factory, maximizing efficiency.';
     }
     
-    // Company/founders questions
-    if (input.includes('company') || input.includes('founded') || input.includes('wellington') || input.includes('sandra') || input.includes('rod')) {
-      return 'KMBX West Homes was founded by Sandra and Rod Wellington with a vision to revolutionize housing through modular construction. We\'re passionate about providing "Fast Builds. Forever Homes" - combining speed, quality, and sustainability in every home we build.';
+    // Company questions
+    if (input.includes('company') || input.includes('founded') || input.includes('about')) {
+      return 'KMBX West Homes was founded with a vision to revolutionize housing through modular construction. We\'re passionate about providing "Fast Builds. Forever Homes" - combining speed, quality, and sustainability in every home we build.';
     }
     
     // General greetings

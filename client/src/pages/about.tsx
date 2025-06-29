@@ -31,7 +31,7 @@ const About = () => {
     {
       year: '2019',
       title: 'Company Founded',
-      description: 'Sandra and Rod Wellington established KMBX West Homes with a vision to revolutionize homebuilding.'
+      description: 'KMBX West Homes was established with a vision to revolutionize homebuilding through modular construction.'
     },
     {
       year: '2020',
