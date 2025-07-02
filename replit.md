@@ -114,6 +114,7 @@ Changelog:
 - June 29, 2025. Added scroll-to-top button with smooth animations for better user navigation experience
 - June 29, 2025. Implemented automatic scroll-to-top functionality when navigating between pages
 - June 29, 2025. Removed floating testimonial card from About section per user request
+- July 2, 2025. Updated footer copyright from "2023 ModularFuture" to "2025 KMBX West Homes"
 ```
 
 ## User Preferences

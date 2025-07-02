@@ -185,7 +185,7 @@ const Footer = () => {
           viewport={{ once: true }}
         >
           <div className="text-gray-300 text-sm">
-            © 2023 ModularFuture. All rights reserved.
+            © 2025 KMBX West Homes. All rights reserved.
           </div>
           <div className="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-300">
             {legalLinks.map((link, index) => (
