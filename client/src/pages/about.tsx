@@ -13,7 +13,7 @@ const About = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
       {/* Hero Section */}
-      <section className="py-20 pt-32 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
+      <section className="py-2 pt-20 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-8"
@@ -85,7 +85,7 @@ const About = () => {
       </section>
 
       {/* Scope of What We Do Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
+      <section className="py-2 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -187,7 +187,7 @@ const About = () => {
       </section>
 
       {/* The Process Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
+      <section className="py-2 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -282,7 +282,7 @@ const About = () => {
       </section>
 
       {/* Modular Home at Scale Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
+      <section className="py-2 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -329,7 +329,7 @@ const About = () => {
 
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-earth-primary to-earth-secondary">
+      <section className="py-2 bg-gradient-to-r from-earth-primary to-earth-secondary">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}

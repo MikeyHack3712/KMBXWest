@@ -7,7 +7,7 @@ const Home = () => {
       <HeroSection />
       
       {/* Introduction Section */}
-      <section className="py-8 bg-gradient-to-br from-blue-50/30 to-sky-50/30">
+      <section className="py-2 bg-gradient-to-br from-blue-50/30 to-sky-50/30">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl border border-blue-100/50 p-8 md:p-12">
             <div className="text-center space-y-4">
