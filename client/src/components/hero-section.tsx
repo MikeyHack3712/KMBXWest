@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Clock, Home, Leaf, ChevronDown } from 'lucide-react';
 import { Link } from 'wouter';
+import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
 
 const HeroSection = () => {
   const benefits = [
@@ -23,12 +24,26 @@ const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+        {/* Logo */}
+        <motion.div
+          className="flex justify-center mb-8"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <img 
+            src={logoPath} 
+            alt="KMBX West" 
+            className="h-20 w-20 md:h-24 md:w-24"
+          />
+        </motion.div>
+        
         <motion.h1 
           className="text-5xl md:text-7xl font-bold mb-6"
           style={{ fontFamily: 'Space Grotesk, sans-serif' }}
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
         >
           Fast Builds.<br/>
           <span className="text-gradient">Forever Homes.</span>
@@ -38,7 +53,7 @@ const HeroSection = () => {
           className="text-xl md:text-2xl mb-8 text-white"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
         >
           Discover modular homes that look and feel like traditional homes, built with modern precision and care
         </motion.p>
@@ -48,7 +63,7 @@ const HeroSection = () => {
           className="flex flex-wrap justify-center gap-6 mb-12"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
+          transition={{ duration: 0.8, delay: 0.6 }}
         >
           {benefits.map((benefit, index) => (
             <div 
@@ -66,11 +81,11 @@ const HeroSection = () => {
           className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
+          transition={{ duration: 0.8, delay: 0.8 }}
         >
           <Link href="/homes">
             <Button 
-              className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
             >
               Explore Our Homes
             </Button>

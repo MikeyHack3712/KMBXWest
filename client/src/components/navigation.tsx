@@ -36,14 +36,10 @@ const Navigation = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          {/* Logo */}
+          {/* Logo - removed per user request */}
           <Link href="/">
-            <div className="cursor-pointer">
-              <img 
-                src={logoPath} 
-                alt="KMBX West" 
-                className="h-10 w-auto"
-              />
+            <div className="font-bold text-xl text-dark-primary cursor-pointer" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              KMBX West
             </div>
           </Link>
 

@@ -150,6 +150,9 @@ Changelog:
 - July 4, 2025. Replaced earth-primary color references with blue-600/blue-700 gradients for unified visual brand identity
 - July 4, 2025. Added official KMBX West circular logo to header navigation replacing text-based logo
 - July 4, 2025. Updated all navigation menu hover states and active states to use blue color scheme for consistency
+- July 4, 2025. Moved KMBX West logo from header navigation to hero section center, positioned above "Fast Builds." heading
+- July 4, 2025. Restored text-based "KMBX West" branding in header navigation after logo relocation to hero section
+- July 4, 2025. Updated hero section button styling to use blue gradient consistent with overall design theme
 ```
 
 ## User Preferences
