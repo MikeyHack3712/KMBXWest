@@ -49,7 +49,7 @@ const AppointmentSection = () => {
           </p>
           <Button 
             onClick={() => setIsFormOpen(true)}
-            className="bg-gradient-to-r from-gray-800 to-gray-900 text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-gray-700 hover:from-gray-900 hover:to-black"
+            className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
           >
             Book Your Consultation
           </Button>
@@ -67,7 +67,7 @@ const AppointmentSection = () => {
             >
               <Card className="text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 group h-full">
                 <CardContent className="p-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-gray-800 to-gray-900 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg border-2 border-gray-700">
+                  <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg border-2 border-blue-500">
                     <benefit.icon className="text-white w-8 h-8 drop-shadow-lg" />
                   </div>
                   <h3 className="text-lg font-semibold mb-3 text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
@@ -140,7 +140,7 @@ const AppointmentSection = () => {
               >
                 <Button 
                   onClick={() => setIsFormOpen(true)}
-                  className="bg-gradient-to-r from-gray-800 to-gray-900 text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-gray-700 hover:from-gray-900 hover:to-black"
+                  className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
                 >
                   Schedule Your Consultation
                 </Button>
