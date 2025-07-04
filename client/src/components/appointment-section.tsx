@@ -12,27 +12,27 @@ const AppointmentSection = () => {
     {
       icon: Calendar,
       title: 'Flexible Scheduling',
-      description: 'Choose from morning, afternoon, or weekend appointments'
+      description: 'Choose from morning, afternoon, or weekend consultations'
     },
     {
       icon: Clock,
-      title: 'Personal Consultation',
-      description: 'One-on-one time with our modular home specialists'
-    },
-    {
-      icon: MapPin,
-      title: 'Model Home Tours',
-      description: 'See our fully furnished display homes in person'
+      title: 'Expert Guidance',
+      description: 'One-on-one consultation with our modular home specialists'
     },
     {
       icon: CheckCircle,
-      title: 'Custom Planning',
-      description: 'Discuss your specific needs and customization options'
+      title: 'Project Planning',
+      description: 'Discuss your vision, budget, and timeline requirements'
+    },
+    {
+      icon: MapPin,
+      title: 'Site Assessment',
+      description: 'Professional evaluation of your building site and requirements'
     }
   ];
 
   return (
-    <section id="schedule-tour-section" className="py-20 bg-gradient-to-br from-blue-50 to-white">
+    <section id="schedule-consultation-section" className="py-20 bg-gradient-to-br from-blue-50 to-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16"
@@ -42,16 +42,16 @@ const AppointmentSection = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-            Schedule Your Tour
+            Schedule Your Consultation
           </h2>
           <p className="text-xl text-gray-800 max-w-3xl mx-auto mb-8">
-            Experience the future of home building. Book a personalized tour of our model homes and discover why modular is the smart choice for modern living.
+            Start your modular home journey with a personalized consultation. Our experts will guide you through the process and help bring your vision to life.
           </p>
           <Button 
             onClick={() => setIsFormOpen(true)}
             className="bg-gradient-to-r from-gray-800 to-gray-900 text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-gray-700 hover:from-gray-900 hover:to-black"
           >
-            Book Your Tour Now
+            Book Your Consultation
           </Button>
         </motion.div>
 
@@ -91,7 +91,7 @@ const AppointmentSection = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h3 className="text-3xl font-bold text-dark-primary mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                What to Expect During Your Visit
+                What to Expect During Your Consultation
               </h3>
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
@@ -99,8 +99,8 @@ const AppointmentSection = () => {
                     1
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Model Home Tour</h4>
-                    <p className="text-gray-800">Walk through our fully furnished display homes to see the quality and craftsmanship up close.</p>
+                    <h4 className="font-semibold text-dark-primary mb-2">Vision Discussion</h4>
+                    <p className="text-gray-800">Share your ideas and requirements while we explore possibilities for your modular home project.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -108,8 +108,8 @@ const AppointmentSection = () => {
                     2
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Design Consultation</h4>
-                    <p className="text-gray-800">Meet with our design team to discuss your vision and explore customization options.</p>
+                    <h4 className="font-semibold text-dark-primary mb-2">Site Evaluation</h4>
+                    <p className="text-gray-800">Review your building site requirements and discuss feasibility and construction methods.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -117,8 +117,8 @@ const AppointmentSection = () => {
                     3
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Pricing & Timeline</h4>
-                    <p className="text-gray-800">Get detailed information about costs, financing options, and project timelines.</p>
+                    <h4 className="font-semibold text-dark-primary mb-2">Project Planning</h4>
+                    <p className="text-gray-800">Discuss budget considerations, timeline expectations, and design preferences.</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -127,7 +127,7 @@ const AppointmentSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-dark-primary mb-2">Next Steps</h4>
-                    <p className="text-gray-800">Learn about the building process and how to get started on your modular home journey.</p>
+                    <p className="text-gray-800">Outline the path forward and establish a clear plan for your modular construction project.</p>
                   </div>
                 </div>
               </div>
@@ -142,11 +142,11 @@ const AppointmentSection = () => {
                   onClick={() => setIsFormOpen(true)}
                   className="bg-gradient-to-r from-gray-800 to-gray-900 text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-gray-700 hover:from-gray-900 hover:to-black"
                 >
-                  Schedule Your Tour
+                  Schedule Your Consultation
                 </Button>
               </motion.div>
               <p className="text-sm text-gray-700 mt-4">
-                Tours typically last 60-90 minutes
+                Consultations typically last 45-60 minutes
               </p>
             </div>
           </div>

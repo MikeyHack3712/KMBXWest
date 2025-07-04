@@ -104,7 +104,7 @@ const FAQ = () => {
                   Contact Us
                 </a>
                 <a 
-                  href="/contact#schedule-tour" 
+                  href="/contact#schedule-consultation" 
                   className="inline-flex items-center justify-center px-8 py-3 border-2 border-earth-primary text-earth-primary font-semibold rounded-full hover:bg-earth-primary hover:text-white transition-all duration-300"
                 >
                   Schedule Consultation

@@ -123,6 +123,7 @@ Changelog:
 - July 4, 2025. Modified chatbot to focus on design styles and construction process rather than pricing discussions
 - July 4, 2025. Completely rebuilt About page with new content focusing on KMBX WEST as project management service provider
 - July 4, 2025. Added professional services sections highlighting 60+ years combined experience in construction, development, finance, legal, and sales
+- July 4, 2025. Changed all "Schedule Tour" functionality to "Schedule Consultation" with consultation-focused content and messaging
 ```
 
 ## User Preferences

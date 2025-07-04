@@ -56,13 +56,13 @@ const Contact = () => {
     }
   ];
 
-  // Handle hash navigation to scroll to schedule tour section
+  // Handle hash navigation to scroll to schedule consultation section
   useEffect(() => {
-    if (window.location.hash === '#schedule-tour') {
+    if (window.location.hash === '#schedule-consultation') {
       setTimeout(() => {
-        const scheduleTourSection = document.querySelector('#schedule-tour-section');
-        if (scheduleTourSection) {
-          scheduleTourSection.scrollIntoView({ behavior: 'smooth' });
+        const scheduleConsultationSection = document.querySelector('#schedule-consultation-section');
+        if (scheduleConsultationSection) {
+          scheduleConsultationSection.scrollIntoView({ behavior: 'smooth' });
         }
       }, 100);
     }

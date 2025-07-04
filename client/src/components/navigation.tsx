@@ -55,19 +55,19 @@ const Navigation = () => {
             <Button 
               className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105 shadow-md"
               onClick={() => {
-                // If we're on contact page, scroll to schedule tour section
+                // If we're on contact page, scroll to schedule consultation section
                 if (location === '/contact') {
-                  const scheduleTourSection = document.querySelector('#schedule-tour-section');
-                  if (scheduleTourSection) {
-                    scheduleTourSection.scrollIntoView({ behavior: 'smooth' });
+                  const scheduleConsultationSection = document.querySelector('#schedule-consultation-section');
+                  if (scheduleConsultationSection) {
+                    scheduleConsultationSection.scrollIntoView({ behavior: 'smooth' });
                   }
                 } else {
-                  // Navigate to contact page with hash to scroll to schedule tour section
-                  window.location.href = '/contact#schedule-tour';
+                  // Navigate to contact page with hash to scroll to schedule consultation section
+                  window.location.href = '/contact#schedule-consultation';
                 }
               }}
             >
-              Schedule Tour
+              Schedule Consultation
             </Button>
           </div>
 
@@ -99,18 +99,18 @@ const Navigation = () => {
                     className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold mt-4 shadow-md"
                     onClick={() => {
                       setIsMobileMenuOpen(false);
-                      // Navigate to contact page or scroll to schedule tour section
+                      // Navigate to contact page or scroll to schedule consultation section
                       if (location === '/contact') {
-                        const scheduleTourSection = document.querySelector('#schedule-tour-section');
-                        if (scheduleTourSection) {
-                          scheduleTourSection.scrollIntoView({ behavior: 'smooth' });
+                        const scheduleConsultationSection = document.querySelector('#schedule-consultation-section');
+                        if (scheduleConsultationSection) {
+                          scheduleConsultationSection.scrollIntoView({ behavior: 'smooth' });
                         }
                       } else {
-                        window.location.href = '/contact#schedule-tour';
+                        window.location.href = '/contact#schedule-consultation';
                       }
                     }}
                   >
-                    Schedule Tour
+                    Schedule Consultation
                   </Button>
                 </div>
               </SheetContent>

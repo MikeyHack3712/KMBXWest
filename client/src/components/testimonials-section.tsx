@@ -166,7 +166,7 @@ const TestimonialsSection = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => {
-              const appointmentSection = document.getElementById('schedule-tour-section');
+              const appointmentSection = document.getElementById('schedule-consultation-section');
               if (appointmentSection) {
                 appointmentSection.scrollIntoView({ behavior: 'smooth' });
               }
