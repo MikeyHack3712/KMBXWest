@@ -6,7 +6,7 @@ const Consultation = () => {
   const [isAppointmentFormOpen, setIsAppointmentFormOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-stone-50 to-amber-50 pt-20">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50 pt-20">
       <AppointmentSection />
       <AppointmentForm 
         isOpen={isAppointmentFormOpen} 
