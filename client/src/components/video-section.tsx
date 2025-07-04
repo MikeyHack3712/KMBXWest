@@ -161,22 +161,22 @@ const VideoSection = ({
                     />
                   )}
                 </div>
+                {/* Add description section for single images only */}
+                {useImageOnly && !sideBySideImages && (
+                  <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
+                    <div className="flex items-center mb-3">
+                      <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                      <h3 className="font-semibold text-gray-900 text-lg">Construction Excellence</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed">
+                      {customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques."}
+                    </p>
+                  </div>
+                )}
               </div>
             </div>
           )}
-          
-          {/* Image caption for single image mode only */}
-          {useImageOnly && !sideBySideImages && (
-            <motion.p 
-              className="text-center text-gray-600 text-sm mt-4 max-w-4xl mx-auto"
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: true }}
-            >
-              {customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques."}
-            </motion.p>
-          )}
+
         </motion.div>
       </div>
     </section>
