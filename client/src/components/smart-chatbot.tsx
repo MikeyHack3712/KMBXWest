@@ -85,9 +85,9 @@ const SmartChatbot = () => {
       return 'Great news! Modular homes are now eligible for conventional mortgages and standard appraisals, just like traditional homes. Most major lenders accept modular construction, and financing options are widely available.';
     }
     
-    // Appointment/tour questions
-    if (input.includes('appointment') || input.includes('tour') || input.includes('visit') || input.includes('schedule') || input.includes('meet')) {
-      return 'I\'d love to help you schedule a consultation! You can book an appointment using our scheduling system on the website - just click "Schedule Tour" in the navigation or scroll to the appointment section. Our team will be happy to show you our homes and answer all your questions in person.';
+    // Appointment/consultation questions
+    if (input.includes('appointment') || input.includes('consultation') || input.includes('visit') || input.includes('schedule') || input.includes('meet')) {
+      return 'I\'d be happy to help you schedule a consultation! You can book an appointment using our contact form or consultation section on the website. Our team will be happy to discuss your modular home project and answer all your questions about design styles, construction, and project management services.';
     }
     
     // Location/delivery questions
@@ -112,11 +112,11 @@ const SmartChatbot = () => {
     
     // Thank you
     if (input.includes('thank') || input.includes('thanks')) {
-      return 'You\'re very welcome! I\'m here anytime you have questions about modular homes. Feel free to ask about pricing, features, or schedule a tour to see our homes in person. We\'re excited to help you find your perfect home!';
+      return 'You\'re very welcome! I\'m here anytime you have questions about modular homes. Feel free to ask about design styles, features, or schedule a consultation to discuss your project. We\'re excited to help you find your perfect home!';
     }
     
     // Default helpful response
-    return 'I\'d be happy to help you with information about KMBX West Homes! I can tell you about our home models and pricing ($65k-$425k), the advantages of modular construction (faster, cheaper, better quality), customization options, or help you schedule a consultation. What would you like to know more about?';
+    return 'I\'d be happy to help you with information about KMBX West Homes! I can tell you about our home models and design styles, the advantages of modular construction, customization options, or help you schedule a consultation. What would you like to know more about?';
   };
 
   const sendMessage = async () => {

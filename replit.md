@@ -124,6 +124,9 @@ Changelog:
 - July 4, 2025. Completely rebuilt About page with new content focusing on KMBX WEST as project management service provider
 - July 4, 2025. Added professional services sections highlighting 60+ years combined experience in construction, development, finance, legal, and sales
 - July 4, 2025. Changed all "Schedule Tour" functionality to "Schedule Consultation" with consultation-focused content and messaging
+- July 4, 2025. Completely removed all tour-related content and "Ready to start your journey" section per user request
+- July 4, 2025. Deleted schedule-tour page and removed tour references from chatbot responses
+- July 4, 2025. Simplified contact section to focus only on contact information without tour scheduling
 ```
 
 ## User Preferences

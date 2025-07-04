@@ -191,7 +191,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
                     }}
                   >
                     <Calendar className="w-4 h-4 mr-2" />
-                    Schedule Tour
+                    Schedule Consultation
                   </Button>
                   <Button 
                     className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white hover:shadow-lg"
