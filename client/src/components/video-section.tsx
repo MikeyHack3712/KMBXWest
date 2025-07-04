@@ -39,7 +39,7 @@ const VideoSection = ({
   const displayImage = customImage === 'modular-design' ? modularDesignImage : heroImage;
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-12"
@@ -64,82 +64,104 @@ const VideoSection = ({
           viewport={{ once: true }}
         >
           {useImageOnly && sideBySideImages ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="space-y-4">
-                <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-                  <img 
-                    src={modularDesignImage}
-                    alt="Modular home design optimization"
-                    className="w-full h-full object-cover"
-                  />
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+              <motion.div 
+                className="group"
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.8, delay: 0.2 }}
+                viewport={{ once: true }}
+              >
+                <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+                  <div className="aspect-[4/3] relative overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 to-sky-600/10 z-10"></div>
+                    <img 
+                      src={modularDesignImage}
+                      alt="Modular home design optimization"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
+                    <div className="flex items-center mb-3">
+                      <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                      <h3 className="font-semibold text-gray-900 text-lg">Space Optimization</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed">
+                      These Modular designs optimize space and resources by emphasizing vertical layouts and minimizing the need for excessive elements.
+                    </p>
+                  </div>
                 </div>
-                <motion.p 
-                  className="text-center text-gray-600 text-sm"
-                  initial={{ opacity: 0 }}
-                  whileInView={{ opacity: 1 }}
-                  transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: true }}
-                >
-                  These Modular designs optimize space and resources by emphasizing vertical layouts and minimizing the need for excessive elements.
-                </motion.p>
-              </div>
-              <div className="space-y-4">
-                <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-                  <img 
-                    src={kitchenInteriorImage}
-                    alt="Modular home interior kitchen design"
-                    className="w-full h-full object-cover"
-                  />
+              </motion.div>
+              
+              <motion.div 
+                className="group"
+                initial={{ opacity: 0, x: 30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.8, delay: 0.4 }}
+                viewport={{ once: true }}
+              >
+                <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+                  <div className="aspect-[4/3] relative overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-br from-green-600/10 to-emerald-600/10 z-10"></div>
+                    <img 
+                      src={kitchenInteriorImage}
+                      alt="Modular home interior kitchen design"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-6 bg-gradient-to-br from-white to-green-50/30">
+                    <div className="flex items-center mb-3">
+                      <div className="w-2 h-2 bg-gradient-to-r from-green-600 to-green-700 rounded-full mr-3"></div>
+                      <h3 className="font-semibold text-gray-900 text-lg">Interior Excellence</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed">
+                      Modular home interior design featuring spacious kitchens with premium modular furniture and contemporary finishes.
+                    </p>
+                  </div>
                 </div>
-                <motion.p 
-                  className="text-center text-gray-600 text-sm"
-                  initial={{ opacity: 0 }}
-                  whileInView={{ opacity: 1 }}
-                  transition={{ duration: 0.6, delay: 0.5 }}
-                  viewport={{ once: true }}
-                >
-                  Modular home interior design of a large kitchen with modular furniture in white color.
-                </motion.p>
-              </div>
+              </motion.div>
             </div>
           ) : (
-            <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-              {useImageOnly ? (
-                <>
-                  <img 
-                    src={displayImage}
-                    alt={customImage === 'modular-design' ? "Modular home design optimization" : "Modern modular home construction"}
-                    className="w-full h-full object-cover"
-                  />
-                </>
-              ) : !isPlaying ? (
-              <>
-                <img 
-                  src={thumbnailUrl}
-                  alt="Video thumbnail"
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-                  <motion.button
-                    onClick={handlePlayVideo}
-                    className="bg-white/20 backdrop-blur-sm rounded-full p-6 border-2 border-white/40 hover:bg-white/30 transition-all duration-300"
-                    whileHover={{ scale: 1.1 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <PlayCircle className="w-16 h-16 text-white" />
-                  </motion.button>
+            <div className="max-w-4xl mx-auto">
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 hover:scale-[1.01] hover:shadow-3xl">
+                <div className="aspect-[16/10] relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 to-sky-600/10 z-10"></div>
+                  {useImageOnly ? (
+                    <img 
+                      src={displayImage}
+                      alt={customImage === 'modular-design' ? "Modular home design optimization" : "Modern modular home construction"}
+                      className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                    />
+                  ) : !isPlaying ? (
+                    <>
+                      <img 
+                        src={thumbnailUrl}
+                        alt="Video thumbnail"
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
+                        <motion.button
+                          onClick={handlePlayVideo}
+                          className="bg-white/20 backdrop-blur-sm rounded-full p-6 border-2 border-white/40 hover:bg-white/30 transition-all duration-300"
+                          whileHover={{ scale: 1.1 }}
+                          whileTap={{ scale: 0.95 }}
+                        >
+                          <PlayCircle className="w-16 h-16 text-white" />
+                        </motion.button>
+                      </div>
+                    </>
+                  ) : (
+                    <iframe
+                      src={embedUrl}
+                      className="w-full h-full"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                      title="YouTube video"
+                    />
+                  )}
                 </div>
-              </>
-            ) : (
-              <iframe
-                src={embedUrl}
-                className="w-full h-full"
-                frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-                title="YouTube video"
-              />
-            )}
+              </div>
             </div>
           )}
           
