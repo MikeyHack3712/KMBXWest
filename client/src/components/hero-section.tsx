@@ -34,7 +34,7 @@ const HeroSection = () => {
           <img 
             src={logoPath} 
             alt="KMBX West" 
-            className="h-20 w-20 md:h-24 md:w-24"
+            className="h-32 w-32 md:h-40 md:w-40"
           />
         </motion.div>
         
