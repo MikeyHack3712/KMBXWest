@@ -7,6 +7,7 @@ import { Bed, Bath, Square, Calendar, Home, X, Clock, Zap, Settings, Eye, Heart 
 import { useState } from 'react';
 import AppointmentForm from './appointment-form';
 import type { HomeData } from '@/data/homes';
+import { Link } from 'wouter';
 
 interface HomeDetailModalProps {
   home: HomeData | null;
@@ -182,17 +183,16 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <Button 
-                    variant="outline" 
-                    className="border-earth-primary text-earth-primary hover:bg-earth-primary hover:text-white"
-                    onClick={() => {
-                      onClose();
-                      setIsAppointmentFormOpen(true);
-                    }}
-                  >
-                    <Calendar className="w-4 h-4 mr-2" />
-                    Schedule Consultation
-                  </Button>
+                  <Link href="/consultation">
+                    <Button 
+                      variant="outline" 
+                      className="border-earth-primary text-earth-primary hover:bg-earth-primary hover:text-white"
+                      onClick={onClose}
+                    >
+                      <Calendar className="w-4 h-4 mr-2" />
+                      Schedule Consultation
+                    </Button>
+                  </Link>
                   <Button 
                     className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white hover:shadow-lg"
                     onClick={() => {

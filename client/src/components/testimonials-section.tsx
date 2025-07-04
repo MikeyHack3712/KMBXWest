@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Star, Quote } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import { Link } from 'wouter';
 
 const TestimonialsSection = () => {
   const testimonials = [
@@ -161,19 +162,15 @@ const TestimonialsSection = () => {
           <p className="text-lg text-gray-600 mb-6">
             Ready to join hundreds of satisfied homeowners?
           </p>
-          <motion.button
-            className="bg-gradient-to-r from-gray-800 to-gray-900 text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-gray-700 hover:from-gray-900 hover:to-black"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            onClick={() => {
-              const appointmentSection = document.getElementById('schedule-consultation-section');
-              if (appointmentSection) {
-                appointmentSection.scrollIntoView({ behavior: 'smooth' });
-              }
-            }}
-          >
-            Start Your Journey Today
-          </motion.button>
+          <Link href="/consultation">
+            <motion.button
+              className="bg-gradient-to-r from-gray-800 to-gray-900 text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-gray-700 hover:from-gray-900 hover:to-black"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Start Your Journey Today
+            </motion.button>
+          </Link>
         </motion.div>
       </div>
     </section>

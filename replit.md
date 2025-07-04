@@ -131,6 +131,8 @@ Changelog:
 - July 4, 2025. Created dedicated consultation page (/consultation) completely separate from contact page
 - July 4, 2025. Added "Consultation" to main navigation menu and updated all Schedule Consultation buttons to navigate to new page
 - July 4, 2025. Removed all consultation scheduling functionality from contact page to maintain clear separation
+- July 4, 2025. Restored Schedule Consultation button functionality throughout the website to navigate to dedicated consultation page
+- July 4, 2025. Updated all Schedule Consultation buttons in About, FAQ, Testimonials, and Home Detail Modal to use Link navigation to /consultation
 ```
 
 ## User Preferences

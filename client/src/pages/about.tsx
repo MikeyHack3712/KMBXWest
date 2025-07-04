@@ -311,7 +311,7 @@ const About = () => {
               Let's work together to bring your modular construction vision to life with professional project management from start to finish.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact">
+              <Link href="/consultation">
                 <Button size="lg" variant="secondary" className="bg-white text-earth-primary hover:bg-gray-100 font-semibold px-8 py-4">
                   <Calendar className="w-5 h-5 mr-2" />
                   Schedule Consultation
