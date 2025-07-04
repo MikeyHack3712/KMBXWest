@@ -1,19 +1,22 @@
 import { motion } from 'framer-motion';
 import { Play, PlayCircle } from 'lucide-react';
 import { useState } from 'react';
+import heroImage from '@assets/AdobeStock_933071008-2048x1148_1751628477635.jpeg';
 
 interface VideoSectionProps {
   title?: string;
   description?: string;
-  videoId: string;
+  videoId?: string;
   thumbnail?: string;
+  useImageOnly?: boolean;
 }
 
 const VideoSection = ({ 
   title = "See Our Homes in Action", 
   description = "Watch our virtual tours and construction process", 
   videoId,
-  thumbnail 
+  thumbnail,
+  useImageOnly = false
 }: VideoSectionProps) => {
   const [isPlaying, setIsPlaying] = useState(false);
 
@@ -21,8 +24,8 @@ const VideoSection = ({
     setIsPlaying(true);
   };
 
-  const embedUrl = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
-  const thumbnailUrl = thumbnail || `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
+  const embedUrl = videoId ? `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1` : '';
+  const thumbnailUrl = thumbnail || (videoId ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg` : heroImage);
 
   return (
     <section className="py-20 bg-white">
@@ -50,7 +53,13 @@ const VideoSection = ({
           viewport={{ once: true }}
         >
           <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-            {!isPlaying ? (
+            {useImageOnly ? (
+              <img 
+                src={heroImage}
+                alt="Modern modular home construction"
+                className="w-full h-full object-cover"
+              />
+            ) : !isPlaying ? (
               <>
                 <img 
                   src={thumbnailUrl}

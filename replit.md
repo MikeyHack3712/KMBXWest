@@ -134,6 +134,9 @@ Changelog:
 - July 4, 2025. Restored Schedule Consultation button functionality throughout the website to navigate to dedicated consultation page
 - July 4, 2025. Updated all Schedule Consultation buttons in About, FAQ, Testimonials, and Home Detail Modal to use Link navigation to /consultation
 - July 4, 2025. Restructured navigation to make Consultation a subnavigation item under Contact with dropdown menu functionality
+- July 4, 2025. Updated hero section content to replace "see our Homes come to life" with "Modular building offers a technological advantage to construction"
+- July 4, 2025. Removed "watch virtual tours and learn about our construction process" description text
+- July 4, 2025. Replaced YouTube video with static image display using provided Adobe Stock image of modern modular construction
 ```
 
 ## User Preferences

@@ -9,9 +9,9 @@ const Home = () => {
     <div className="pt-16">
       <HeroSection />
       <VideoSection 
-        title="See Our Homes Come to Life"
-        description="Watch virtual tours and learn about our construction process"
-        videoId="tui3ig3GZg0"
+        title="Modular building offers a technological advantage to construction"
+        description=""
+        useImageOnly={true}
       />
       <motion.div
         initial={{ opacity: 0 }}
