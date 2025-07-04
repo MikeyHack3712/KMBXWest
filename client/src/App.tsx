@@ -10,7 +10,6 @@ import Homes from "@/pages/homes";
 
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
-import Consultation from "@/pages/consultation";
 import FAQ from "@/pages/faq";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
@@ -28,7 +27,6 @@ function Router() {
 
       <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
-      <Route path="/consultation" component={Consultation} />
       <Route path="/faq" component={FAQ} />
       <Route component={NotFound} />
     </Switch>

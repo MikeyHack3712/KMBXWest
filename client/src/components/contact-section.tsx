@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useForm } from 'react-hook-form';
@@ -10,7 +9,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
-import { Calendar, Clock, MapPin, Users, Car, Phone, Mail, MapPinIcon, ClockIcon } from 'lucide-react';
+import { Phone, Mail, MapPinIcon, ClockIcon, MessageSquare, Send } from 'lucide-react';
 import { apiRequest } from '@/lib/queryClient';
 import { useToast } from '@/hooks/use-toast';
 import { insertContactSchema } from '@shared/schema';
@@ -74,10 +73,10 @@ const ContactSection = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-            Get in Touch
+            Contact Us
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Contact us to discuss your modular home project and consultation needs
+            Have questions about our modular homes? We'd love to hear from you. Send us a message and we'll get back to you promptly.
           </p>
         </motion.div>
 
@@ -91,9 +90,15 @@ const ContactSection = () => {
           >
             <Card className="shadow-lg">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-semibold mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                  Get In Touch
-                </h3>
+                <div className="flex items-center mb-6">
+                  <MessageSquare className="w-6 h-6 text-earth-primary mr-3" />
+                  <h3 className="text-2xl font-semibold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    Send Us a Message
+                  </h3>
+                </div>
+                <p className="text-gray-600 mb-8">
+                  Have questions about our modular homes? We're here to help. Fill out the form below and we'll get back to you promptly.
+                </p>
                 <Form {...form}>
                   <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                     <div className="grid sm:grid-cols-2 gap-4">
@@ -104,7 +109,11 @@ const ContactSection = () => {
                           <FormItem>
                             <FormLabel>First Name</FormLabel>
                             <FormControl>
-                              <Input placeholder="John" {...field} />
+                              <Input 
+                                placeholder="Your first name" 
+                                className="bg-white border-gray-300 focus:border-earth-primary focus:ring-1 focus:ring-earth-primary"
+                                {...field} 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -117,7 +126,11 @@ const ContactSection = () => {
                           <FormItem>
                             <FormLabel>Last Name</FormLabel>
                             <FormControl>
-                              <Input placeholder="Doe" {...field} />
+                              <Input 
+                                placeholder="Your last name" 
+                                className="bg-white border-gray-300 focus:border-earth-primary focus:ring-1 focus:ring-earth-primary"
+                                {...field} 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -130,9 +143,14 @@ const ContactSection = () => {
                       name="email"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Email</FormLabel>
+                          <FormLabel>Email Address</FormLabel>
                           <FormControl>
-                            <Input type="email" placeholder="john@example.com" {...field} />
+                            <Input 
+                              type="email" 
+                              placeholder="your.email@example.com" 
+                              className="bg-white border-gray-300 focus:border-earth-primary focus:ring-1 focus:ring-earth-primary"
+                              {...field} 
+                            />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -144,9 +162,14 @@ const ContactSection = () => {
                       name="phone"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Phone</FormLabel>
+                          <FormLabel>Phone Number (Optional)</FormLabel>
                           <FormControl>
-                            <Input type="tel" placeholder="(555) 123-4567" {...field} />
+                            <Input 
+                              type="tel" 
+                              placeholder="(555) 123-4567" 
+                              className="bg-white border-gray-300 focus:border-earth-primary focus:ring-1 focus:ring-earth-primary"
+                              {...field} 
+                            />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
