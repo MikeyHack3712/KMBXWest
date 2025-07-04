@@ -54,11 +54,13 @@ const VideoSection = ({
         >
           <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
             {useImageOnly ? (
-              <img 
-                src={heroImage}
-                alt="Modern modular home construction"
-                className="w-full h-full object-cover"
-              />
+              <>
+                <img 
+                  src={heroImage}
+                  alt="Modern modular home construction"
+                  className="w-full h-full object-cover"
+                />
+              </>
             ) : !isPlaying ? (
               <>
                 <img 
@@ -88,6 +90,19 @@ const VideoSection = ({
               />
             )}
           </div>
+          
+          {/* Image caption for image-only mode */}
+          {useImageOnly && (
+            <motion.p 
+              className="text-center text-gray-600 text-sm mt-4 max-w-2xl mx-auto"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              viewport={{ once: true }}
+            >
+              A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques.
+            </motion.p>
+          )}
         </motion.div>
       </div>
     </section>

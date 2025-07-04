@@ -137,6 +137,7 @@ Changelog:
 - July 4, 2025. Updated hero section content to replace "see our Homes come to life" with "Modular building offers a technological advantage to construction"
 - July 4, 2025. Removed "watch virtual tours and learn about our construction process" description text
 - July 4, 2025. Replaced YouTube video with static image display using provided Adobe Stock image of modern modular construction
+- July 4, 2025. Added descriptive caption below image frame explaining modular construction site and building techniques
 ```
 
 ## User Preferences
