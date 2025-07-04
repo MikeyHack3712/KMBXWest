@@ -6,6 +6,7 @@ import { Link } from 'wouter';
 import aboutImage from '@assets/AdobeStock_1018489625-scaled_1751622512457.jpeg';
 import scopeImage1 from '@assets/AdobeStock_977338453-scaled_1751623119395.jpeg';
 import scopeImage2 from '@assets/AdobeStock_845254034-2048x1148_1751623122744.jpeg';
+import modularScaleImage from '@assets/AdobeStock_1268733767-2048x1148_1751623679837.jpeg';
 
 const About = () => {
   const experienceAreas = [
@@ -255,8 +256,53 @@ const About = () => {
         </div>
       </section>
 
+      {/* Modular Home at Scale Section */}
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div 
+            className="text-center mb-16"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              Modular Home at Scale
+            </h2>
+          </motion.div>
+
+          <motion.div
+            className="max-w-6xl mx-auto"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            viewport={{ once: true }}
+          >
+            <div className="relative">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl">
+                <img 
+                  src={modularScaleImage} 
+                  alt="Modular white house, hilltop view, evening light, landscaping" 
+                  className="w-full h-auto object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+                
+                {/* Description overlay */}
+                <div className="absolute bottom-0 left-0 right-0 p-8">
+                  <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-lg">
+                    <p className="text-gray-800 text-lg italic text-center leading-relaxed" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                      Modular white house, hilltop view, evening light, landscaping
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Experience Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
