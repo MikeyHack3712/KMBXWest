@@ -3,6 +3,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Users, Target, Award, Building, Calendar, CheckCircle } from 'lucide-react';
 import { Link } from 'wouter';
+import aboutImage from '@assets/AdobeStock_1018489625-scaled_1751622512457.jpeg';
 
 const About = () => {
   const services = [
@@ -89,7 +90,7 @@ const About = () => {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <img 
-                  src="/attached_assets/AdobeStock_1018489625-scaled_1751622512457.jpeg" 
+                  src={aboutImage} 
                   alt="KMBX WEST team construction management" 
                   className="w-full h-auto object-cover"
                 />
