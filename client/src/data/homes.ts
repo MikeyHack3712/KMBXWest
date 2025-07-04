@@ -67,7 +67,7 @@ export const homes: HomeData[] = [
     bedrooms: 4,
     bathrooms: 2.5,
     squareFeet: 1850,
-    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1600566753151-384129cf4e3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     features: ['Two-Story Entry', 'Family Room with Fireplace', 'Upstairs Laundry', 'Formal Living Room'],
     deliveryTime: '12-16 weeks',
     energyRating: 'A+',
