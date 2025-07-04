@@ -14,6 +14,7 @@ const Navigation = () => {
     { href: '/', label: 'Home' },
     { href: '/homes', label: 'Gallery' },
     { href: '/about', label: 'About' },
+    { href: '/consultation', label: 'Consultation' },
     { href: '/faq', label: 'FAQ' },
     { href: '/contact', label: 'Contact' },
   ];
@@ -52,23 +53,13 @@ const Navigation = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button 
-              className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105 shadow-md"
-              onClick={() => {
-                // If we're on contact page, scroll to schedule consultation section
-                if (location === '/contact') {
-                  const scheduleConsultationSection = document.querySelector('#schedule-consultation-section');
-                  if (scheduleConsultationSection) {
-                    scheduleConsultationSection.scrollIntoView({ behavior: 'smooth' });
-                  }
-                } else {
-                  // Navigate to contact page with hash to scroll to schedule consultation section
-                  window.location.href = '/contact#schedule-consultation';
-                }
-              }}
-            >
-              Schedule Consultation
-            </Button>
+            <Link href="/consultation">
+              <Button 
+                className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105 shadow-md"
+              >
+                Schedule Consultation
+              </Button>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -95,23 +86,14 @@ const Navigation = () => {
                       </span>
                     </Link>
                   ))}
-                  <Button 
-                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold mt-4 shadow-md"
-                    onClick={() => {
-                      setIsMobileMenuOpen(false);
-                      // Navigate to contact page or scroll to schedule consultation section
-                      if (location === '/contact') {
-                        const scheduleConsultationSection = document.querySelector('#schedule-consultation-section');
-                        if (scheduleConsultationSection) {
-                          scheduleConsultationSection.scrollIntoView({ behavior: 'smooth' });
-                        }
-                      } else {
-                        window.location.href = '/contact#schedule-consultation';
-                      }
-                    }}
-                  >
-                    Schedule Consultation
-                  </Button>
+                  <Link href="/consultation">
+                    <Button 
+                      className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold mt-4 shadow-md"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
+                      Schedule Consultation
+                    </Button>
+                  </Link>
                 </div>
               </SheetContent>
             </Sheet>

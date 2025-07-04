@@ -128,6 +128,9 @@ Changelog:
 - July 4, 2025. Deleted schedule-tour page and removed tour references from chatbot responses
 - July 4, 2025. Simplified contact section to focus only on contact information without tour scheduling
 - July 4, 2025. Restored consultation scheduling as separate section alongside contact form per user request
+- July 4, 2025. Created dedicated consultation page (/consultation) completely separate from contact page
+- July 4, 2025. Added "Consultation" to main navigation menu and updated all Schedule Consultation buttons to navigate to new page
+- July 4, 2025. Removed all consultation scheduling functionality from contact page to maintain clear separation
 ```
 
 ## User Preferences
