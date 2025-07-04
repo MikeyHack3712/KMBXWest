@@ -57,7 +57,7 @@ const Home = () => {
       </section>
       
       <VideoSection 
-        title="Modular building offers a technological advantage to construction"
+        title=""
         description=""
         useImageOnly={true}
       />
