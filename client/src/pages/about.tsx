@@ -319,7 +319,7 @@ const About = () => {
               </Link>
               <Link href="/homes">
                 <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-earth-primary font-semibold px-8 py-4">
-                  View Our Homes
+                  View Our Gallery
                 </Button>
               </Link>
             </div>

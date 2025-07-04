@@ -84,7 +84,7 @@ const HeroSection = () => {
               variant="outline" 
               className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300 bg-transparent"
             >
-              View Our Homes
+              View Our Gallery
             </Button>
           </Link>
         </motion.div>
