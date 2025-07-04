@@ -14,6 +14,7 @@ const Navigation = () => {
     { href: '/', label: 'Home' },
     { href: '/homes', label: 'Gallery' },
     { href: '/about', label: 'About' },
+    { href: '/faq', label: 'FAQ' },
     { href: '/contact', label: 'Contact' },
   ];
 
