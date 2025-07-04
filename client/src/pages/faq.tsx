@@ -97,18 +97,20 @@ const FAQ = () => {
                 Our team is here to help you understand every aspect of the modular home building process. Contact us for personalized answers to your specific questions.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a 
-                  href="/contact" 
+                <button
+                  onClick={() => {
+                    const appointmentSection = document.getElementById('schedule-consultation-section');
+                    if (appointmentSection) {
+                      appointmentSection.scrollIntoView({ behavior: 'smooth' });
+                    } else {
+                      // If not on home page, navigate to home page first
+                      window.location.href = '/#schedule-consultation-section';
+                    }
+                  }}
                   className="inline-flex items-center justify-center px-8 py-3 bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                 >
-                  Contact Us
-                </a>
-                <a 
-                  href="/contact#schedule-consultation" 
-                  className="inline-flex items-center justify-center px-8 py-3 border-2 border-earth-primary text-earth-primary font-semibold rounded-full hover:bg-earth-primary hover:text-white transition-all duration-300"
-                >
                   Schedule Consultation
-                </a>
+                </button>
               </div>
             </div>
           </motion.div>

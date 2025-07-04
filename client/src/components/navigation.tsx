@@ -15,7 +15,6 @@ const Navigation = () => {
     { href: '/homes', label: 'Gallery' },
     { href: '/about', label: 'About' },
     { href: '/faq', label: 'FAQ' },
-    { href: '/contact', label: 'Contact' },
   ];
 
   const isScrolled = scrollPosition > 50;
@@ -50,16 +49,7 @@ const Navigation = () => {
             ))}
           </div>
 
-          {/* CTA Button */}
-          <div className="hidden md:block">
-            <Link href="/contact">
-              <Button 
-                className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold px-6 py-2 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105 shadow-md"
-              >
-                Contact Us
-              </Button>
-            </Link>
-          </div>
+
 
           {/* Mobile Menu Button */}
           <div className="md:hidden">
@@ -85,14 +75,6 @@ const Navigation = () => {
                       </span>
                     </Link>
                   ))}
-                  <Link href="/contact">
-                    <Button 
-                      className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold mt-4 shadow-md"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Contact Us
-                    </Button>
-                  </Link>
                 </div>
               </SheetContent>
             </Sheet>

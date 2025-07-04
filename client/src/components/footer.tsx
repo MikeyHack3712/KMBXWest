@@ -48,10 +48,9 @@ const Footer = () => {
 
   const quickLinks = [
     { href: '/', label: 'Home' },
-    { href: '/why-modular', label: 'Why Modular' },
-    { href: '/gallery', label: 'Our Homes' },
+    { href: '/homes', label: 'Gallery' },
     { href: '/about', label: 'About Us' },
-    { href: '/contact', label: 'Contact' }
+    { href: '/faq', label: 'FAQ' }
   ];
 
   const services = [
