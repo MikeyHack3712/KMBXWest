@@ -31,14 +31,14 @@ const SizeExamples = () => {
         }
       ],
       floorPlan: (
-        <div className="w-full h-24 bg-blue-100 rounded-lg relative border-2 border-blue-200">
+        <div className="w-full h-24 bg-earth-primary/20 rounded-lg relative border-2 border-earth-primary/30">
           {/* Living area */}
-          <div className="absolute inset-2 bg-blue-200 rounded flex items-center justify-center text-xs font-semibold text-blue-800">
+          <div className="absolute inset-2 bg-earth-primary/30 rounded flex items-center justify-center text-xs font-semibold text-earth-primary">
             Living/Kitchen
           </div>
           {/* Bedroom */}
-          <div className="absolute top-2 right-2 w-6 h-8 bg-blue-300 rounded flex items-center justify-center">
-            <Bed className="w-3 h-3 text-blue-800" />
+          <div className="absolute top-2 right-2 w-6 h-8 bg-earth-primary/40 rounded flex items-center justify-center">
+            <Bed className="w-3 h-3 text-earth-primary" />
           </div>
           {/* Bathroom */}
           <div className="absolute bottom-2 right-2 w-4 h-4 bg-earth-primary rounded flex items-center justify-center">

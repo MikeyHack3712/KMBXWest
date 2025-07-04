@@ -90,7 +90,7 @@ const HomeSelector = () => {
                 {/* Small */}
                 <div className="flex flex-col items-center">
                   <div className="w-12 h-16 bg-gradient-to-t from-blue-500 to-blue-400 rounded-t shadow-md mb-2 relative">
-                    <div className="absolute inset-1 bg-blue-300 rounded opacity-60"></div>
+                    <div className="absolute inset-1 bg-earth-primary/40 rounded opacity-60"></div>
                   </div>
                   <div className="text-xs font-semibold text-earth-primary">Small</div>
                   <div className="text-xs text-gray-500">480-650 sq ft</div>
@@ -303,7 +303,7 @@ const HomeSelector = () => {
                   />
                   <div className="absolute top-4 left-4 flex gap-2">
                     <Badge variant="secondary" className={`${
-                      home.type === 'modular' ? 'bg-blue-100 text-blue-800' : 'bg-green-100 text-green-800'
+                      home.type === 'modular' ? 'bg-earth-primary/20 text-earth-primary' : 'bg-green-100 text-green-800'
                     }`}>
                       {home.type === 'modular' ? 'Modular' : 'Container'}
                     </Badge>

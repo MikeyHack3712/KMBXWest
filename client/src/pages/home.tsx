@@ -29,7 +29,7 @@ const Home = () => {
                 <div className="grid md:grid-cols-2 gap-6 my-8">
                   <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-6">
                     <h3 className="font-semibold text-blue-900 mb-3">Key Benefits</h3>
-                    <ul className="text-blue-800 space-y-1 text-base">
+                    <ul className="text-earth-primary space-y-1 text-base">
                       <li>• Design flexibility</li>
                       <li>• Customization options</li>
                       <li>• Faster construction time</li>

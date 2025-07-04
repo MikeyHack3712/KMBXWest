@@ -331,7 +331,7 @@ const Contact = () => {
               <CardContent>
                 <div className="space-y-4">
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center">
+                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-earth-primary/20 flex items-center justify-center">
                       <div className="w-2 h-2 rounded-full bg-earth-primary"></div>
                     </div>
                     <div>
@@ -340,7 +340,7 @@ const Contact = () => {
                     </div>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center">
+                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-earth-primary/20 flex items-center justify-center">
                       <div className="w-2 h-2 rounded-full bg-earth-primary"></div>
                     </div>
                     <div>
