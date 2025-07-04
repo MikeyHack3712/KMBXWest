@@ -215,7 +215,7 @@ const SmartChatbot = () => {
                   >
                     <div className={`w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 ${
                       message.role === 'user' 
-                        ? 'bg-earth-primary text-white' 
+                        ? 'bg-gradient-to-br from-blue-600 to-blue-700 text-white' 
                         : 'bg-slate-100 text-slate-600'
                     }`}>
                       {message.role === 'user' ? <User className="w-4 h-4" /> : <Bot className="w-4 h-4" />}
@@ -223,7 +223,7 @@ const SmartChatbot = () => {
                     <div className={`max-w-[280px] ${message.role === 'user' ? 'text-right' : ''}`}>
                       <div className={`p-3 rounded-2xl ${
                         message.role === 'user'
-                          ? 'bg-earth-primary text-white rounded-br-md'
+                          ? 'bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-br-md'
                           : 'bg-slate-100 text-slate-800 rounded-bl-md'
                       }`}>
                         <p className="text-sm leading-relaxed">{message.content}</p>

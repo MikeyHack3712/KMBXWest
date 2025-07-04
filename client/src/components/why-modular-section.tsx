@@ -126,7 +126,7 @@ const WhyModularSection = () => {
                   <th className="px-8 py-6 text-left font-bold text-lg text-slate-800" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                     Feature
                   </th>
-                  <th className="px-8 py-6 text-center font-bold text-lg text-earth-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                  <th className="px-8 py-6 text-center font-bold text-lg text-blue-600" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                     <div className="flex items-center justify-center space-x-2">
                       <div className="w-3 h-3 bg-green-500 rounded-full"></div>
                       <span>Modular Homes</span>

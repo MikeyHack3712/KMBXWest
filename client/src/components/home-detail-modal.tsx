@@ -122,21 +122,21 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
             <div className="grid md:grid-cols-3 gap-4">
               <Card>
                 <CardContent className="p-4 text-center">
-                  <Bed className="w-6 h-6 mx-auto mb-2 text-earth-primary" />
+                  <Bed className="w-6 h-6 mx-auto mb-2 text-blue-600" />
                   <p className="text-sm text-gray-600">Bedrooms</p>
                   <p className="text-lg font-semibold">{home.bedrooms}</p>
                 </CardContent>
               </Card>
               <Card>
                 <CardContent className="p-4 text-center">
-                  <Bath className="w-6 h-6 mx-auto mb-2 text-earth-primary" />
+                  <Bath className="w-6 h-6 mx-auto mb-2 text-blue-600" />
                   <p className="text-sm text-gray-600">Bathrooms</p>
                   <p className="text-lg font-semibold">{home.bathrooms}</p>
                 </CardContent>
               </Card>
               <Card>
                 <CardContent className="p-4 text-center">
-                  <Square className="w-6 h-6 mx-auto mb-2 text-earth-primary" />
+                  <Square className="w-6 h-6 mx-auto mb-2 text-blue-600" />
                   <p className="text-sm text-gray-600">Square Feet</p>
                   <p className="text-lg font-semibold">{home.squareFeet.toLocaleString()}</p>
                 </CardContent>
@@ -173,7 +173,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
                   <div className="flex items-center space-x-2 mb-2">
-                    <Eye className="w-5 h-5 text-earth-primary" />
+                    <Eye className="w-5 h-5 text-blue-600" />
                     <span className="text-2xl font-bold text-dark-primary">
                       {getArchitecturalStyleLabel(home.architecturalStyle)}
                     </span>
@@ -193,7 +193,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
                     </Button>
                   </Link>
                   <Button 
-                    className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white hover:shadow-lg"
+                    className="bg-gradient-to-r from-blue-600 to-blue-700 text-white hover:shadow-lg"
                     onClick={() => {
                       onClose();
                       setIsAppointmentFormOpen(true);

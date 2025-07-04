@@ -86,7 +86,7 @@ const Blog = () => {
                   variant={selectedCategory === category ? "default" : "outline"}
                   className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
                     selectedCategory === category
-                      ? 'bg-earth-primary text-white'
+                      ? 'bg-gradient-to-r from-blue-600 to-blue-700 text-white'
                       : 'border-gray-300 text-gray-700 hover:bg-gray-100'
                   }`}
                 >
@@ -142,7 +142,7 @@ const Blog = () => {
                       </div>
                       <span>{featuredPost.date}</span>
                     </div>
-                    <Button className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group w-fit">
+                    <Button className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group w-fit">
                       Read Full Article
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </Button>
@@ -220,7 +220,7 @@ const Blog = () => {
                             <span>{post.readTime} min</span>
                           </div>
                         </div>
-                        <h3 className="text-xl font-semibold mb-3 group-hover:text-earth-primary transition-colors duration-300 line-clamp-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                        <h3 className="text-xl font-semibold mb-3 group-hover:text-blue-600 transition-colors duration-300 line-clamp-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                           {post.title}
                         </h3>
                         <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
@@ -262,7 +262,7 @@ const Blog = () => {
                 placeholder="Enter your email"
                 className="bg-white/10 border-white/20 text-white placeholder-white/70 focus:ring-2 focus:ring-white focus:border-transparent"
               />
-              <Button className="bg-white text-earth-primary px-8 font-semibold hover:bg-gray-100 transition-colors duration-300">
+              <Button className="bg-white text-blue-600 px-8 font-semibold hover:bg-gray-100 transition-colors duration-300">
                 Subscribe
               </Button>
             </div>

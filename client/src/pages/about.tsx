@@ -318,7 +318,7 @@ const About = () => {
                 </Button>
               </Link>
               <Link href="/homes">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-earth-primary font-semibold px-8 py-4">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 font-semibold px-8 py-4">
                   View Our Gallery
                 </Button>
               </Link>

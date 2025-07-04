@@ -293,15 +293,15 @@ const Homes = () => {
                     {/* Home Stats */}
                     <div className="grid grid-cols-3 gap-4 mb-4 text-sm text-gray-700">
                       <div className="flex items-center">
-                        <Bed className="w-4 h-4 mr-1 text-earth-primary" />
+                        <Bed className="w-4 h-4 mr-1 text-blue-600" />
                         <span>{home.bedrooms} BR</span>
                       </div>
                       <div className="flex items-center">
-                        <Bath className="w-4 h-4 mr-1 text-earth-primary" />
+                        <Bath className="w-4 h-4 mr-1 text-blue-600" />
                         <span>{home.bathrooms} BA</span>
                       </div>
                       <div className="flex items-center">
-                        <Square className="w-4 h-4 mr-1 text-earth-primary" />
+                        <Square className="w-4 h-4 mr-1 text-blue-600" />
                         <span>{home.squareFeet.toLocaleString()} sq ft</span>
                       </div>
                     </div>

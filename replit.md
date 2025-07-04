@@ -145,6 +145,9 @@ Changelog:
 - July 4, 2025. Added side-by-side image layout featuring modular design optimization and kitchen interior design
 - July 4, 2025. Separated descriptions for dual image display - each image now has its own individual caption beneath it
 - July 4, 2025. Updated all instances of "KMBX West Homes" to "KMBX West" throughout the entire website and codebase
+- July 4, 2025. Converted all buttons and interactive elements from earth-toned colors to consistent blue styling (bg-gradient-to-r from-blue-600 to-blue-700)
+- July 4, 2025. Updated consultation page circular icons, contact form elements, home detail icons, blog elements, and all text colors to use blue theme
+- July 4, 2025. Replaced earth-primary color references with blue-600/blue-700 gradients for unified visual brand identity
 ```
 
 ## User Preferences
