@@ -31,7 +31,7 @@ export const homes: HomeData[] = [
     bedrooms: 3,
     bathrooms: 2,
     squareFeet: 1450,
-    image: 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1523217582562-09d0def993a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     features: ['Formal Dining Room', 'Covered Front Porch', 'Traditional Crown Molding', 'Hardwood Floors'],
     deliveryTime: '10-14 weeks',
     energyRating: 'A+',
