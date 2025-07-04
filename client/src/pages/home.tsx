@@ -14,8 +14,7 @@ const Home = () => {
         title=""
         description=""
         useImageOnly={true}
-        customImage="modular-design"
-        customCaption="These Modular designs optimize space and resources by emphasizing vertical layouts and minimizing the need for excessive elements."
+        sideBySideImages={true}
       />
     </div>
   );

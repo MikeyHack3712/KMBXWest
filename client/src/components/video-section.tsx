@@ -3,6 +3,7 @@ import { Play, PlayCircle } from 'lucide-react';
 import { useState } from 'react';
 import heroImage from '@assets/AdobeStock_933071008-2048x1148_1751628477635.jpeg';
 import modularDesignImage from '@assets/AdobeStock_1186678539_Preview_1751629259228.jpeg';
+import kitchenInteriorImage from '@assets/AdobeStock_343942077-2048x1209_1751629439639.jpeg';
 
 interface VideoSectionProps {
   title?: string;
@@ -12,6 +13,7 @@ interface VideoSectionProps {
   useImageOnly?: boolean;
   customImage?: string;
   customCaption?: string;
+  sideBySideImages?: boolean;
 }
 
 const VideoSection = ({ 
@@ -21,7 +23,8 @@ const VideoSection = ({
   thumbnail,
   useImageOnly = false,
   customImage,
-  customCaption
+  customCaption,
+  sideBySideImages = false
 }: VideoSectionProps) => {
   const [isPlaying, setIsPlaying] = useState(false);
 
@@ -54,22 +57,40 @@ const VideoSection = ({
         </motion.div>
 
         <motion.div 
-          className="relative max-w-4xl mx-auto"
+          className="relative max-w-6xl mx-auto"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-            {useImageOnly ? (
-              <>
+          {useImageOnly && sideBySideImages ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
                 <img 
-                  src={displayImage}
-                  alt={customImage === 'modular-design' ? "Modular home design optimization" : "Modern modular home construction"}
+                  src={modularDesignImage}
+                  alt="Modular home design optimization"
                   className="w-full h-full object-cover"
                 />
-              </>
-            ) : !isPlaying ? (
+              </div>
+              <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
+                <img 
+                  src={kitchenInteriorImage}
+                  alt="Modular home interior kitchen design"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          ) : (
+            <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
+              {useImageOnly ? (
+                <>
+                  <img 
+                    src={displayImage}
+                    alt={customImage === 'modular-design' ? "Modular home design optimization" : "Modern modular home construction"}
+                    className="w-full h-full object-cover"
+                  />
+                </>
+              ) : !isPlaying ? (
               <>
                 <img 
                   src={thumbnailUrl}
@@ -97,18 +118,22 @@ const VideoSection = ({
                 title="YouTube video"
               />
             )}
-          </div>
+            </div>
+          )}
           
           {/* Image caption for image-only mode */}
-          {useImageOnly && (customCaption || (!customCaption && !customImage)) && (
+          {useImageOnly && (
             <motion.p 
-              className="text-center text-gray-600 text-sm mt-4 max-w-2xl mx-auto"
+              className="text-center text-gray-600 text-sm mt-4 max-w-4xl mx-auto"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              {customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques."}
+              {sideBySideImages 
+                ? "These Modular designs optimize space and resources by emphasizing vertical layouts and minimizing the need for excessive elements. Modular home interior design of a large kitchen with modular furniture in white color."
+                : (customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques.")
+              }
             </motion.p>
           )}
         </motion.div>

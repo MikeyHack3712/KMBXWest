@@ -142,6 +142,8 @@ Changelog:
 - July 4, 2025. Updated hero section buttons to "Explore Our Homes" (to /homes) and "Learn More" (to /about) after removing scrolling sections
 - July 4, 2025. Added second image section showcasing modular design optimization with custom caption functionality
 - July 4, 2025. Enhanced VideoSection component to support multiple images and custom captions for flexible content display
+- July 4, 2025. Added side-by-side image layout featuring modular design optimization and kitchen interior design
+- July 4, 2025. Combined descriptions for dual image display showcasing both architectural and interior design elements
 ```
 
 ## User Preferences
