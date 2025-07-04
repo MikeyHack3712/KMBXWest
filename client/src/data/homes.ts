@@ -219,7 +219,7 @@ export const homes: HomeData[] = [
     bedrooms: 1,
     bathrooms: 1,
     squareFeet: 950,
-    image: 'https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1449844908441-8829872d2607?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     features: ['Open Living Space', 'Single-Level Living', 'Covered Patio', 'Energy Efficient'],
     deliveryTime: '6-10 weeks',
     energyRating: 'A+',
