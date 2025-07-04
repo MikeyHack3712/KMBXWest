@@ -220,7 +220,7 @@ const Contact = () => {
                             </FormControl>
                             <SelectContent>
                               <SelectItem value="modular-homes">Modular Homes</SelectItem>
-                              <SelectItem value="container-homes">Container Homes</SelectItem>
+
                               <SelectItem value="custom-design">Custom Design</SelectItem>
                               <SelectItem value="financing">Financing Options</SelectItem>
                               <SelectItem value="general-inquiry">General Inquiry</SelectItem>

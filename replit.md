@@ -160,6 +160,11 @@ Changelog:
 - July 4, 2025. Replaced navigation text "KMBX West" with official logo for professional branding
 - July 4, 2025. Made navigation header completely transparent for clean modern aesthetic
 - July 4, 2025. Enhanced navigation text readability with darker colors, semibold font weight, and white text shadow for visibility
+- July 4, 2025. Removed all container homes from gallery per Instructions.md plan to focus solely on modular homes with traditional architectural styles  
+- July 4, 2025. Eliminated duplicate images throughout home collection to ensure unique visual representation for each home
+- July 4, 2025. Cleaned home data from 16 homes to 12 unique modular homes following visual-first approach outlined in Instructions.md
+- July 4, 2025. Updated filtering systems in gallery and home selector to remove container home options
+- July 4, 2025. Removed container home references from contact form inquiry options
 ```
 
 ## User Preferences

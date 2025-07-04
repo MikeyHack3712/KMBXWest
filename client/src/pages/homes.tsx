@@ -8,7 +8,7 @@ import { homes, type HomeData } from '@/data/homes';
 import HomeDetailModal from '@/components/home-detail-modal';
 
 const Homes = () => {
-  const [selectedType, setSelectedType] = useState<'all' | 'modular' | 'container'>('all');
+  const [selectedType, setSelectedType] = useState<'all' | 'modular'>('all');
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'studio' | 'family' | 'luxury' | 'commercial'>('all');
   const [selectedStyle, setSelectedStyle] = useState<'all' | 'colonial' | 'ranch' | 'farmhouse' | 'craftsman' | 'contemporary' | 'traditional' | 'modern'>('all');
   const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
@@ -23,8 +23,7 @@ const Homes = () => {
 
   const typeOptions = [
     { value: 'all', label: 'All Homes' },
-    { value: 'modular', label: 'Modular Homes' },
-    { value: 'container', label: 'Container Homes' }
+    { value: 'modular', label: 'Modular Homes' }
   ] as const;
 
   const categoryOptions = [

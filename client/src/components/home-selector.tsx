@@ -8,7 +8,7 @@ import { homes, type HomeData } from '@/data/homes';
 import HomeDetailModal from './home-detail-modal';
 
 const HomeSelector = () => {
-  const [selectedType, setSelectedType] = useState<'all' | 'modular' | 'container'>('all');
+  const [selectedType, setSelectedType] = useState<'all' | 'modular'>('all');
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'studio' | 'family' | 'luxury' | 'commercial'>('all');
   const [selectedSize, setSelectedSize] = useState<'all' | 'small' | 'medium' | 'large' | 'xl'>('all');
   const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
@@ -22,8 +22,7 @@ const HomeSelector = () => {
 
   const typeOptions = [
     { value: 'all', label: 'All Homes' },
-    { value: 'modular', label: 'Modular Homes' },
-    { value: 'container', label: 'Container Homes' }
+    { value: 'modular', label: 'Modular Homes' }
   ] as const;
 
   const categoryOptions = [
@@ -66,7 +65,7 @@ const HomeSelector = () => {
             Choose Your Perfect Home
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Select from our range of modular and container homes, each designed for different lifestyles and needs
+            Select from our range of modular homes, each designed for different lifestyles and needs
           </p>
         </motion.div>
 
