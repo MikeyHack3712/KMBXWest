@@ -6,7 +6,7 @@ import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
 
 const HeroSection = () => {
   const benefits = [
-    { icon: Clock, text: 'Fast Construction', color: 'text-blue-300' },
+    { icon: Clock, text: 'Fast Construction', color: 'text-earth-primary' },
     { icon: Home, text: 'Beautiful Design', color: 'text-purple-300' },
     { icon: Leaf, text: 'Sustainable Living', color: 'text-green-300' },
   ];

@@ -259,7 +259,7 @@ const Process360Viewer = () => {
                   <h3 className="text-2xl font-bold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                     {currentProcess.title}
                   </h3>
-                  <Badge variant="outline" className="text-blue-400 border-blue-400">
+                  <Badge variant="outline" className="text-earth-primary border-blue-400">
                     {currentProcess.duration}
                   </Badge>
                 </div>
