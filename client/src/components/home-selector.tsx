@@ -92,7 +92,7 @@ const HomeSelector = () => {
                   <div className="w-12 h-16 bg-gradient-to-t from-blue-500 to-blue-400 rounded-t shadow-md mb-2 relative">
                     <div className="absolute inset-1 bg-blue-300 rounded opacity-60"></div>
                   </div>
-                  <div className="text-xs font-semibold text-blue-600">Small</div>
+                  <div className="text-xs font-semibold text-earth-primary">Small</div>
                   <div className="text-xs text-gray-500">480-650 sq ft</div>
                 </div>
                 
@@ -140,7 +140,7 @@ const HomeSelector = () => {
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2 text-lg">Small</h4>
                 <div className="space-y-2 mb-4">
-                  <p className="text-lg font-semibold text-blue-600">480-650 sq ft</p>
+                  <p className="text-lg font-semibold text-earth-primary">480-650 sq ft</p>
                   <p className="text-sm text-gray-600">1 bed, 1 bath</p>
                   <p className="text-sm text-gray-500">Perfect for singles or couples</p>
                 </div>

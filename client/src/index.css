@@ -26,8 +26,8 @@
   --radius: 0.5rem;
 
   /* Custom earth tones and tech colors */
-  --earth-primary: hsl(25, 45%, 35%);
-  --earth-secondary: hsl(35, 50%, 45%);
+  --earth-primary: hsl(30, 35%, 45%);
+  --earth-secondary: hsl(35, 40%, 50%);
   --tech-blue: hsl(204, 94%, 94%);
   --tech-silver: hsl(214, 13%, 40%);
   --dark-primary: hsl(0, 0%, 5%);

@@ -71,7 +71,7 @@ const About = () => {
                 </div>
                 <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
                   <div className="flex items-center mb-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                    <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                     <h3 className="font-semibold text-gray-900 text-lg">Professional Team</h3>
                   </div>
                   <p className="text-gray-700 leading-relaxed">
@@ -119,7 +119,7 @@ const About = () => {
                 </div>
                 <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
                   <div className="flex items-center mb-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                    <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                     <h3 className="font-semibold text-gray-900 text-lg">Team Coordination</h3>
                   </div>
                   <p className="text-gray-700 leading-relaxed">
@@ -314,7 +314,7 @@ const About = () => {
               </div>
               <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
                 <div className="flex items-center mb-3">
-                  <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                  <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                   <h3 className="font-semibold text-gray-900 text-lg">Modular Excellence</h3>
                 </div>
                 <p className="text-gray-700 leading-relaxed">
@@ -329,7 +329,7 @@ const About = () => {
 
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-700">
+      <section className="py-20 bg-gradient-to-r from-earth-primary to-earth-secondary">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -345,13 +345,13 @@ const About = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/consultation">
-                <Button size="lg" className="bg-gradient-to-r from-blue-600 to-blue-700 text-white hover:from-blue-700 hover:to-blue-800 font-semibold px-8 py-4">
+                <Button size="lg" className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white hover:from-blue-700 hover:to-blue-800 font-semibold px-8 py-4">
                   <Calendar className="w-5 h-5 mr-2" />
                   Schedule Consultation
                 </Button>
               </Link>
               <Link href="/homes">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 font-semibold px-8 py-4">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-earth-primary font-semibold px-8 py-4">
                   View Our Gallery
                 </Button>
               </Link>

@@ -98,8 +98,8 @@ const Navigation = () => {
                       <span 
                         className={`text-lg font-medium transition-colors duration-300 cursor-pointer ${
                           location === item.href 
-                            ? 'text-blue-600' 
-                            : 'text-gray-700 hover:text-blue-600'
+                            ? 'text-earth-primary' 
+                            : 'text-gray-700 hover:text-earth-primary'
                         }`}
                         onClick={() => setIsMobileMenuOpen(false)}
                       >
@@ -117,8 +117,8 @@ const Navigation = () => {
                           <span 
                             className={`block text-base font-medium transition-colors duration-300 cursor-pointer ${
                               location === item.href 
-                                ? 'text-blue-600' 
-                                : 'text-gray-600 hover:text-blue-600'
+                                ? 'text-earth-primary' 
+                                : 'text-gray-600 hover:text-earth-primary'
                             }`}
                             onClick={() => setIsMobileMenuOpen(false)}
                           >

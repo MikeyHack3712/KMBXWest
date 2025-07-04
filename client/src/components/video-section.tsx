@@ -83,7 +83,7 @@ const VideoSection = ({
                   </div>
                   <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
                     <div className="flex items-center mb-3">
-                      <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                      <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                       <h3 className="font-semibold text-gray-900 text-lg">Space Optimization</h3>
                     </div>
                     <p className="text-gray-700 leading-relaxed">
@@ -165,7 +165,7 @@ const VideoSection = ({
                 {useImageOnly && !sideBySideImages && (
                   <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
                     <div className="flex items-center mb-3">
-                      <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                      <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                       <h3 className="font-semibold text-gray-900 text-lg">Construction Excellence</h3>
                     </div>
                     <p className="text-gray-700 leading-relaxed">

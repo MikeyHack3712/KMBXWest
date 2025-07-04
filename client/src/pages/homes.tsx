@@ -137,7 +137,7 @@ const Homes = () => {
                     <div className="w-12 h-16 bg-gradient-to-t from-blue-500 to-blue-400 rounded-t shadow-md mb-2 relative">
                       <div className="absolute inset-1 bg-blue-300 rounded opacity-60"></div>
                     </div>
-                    <div className="text-xs font-semibold text-blue-600">Small</div>
+                    <div className="text-xs font-semibold text-earth-primary">Small</div>
                     <div className="text-xs text-gray-500">480-650 sq ft</div>
                   </div>
                   
@@ -293,15 +293,15 @@ const Homes = () => {
                     {/* Home Stats */}
                     <div className="grid grid-cols-3 gap-4 mb-4 text-sm text-gray-700">
                       <div className="flex items-center">
-                        <Bed className="w-4 h-4 mr-1 text-blue-600" />
+                        <Bed className="w-4 h-4 mr-1 text-earth-primary" />
                         <span>{home.bedrooms} BR</span>
                       </div>
                       <div className="flex items-center">
-                        <Bath className="w-4 h-4 mr-1 text-blue-600" />
+                        <Bath className="w-4 h-4 mr-1 text-earth-primary" />
                         <span>{home.bathrooms} BA</span>
                       </div>
                       <div className="flex items-center">
-                        <Square className="w-4 h-4 mr-1 text-blue-600" />
+                        <Square className="w-4 h-4 mr-1 text-earth-primary" />
                         <span>{home.squareFeet.toLocaleString()} sq ft</span>
                       </div>
                     </div>
@@ -335,7 +335,7 @@ const Homes = () => {
                     </div>
 
                     <Button 
-                      className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
+                      className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
                       onClick={() => setSelectedHome(home)}
                     >
                       <Eye className="w-4 h-4 mr-2" />

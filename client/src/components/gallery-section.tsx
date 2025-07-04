@@ -138,7 +138,7 @@ const GallerySection = () => {
                     </span>
                   </div>
                   <Button 
-                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
+                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
                     onClick={() => setSelectedHome(home)}
                   >
                     View Details

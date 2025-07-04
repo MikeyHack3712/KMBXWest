@@ -107,7 +107,7 @@ const Contact = () => {
             </p>
             <Button
               onClick={() => setIsSubmitted(false)}
-              className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white"
+              className="bg-gradient-to-r from-earth-primary to-earth-secondary hover:from-blue-700 hover:to-blue-800 text-white"
             >
               Send Another Message
             </Button>
@@ -254,7 +254,7 @@ const Contact = () => {
                     <Button
                       type="submit"
                       disabled={submitContactMutation.isPending}
-                      className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white py-3 text-lg font-semibold"
+                      className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary hover:from-blue-700 hover:to-blue-800 text-white py-3 text-lg font-semibold"
                     >
                       {submitContactMutation.isPending ? "Sending..." : "Send Message"}
                     </Button>
@@ -276,7 +276,7 @@ const Contact = () => {
               <CardContent className="space-y-6">
                 <div className="flex items-center space-x-4">
                   <div className="flex-shrink-0">
-                    <Mail className="h-6 w-6 text-blue-600" />
+                    <Mail className="h-6 w-6 text-earth-primary" />
                   </div>
                   <div>
                     <p className="text-sm font-medium text-gray-900">Email</p>
@@ -286,7 +286,7 @@ const Contact = () => {
 
                 <div className="flex items-center space-x-4">
                   <div className="flex-shrink-0">
-                    <Phone className="h-6 w-6 text-blue-600" />
+                    <Phone className="h-6 w-6 text-earth-primary" />
                   </div>
                   <div>
                     <p className="text-sm font-medium text-gray-900">Phone</p>
@@ -296,7 +296,7 @@ const Contact = () => {
 
                 <div className="flex items-center space-x-4">
                   <div className="flex-shrink-0">
-                    <MapPin className="h-6 w-6 text-blue-600" />
+                    <MapPin className="h-6 w-6 text-earth-primary" />
                   </div>
                   <div>
                     <p className="text-sm font-medium text-gray-900">Address</p>
@@ -310,7 +310,7 @@ const Contact = () => {
 
                 <div className="flex items-center space-x-4">
                   <div className="flex-shrink-0">
-                    <Clock className="h-6 w-6 text-blue-600" />
+                    <Clock className="h-6 w-6 text-earth-primary" />
                   </div>
                   <div>
                     <p className="text-sm font-medium text-gray-900">Business Hours</p>
@@ -332,7 +332,7 @@ const Contact = () => {
                 <div className="space-y-4">
                   <div className="flex items-start space-x-3">
                     <div className="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center">
-                      <div className="w-2 h-2 rounded-full bg-blue-600"></div>
+                      <div className="w-2 h-2 rounded-full bg-earth-primary"></div>
                     </div>
                     <div>
                       <p className="text-sm font-medium text-gray-900">Quick Response</p>
@@ -341,7 +341,7 @@ const Contact = () => {
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center">
-                      <div className="w-2 h-2 rounded-full bg-blue-600"></div>
+                      <div className="w-2 h-2 rounded-full bg-earth-primary"></div>
                     </div>
                     <div>
                       <p className="text-sm font-medium text-gray-900">Expert Guidance</p>

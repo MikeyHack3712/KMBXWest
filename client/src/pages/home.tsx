@@ -48,7 +48,7 @@ const Home = () => {
                 </div>
                 
                 <p className="text-lg text-gray-700 leading-relaxed font-medium">
-                  Modular building offers a <span className="text-blue-600 font-semibold">technological advantage</span> to construction that will continue to expand and grow in the building industry for years to come.
+                  Modular building offers a <span className="text-earth-primary font-semibold">technological advantage</span> to construction that will continue to expand and grow in the building industry for years to come.
                 </p>
               </div>
             </div>

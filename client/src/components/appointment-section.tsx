@@ -49,7 +49,7 @@ const AppointmentSection = () => {
           </p>
           <Button 
             onClick={() => setIsFormOpen(true)}
-            className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
+            className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
           >
             Book Your Consultation
           </Button>
@@ -140,7 +140,7 @@ const AppointmentSection = () => {
               >
                 <Button 
                   onClick={() => setIsFormOpen(true)}
-                  className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
+                  className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
                 >
                   Schedule Your Consultation
                 </Button>

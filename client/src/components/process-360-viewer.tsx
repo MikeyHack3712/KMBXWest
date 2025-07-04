@@ -292,7 +292,7 @@ const Process360Viewer = () => {
                       key={stage.id}
                       className={`flex items-center gap-3 p-2 rounded cursor-pointer transition-all ${
                         index === currentStage 
-                          ? 'bg-blue-600/30 text-white' 
+                          ? 'bg-earth-primary/30 text-white' 
                           : index < currentStage 
                             ? 'bg-green-600/20 text-green-300'
                             : 'text-gray-400'

@@ -13,7 +13,7 @@ const BlogSection = () => {
       case 'sustainability':
         return 'bg-green-600 text-white';
       case 'finance':
-        return 'bg-blue-600 text-white';
+        return 'bg-earth-primary text-white';
       default:
         return 'bg-gray-500 text-white';
     }

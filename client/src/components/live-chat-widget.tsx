@@ -53,7 +53,7 @@ const LiveChatWidget = () => {
       {/* Chat Button */}
       {!isOpen && (
         <motion.div
-          className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-full w-16 h-16 flex items-center justify-center shadow-lg hover:shadow-xl cursor-pointer"
+          className="bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full w-16 h-16 flex items-center justify-center shadow-lg hover:shadow-xl cursor-pointer"
           onClick={() => setIsOpen(true)}
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 3, repeat: Infinity }}
@@ -76,7 +76,7 @@ const LiveChatWidget = () => {
           >
             <Card className="border-0 shadow-none">
               {/* Header */}
-              <CardHeader className="bg-gradient-to-r from-blue-600 to-blue-700 text-white p-4">
+              <CardHeader className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white p-4">
                 <div className="flex justify-between items-center">
                   <div>
                     <h3 className="font-semibold">Chat with us!</h3>
