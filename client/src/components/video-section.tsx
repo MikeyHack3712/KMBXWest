@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Play, PlayCircle } from 'lucide-react';
 import { useState } from 'react';
 import heroImage from '@assets/AdobeStock_933071008-2048x1148_1751628477635.jpeg';
+import modularDesignImage from '@assets/AdobeStock_1186678539_Preview_1751629259228.jpeg';
 
 interface VideoSectionProps {
   title?: string;
@@ -9,6 +10,8 @@ interface VideoSectionProps {
   videoId?: string;
   thumbnail?: string;
   useImageOnly?: boolean;
+  customImage?: string;
+  customCaption?: string;
 }
 
 const VideoSection = ({ 
@@ -16,7 +19,9 @@ const VideoSection = ({
   description = "Watch our virtual tours and construction process", 
   videoId,
   thumbnail,
-  useImageOnly = false
+  useImageOnly = false,
+  customImage,
+  customCaption
 }: VideoSectionProps) => {
   const [isPlaying, setIsPlaying] = useState(false);
 
@@ -26,6 +31,9 @@ const VideoSection = ({
 
   const embedUrl = videoId ? `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1` : '';
   const thumbnailUrl = thumbnail || (videoId ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg` : heroImage);
+  
+  // Choose the appropriate image based on customImage prop
+  const displayImage = customImage === 'modular-design' ? modularDesignImage : heroImage;
 
   return (
     <section className="py-20 bg-white">
@@ -56,8 +64,8 @@ const VideoSection = ({
             {useImageOnly ? (
               <>
                 <img 
-                  src={heroImage}
-                  alt="Modern modular home construction"
+                  src={displayImage}
+                  alt={customImage === 'modular-design' ? "Modular home design optimization" : "Modern modular home construction"}
                   className="w-full h-full object-cover"
                 />
               </>
@@ -92,7 +100,7 @@ const VideoSection = ({
           </div>
           
           {/* Image caption for image-only mode */}
-          {useImageOnly && (
+          {useImageOnly && (customCaption || (!customCaption && !customImage)) && (
             <motion.p 
               className="text-center text-gray-600 text-sm mt-4 max-w-2xl mx-auto"
               initial={{ opacity: 0 }}
@@ -100,7 +108,7 @@ const VideoSection = ({
               transition={{ duration: 0.6, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques.
+              {customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques."}
             </motion.p>
           )}
         </motion.div>

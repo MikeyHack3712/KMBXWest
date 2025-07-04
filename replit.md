@@ -140,6 +140,8 @@ Changelog:
 - July 4, 2025. Added descriptive caption below image frame explaining modular construction site and building techniques
 - July 4, 2025. Removed Modular vs Traditional comparison section and Process section with badges from home page for cleaner visual showcase
 - July 4, 2025. Updated hero section buttons to "Explore Our Homes" (to /homes) and "Learn More" (to /about) after removing scrolling sections
+- July 4, 2025. Added second image section showcasing modular design optimization with custom caption functionality
+- July 4, 2025. Enhanced VideoSection component to support multiple images and custom captions for flexible content display
 ```
 
 ## User Preferences
