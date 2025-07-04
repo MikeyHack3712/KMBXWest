@@ -150,6 +150,9 @@ Changelog:
 - July 4, 2025. Replaced earth-primary color references with blue-600/blue-700 gradients for unified visual brand identity
 - July 4, 2025. Added official KMBX West circular logo to header navigation replacing text-based logo
 - July 4, 2025. Updated all navigation menu hover states and active states to use blue color scheme for consistency
+- July 4, 2025. Made navigation header transparent when at top of page to display logo against blue sky background for better visibility
+- July 4, 2025. Implemented dynamic navigation text colors - white when transparent, dark when scrolled for optimal contrast
+- July 4, 2025. Increased logo size to h-16 and navigation height to h-20 for enhanced brand visibility
 ```
 
 ## User Preferences
