@@ -127,6 +127,7 @@ Changelog:
 - July 4, 2025. Completely removed all tour-related content and "Ready to start your journey" section per user request
 - July 4, 2025. Deleted schedule-tour page and removed tour references from chatbot responses
 - July 4, 2025. Simplified contact section to focus only on contact information without tour scheduling
+- July 4, 2025. Restored consultation scheduling as separate section alongside contact form per user request
 ```
 
 ## User Preferences

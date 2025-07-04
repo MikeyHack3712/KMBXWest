@@ -14,7 +14,10 @@ import { Calendar, Clock, MapPin, Users, Car, Phone, Mail, MapPinIcon, ClockIcon
 import { apiRequest } from '@/lib/queryClient';
 import { useToast } from '@/hooks/use-toast';
 import { insertContactSchema } from '@shared/schema';
+import AppointmentForm from '@/components/appointment-form';
+
 const ContactSection = () => {
+  const [isAppointmentFormOpen, setIsAppointmentFormOpen] = useState(false);
   const { toast } = useToast();
   const queryClient = useQueryClient();
 
@@ -207,7 +210,7 @@ const ContactSection = () => {
             </Card>
           </motion.div>
 
-          {/* Contact Info */}
+          {/* Schedule Consultation & Contact Info */}
           <motion.div 
             className="space-y-8"
             initial={{ opacity: 0, x: 30 }}
@@ -215,6 +218,51 @@ const ContactSection = () => {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
+            {/* Schedule Consultation */}
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-semibold mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                  Schedule a Consultation
+                </h3>
+                <p className="text-gray-600 mb-6">
+                  Book a consultation to discuss your modular home project. Our team will guide you through the design process and project management services.
+                </p>
+                
+                <div className="bg-gray-50 rounded-xl p-6 mb-6">
+                  <div className="text-center py-8">
+                    <Calendar className="mx-auto h-12 w-12 text-earth-primary mb-4" />
+                    <p className="text-gray-600 mb-4">Schedule your personalized consultation</p>
+                    <Button 
+                      className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300"
+                      onClick={() => setIsAppointmentFormOpen(true)}
+                    >
+                      Schedule Consultation
+                    </Button>
+                  </div>
+                </div>
+                
+                <div className="grid sm:grid-cols-2 gap-4 text-sm text-gray-600">
+                  <div className="flex items-center">
+                    <Clock className="w-4 h-4 text-earth-primary mr-2 flex-shrink-0" />
+                    <span>Available Mon-Sat 9AM-6PM</span>
+                  </div>
+                  <div className="flex items-center">
+                    <MapPin className="w-4 h-4 text-earth-primary mr-2 flex-shrink-0" />
+                    <span>In-Person or Virtual</span>
+                  </div>
+                  <div className="flex items-center">
+                    <Users className="w-4 h-4 text-earth-primary mr-2 flex-shrink-0" />
+                    <span>Project Management Focus</span>
+                  </div>
+                  <div className="flex items-center">
+                    <Calendar className="w-4 h-4 text-earth-primary mr-2 flex-shrink-0" />
+                    <span>Flexible Scheduling</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Contact Info */}
             <Card className="bg-gradient-to-br from-earth-primary to-earth-secondary text-white shadow-lg">
               <CardContent className="p-8">
                 <h3 className="text-xl font-semibold mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
@@ -234,6 +282,11 @@ const ContactSection = () => {
         </div>
       </div>
 
+      {/* Appointment Form Modal */}
+      <AppointmentForm 
+        isOpen={isAppointmentFormOpen} 
+        onClose={() => setIsAppointmentFormOpen(false)} 
+      />
     </section>
   );
 };
