@@ -9,14 +9,6 @@ import scopeImage2 from '@assets/AdobeStock_845254034-2048x1148_1751623122744.jp
 import modularScaleImage from '@assets/AdobeStock_1268733767-2048x1148_1751623679837.jpeg';
 
 const About = () => {
-  const experienceAreas = [
-    'Real Estate Construction',
-    'Development',
-    'Consultation', 
-    'Finance',
-    'Legal',
-    'Sales'
-  ];
 
   return (
     <div className="pt-16 min-h-screen bg-white">
@@ -301,40 +293,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Experience Section */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div 
-            className="text-center mb-16"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              60+ Years of Combined Experience
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our expertise spans every aspect of real estate and construction
-            </p>
-          </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
-            {experienceAreas.map((area, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white p-6 rounded-xl text-center font-semibold text-lg"
-              >
-                {area}
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Call to Action */}
       <section className="py-20 bg-gradient-to-r from-earth-primary to-earth-secondary">
