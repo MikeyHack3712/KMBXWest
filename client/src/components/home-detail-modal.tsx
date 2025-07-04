@@ -3,7 +3,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/u
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
-import { Bed, Bath, Square, Calendar, DollarSign, Home, X, Clock, Zap, Settings } from 'lucide-react';
+import { Bed, Bath, Square, Calendar, Home, X, Clock, Zap, Settings, Eye, Heart } from 'lucide-react';
 import { useState } from 'react';
 import AppointmentForm from './appointment-form';
 import type { HomeData } from '@/data/homes';
@@ -49,13 +49,27 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
     }
   };
 
-  const formatPrice = (price: number) => {
-    return new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 0,
-    }).format(price);
+  const getArchitecturalStyleLabel = (style: string) => {
+    switch (style) {
+      case 'suburban':
+        return 'Suburban Traditional';
+      case 'craftsman':
+        return 'Craftsman Style';
+      case 'farmhouse':
+        return 'Modern Farmhouse';
+      case 'contemporary':
+        return 'Contemporary';
+      case 'traditional':
+        return 'Traditional';
+      case 'ranch':
+        return 'Ranch Style';
+      case 'colonial':
+        return 'Colonial';
+      case 'modern':
+        return 'Modern Design';
+      default:
+        return 'Custom Style';
+    }
   };
 
   return (
@@ -98,7 +112,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
               </div>
               <div className="absolute top-4 right-4">
                 <Badge variant="secondary" className="bg-white/90 text-gray-900 text-sm font-semibold">
-                  ${home.price.toLocaleString()}
+                  {getArchitecturalStyleLabel(home.architecturalStyle)}
                 </Badge>
               </div>
             </motion.div>
@@ -153,18 +167,18 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
               </div>
             </div>
 
-            {/* Pricing & CTA */}
-            <div className="bg-gray-50 rounded-xl p-6">
+            {/* Architectural Style & Design Focus */}
+            <div className="bg-gradient-to-r from-earth-primary/10 to-earth-secondary/10 rounded-xl p-6">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
                   <div className="flex items-center space-x-2 mb-2">
-                    <DollarSign className="w-5 h-5 text-earth-primary" />
+                    <Eye className="w-5 h-5 text-earth-primary" />
                     <span className="text-2xl font-bold text-dark-primary">
-                      ${home.price.toLocaleString()}
+                      {getArchitecturalStyleLabel(home.architecturalStyle)}
                     </span>
                   </div>
                   <p className="text-sm text-gray-600">
-                    Base price includes foundation, delivery, and basic setup
+                    Beautiful design that fits seamlessly into any neighborhood
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-3">
@@ -186,8 +200,8 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
                       setIsAppointmentFormOpen(true);
                     }}
                   >
-                    <Home className="w-4 h-4 mr-2" />
-                    Get Quote
+                    <Heart className="w-4 h-4 mr-2" />
+                    Request Information
                   </Button>
                 </div>
               </div>
@@ -196,7 +210,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
             {/* Additional Info */}
             <div className="text-center text-sm text-gray-500 border-t pt-4">
               <p>Interested in customizations? Our team can help you personalize this home to match your vision.</p>
-              <p className="mt-1">Construction timeline: 8-12 weeks from order confirmation.</p>
+              <p className="mt-1">Let's discuss how this beautiful home can work for your lifestyle and location.</p>
             </div>
           </div>
         </DialogContent>

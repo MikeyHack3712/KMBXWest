@@ -115,6 +115,12 @@ Changelog:
 - June 29, 2025. Implemented automatic scroll-to-top functionality when navigating between pages
 - June 29, 2025. Removed floating testimonial card from About section per user request
 - July 2, 2025. Updated footer copyright from "2023 ModularFuture" to "2025 KMBX West Homes"
+- July 4, 2025. Major visual redesign - Transformed website from sales-focused to buyer-focused visual showcase per Instructions.md plan
+- July 4, 2025. Expanded home collection from 8 to 16 homes featuring traditional architectural styles (Colonial, Ranch, Farmhouse, Craftsman)
+- July 4, 2025. Removed all pricing information from frontend display - kept data in backend for future use
+- July 4, 2025. Added architectural style filtering system to replace size-based filtering for better visual navigation
+- July 4, 2025. Updated hero section and page copy to emphasize design aesthetics over pricing and specifications
+- July 4, 2025. Modified chatbot to focus on design styles and construction process rather than pricing discussions
 ```
 
 ## User Preferences

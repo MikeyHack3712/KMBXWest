@@ -3,22 +3,22 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Bed, Bath, Square, ArrowRight, Zap, Clock, Star, Eye } from 'lucide-react';
+import { Bed, Bath, Square, ArrowRight, Zap, Clock, Star, Eye, Heart, Home as HomeIcon } from 'lucide-react';
 import { homes, type HomeData } from '@/data/homes';
 import HomeDetailModal from '@/components/home-detail-modal';
 
 const Homes = () => {
   const [selectedType, setSelectedType] = useState<'all' | 'modular' | 'container'>('all');
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'studio' | 'family' | 'luxury' | 'commercial'>('all');
-  const [selectedSize, setSelectedSize] = useState<'all' | 'small' | 'medium' | 'large' | 'xl'>('all');
+  const [selectedStyle, setSelectedStyle] = useState<'all' | 'colonial' | 'ranch' | 'farmhouse' | 'craftsman' | 'contemporary' | 'traditional' | 'modern'>('all');
   const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
   const [viewMode, setViewMode] = useState<'grid' | 'comparison'>('grid');
 
   const filteredHomes = homes.filter(home => {
     const typeMatch = selectedType === 'all' || home.type === selectedType;
     const categoryMatch = selectedCategory === 'all' || home.category === selectedCategory;
-    const sizeMatch = selectedSize === 'all' || home.size === selectedSize;
-    return typeMatch && categoryMatch && sizeMatch;
+    const styleMatch = selectedStyle === 'all' || home.architecturalStyle === selectedStyle;
+    return typeMatch && categoryMatch && styleMatch;
   });
 
   const typeOptions = [
@@ -35,12 +35,15 @@ const Homes = () => {
     { value: 'commercial', label: 'Commercial' }
   ] as const;
 
-  const sizeOptions = [
-    { value: 'all', label: 'All Sizes' },
-    { value: 'small', label: 'Small (480-650 sq ft)' },
-    { value: 'medium', label: 'Medium (800-1200 sq ft)' },
-    { value: 'large', label: 'Large (1400-1800 sq ft)' },
-    { value: 'xl', label: 'Extra Large (2000+ sq ft)' }
+  const styleOptions = [
+    { value: 'all', label: 'All Styles' },
+    { value: 'colonial', label: 'Colonial' },
+    { value: 'ranch', label: 'Ranch' },
+    { value: 'farmhouse', label: 'Farmhouse' },
+    { value: 'craftsman', label: 'Craftsman' },
+    { value: 'contemporary', label: 'Contemporary' },
+    { value: 'traditional', label: 'Traditional' },
+    { value: 'modern', label: 'Modern' }
   ] as const;
 
   const getCategoryColor = (category: string) => {
@@ -73,13 +76,27 @@ const Homes = () => {
     }
   };
 
-  const formatPrice = (price: number) => {
-    return new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 0,
-    }).format(price);
+  const getArchitecturalStyleLabel = (style: string) => {
+    switch (style) {
+      case 'suburban':
+        return 'Suburban Traditional';
+      case 'craftsman':
+        return 'Craftsman Style';
+      case 'farmhouse':
+        return 'Modern Farmhouse';
+      case 'contemporary':
+        return 'Contemporary';
+      case 'traditional':
+        return 'Traditional';
+      case 'ranch':
+        return 'Ranch Style';
+      case 'colonial':
+        return 'Colonial';
+      case 'modern':
+        return 'Modern Design';
+      default:
+        return 'Custom Style';
+    }
   };
 
   return (
@@ -94,10 +111,10 @@ const Homes = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Our Home Collection
+              Beautiful Homes, Beautifully Built
             </h1>
             <p className="text-xl text-gray-800 max-w-3xl mx-auto">
-              Discover our complete range of modular and container homes, designed for every lifestyle and built with precision
+              Explore our collection of modular homes that look and feel like traditional homes - from charming cottages to luxury estates
             </p>
           </motion.div>
 
@@ -202,16 +219,16 @@ const Homes = () => {
               </div>
             </div>
 
-            {/* Size Filter */}
+            {/* Architectural Style Filter */}
             <div>
-              <h3 className="text-lg font-semibold mb-4 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Size</h3>
+              <h3 className="text-lg font-semibold mb-4 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Architectural Style</h3>
               <div className="flex flex-wrap justify-center gap-4">
-                {sizeOptions.map((option) => (
+                {styleOptions.map((option) => (
                   <Button
                     key={option.value}
-                    onClick={() => setSelectedSize(option.value)}
+                    onClick={() => setSelectedStyle(option.value)}
                     className={`px-6 py-3 rounded-full font-medium transition-all duration-300 ${
-                      selectedSize === option.value
+                      selectedStyle === option.value
                         ? 'bg-earth-primary text-white shadow-lg'
                         : 'bg-gray-100 text-gray-900 hover:bg-gray-200'
                     }`}
@@ -258,7 +275,7 @@ const Homes = () => {
                     </div>
                     <div className="absolute top-4 right-4">
                       <Badge variant="secondary" className="bg-white/90 text-gray-900 font-semibold">
-                        {formatPrice(home.price)}
+                        {getArchitecturalStyleLabel(home.architecturalStyle)}
                       </Badge>
                     </div>
                     <div className="absolute bottom-4 left-4">
@@ -347,7 +364,7 @@ const Homes = () => {
                 onClick={() => {
                   setSelectedType('all');
                   setSelectedCategory('all');
-                  setSelectedSize('all');
+                  setSelectedStyle('all');
                 }}
                 className="bg-earth-primary text-white px-8 py-3 rounded-full font-medium hover:shadow-lg transition-all duration-300"
               >

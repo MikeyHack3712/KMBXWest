@@ -19,7 +19,7 @@ const AIChatbot = () => {
     {
       id: '1',
       role: 'assistant',
-      content: 'Hello! I\'m here to help you learn about KMBX West Homes and our modular housing solutions. How can I assist you today?',
+      content: 'Hello! I\'m here to help you explore our beautiful modular homes and learn about our design styles and construction process. What would you like to know about our homes?',
       timestamp: new Date()
     }
   ]);

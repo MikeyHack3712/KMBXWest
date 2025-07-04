@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { Clock, DollarSign, Leaf, ChevronDown } from 'lucide-react';
+import { Clock, Home, Leaf, ChevronDown } from 'lucide-react';
 import { Link } from 'wouter';
 
 const HeroSection = () => {
   const benefits = [
-    { icon: Clock, text: '50% Faster Build', color: 'text-blue-300' },
-    { icon: DollarSign, text: 'Cost-Efficient', color: 'text-green-300' },
-    { icon: Leaf, text: 'Eco-Friendly', color: 'text-green-300' },
+    { icon: Clock, text: 'Fast Construction', color: 'text-blue-300' },
+    { icon: Home, text: 'Beautiful Design', color: 'text-purple-300' },
+    { icon: Leaf, text: 'Sustainable Living', color: 'text-green-300' },
   ];
 
   return (
@@ -40,7 +40,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          Smart, sustainable, and surprisingly affordable homes built for tomorrow
+          Discover modular homes that look and feel like traditional homes, built with modern precision and care
         </motion.p>
         
         {/* Quick Benefits */}
