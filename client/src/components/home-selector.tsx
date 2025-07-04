@@ -134,8 +134,8 @@ const HomeSelector = () => {
             {/* Detailed Size Information */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {/* Small */}
-              <div className="bg-white rounded-xl p-6 text-center shadow-sm border-l-4 border-blue-500">
-                <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+              <div className="bg-white rounded-xl p-6 text-center shadow-sm border-l-4 border-earth-primary">
+                <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <span className="text-white font-bold text-lg">S</span>
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2 text-lg">Small</h4>
@@ -144,7 +144,7 @@ const HomeSelector = () => {
                   <p className="text-sm text-gray-600">1 bed, 1 bath</p>
                   <p className="text-sm text-gray-500">Perfect for singles or couples</p>
                 </div>
-                <div className="bg-blue-50 rounded-lg p-3">
+                <div className="bg-earth-primary/10 rounded-lg p-3">
                   <p className="text-xs text-blue-700 font-medium">Starting from $65,000</p>
                 </div>
               </div>

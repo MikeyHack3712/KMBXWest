@@ -49,7 +49,7 @@ const AppointmentSection = () => {
           </p>
           <Button 
             onClick={() => setIsFormOpen(true)}
-            className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
+            className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 shadow-2xl border-2 border-earth-primary hover:from-earth-secondary hover:to-amber-700"
           >
             Book Your Consultation
           </Button>
@@ -67,7 +67,7 @@ const AppointmentSection = () => {
             >
               <Card className="text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 group h-full">
                 <CardContent className="p-6">
-                  <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg border-2 border-blue-500">
+                  <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg border-2 border-earth-primary">
                     <benefit.icon className="text-white w-8 h-8 drop-shadow-lg" />
                   </div>
                   <h3 className="text-lg font-semibold mb-3 text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
@@ -95,7 +95,7 @@ const AppointmentSection = () => {
               </h3>
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-full flex items-center justify-center text-sm font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-earth-primary to-earth-secondary text-white rounded-full flex items-center justify-center text-sm font-bold">
                     1
                   </div>
                   <div>
@@ -104,7 +104,7 @@ const AppointmentSection = () => {
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-full flex items-center justify-center text-sm font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-earth-primary to-earth-secondary text-white rounded-full flex items-center justify-center text-sm font-bold">
                     2
                   </div>
                   <div>
@@ -113,7 +113,7 @@ const AppointmentSection = () => {
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-full flex items-center justify-center text-sm font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-earth-primary to-earth-secondary text-white rounded-full flex items-center justify-center text-sm font-bold">
                     3
                   </div>
                   <div>
@@ -122,7 +122,7 @@ const AppointmentSection = () => {
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-full flex items-center justify-center text-sm font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-earth-primary to-earth-secondary text-white rounded-full flex items-center justify-center text-sm font-bold">
                     4
                   </div>
                   <div>
@@ -140,7 +140,7 @@ const AppointmentSection = () => {
               >
                 <Button 
                   onClick={() => setIsFormOpen(true)}
-                  className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-blue-500 hover:from-blue-700 hover:to-blue-800"
+                  className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-12 py-6 rounded-full text-xl font-bold hover:shadow-xl transition-all duration-300 shadow-2xl border-2 border-earth-primary hover:from-earth-secondary hover:to-amber-700"
                 >
                   Schedule Your Consultation
                 </Button>
