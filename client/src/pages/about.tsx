@@ -57,26 +57,46 @@ const About = () => {
 
       {/* Main Content Section */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-            <div className="prose prose-lg max-w-none">
-              <p className="text-xl leading-relaxed text-gray-800 mb-8">
-                The KMBX WEST team exists to be of service to <strong>YOU</strong>, the new homeowner, business owner, developer, church, or governmental entity. From Project Management through construction we will work together with you and for you, to ensure that you as an owner experience a smooth modular building process from beginning to end.
-              </p>
-              
-              <p className="text-lg leading-relaxed text-gray-700 mb-8">
-                With over <strong>60 years of combined experience</strong> in every facet of real estate construction, development, consultation, finance, legal, and sales, we are committed not only to the development, and enhancement of the modular building industry. But most importantly we're dedicated to carry out your vision, and the overall completion of your modular construction project.
-              </p>
-              
-              <p className="text-lg leading-relaxed text-gray-700 mb-12">
-                The benefits for modular construction are many, however it involves several moving parts, that must be coordinated and managed from beginning to end. The KMBX team will manage, implement, coordinate, and work on your behalf, to provide you as a new modular owner, with the oversight and management, necessary to bring your design and vision to fruition.
-              </p>
-            </div>
-          </motion.div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Text Content */}
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+            >
+              <div className="prose prose-lg max-w-none">
+                <p className="text-xl leading-relaxed text-gray-800 mb-8">
+                  The KMBX WEST team exists to be of service to <strong>YOU</strong>, the new homeowner, business owner, developer, church, or governmental entity. From Project Management through construction we will work together with you and for you, to ensure that you as an owner experience a smooth modular building process from beginning to end.
+                </p>
+                
+                <p className="text-lg leading-relaxed text-gray-700 mb-8">
+                  With over <strong>60 years of combined experience</strong> in every facet of real estate construction, development, consultation, finance, legal, and sales, we are committed not only to the development, and enhancement of the modular building industry. But most importantly we're dedicated to carry out your vision, and the overall completion of your modular construction project.
+                </p>
+                
+                <p className="text-lg leading-relaxed text-gray-700 mb-12">
+                  The benefits for modular construction are many, however it involves several moving parts, that must be coordinated and managed from beginning to end. The KMBX team will manage, implement, coordinate, and work on your behalf, to provide you as a new modular owner, with the oversight and management, necessary to bring your design and vision to fruition.
+                </p>
+              </div>
+            </motion.div>
+
+            {/* Image */}
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="relative"
+            >
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+                <img 
+                  src="/attached_assets/AdobeStock_1018489625-scaled_1751622512457.jpeg" 
+                  alt="KMBX WEST team construction management" 
+                  className="w-full h-auto object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
 
