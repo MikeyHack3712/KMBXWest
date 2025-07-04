@@ -275,7 +275,7 @@ export const homes: HomeData[] = [
     bedrooms: 4,
     bathrooms: 3,
     squareFeet: 2100,
-    image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     features: ['Geometric Design', 'Industrial Materials', 'Rooftop Deck', 'Energy Efficient Systems'],
     deliveryTime: '14-18 weeks',
     energyRating: 'A++',
