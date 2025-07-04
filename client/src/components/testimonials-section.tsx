@@ -9,7 +9,7 @@ const TestimonialsSection = () => {
       name: "Mike & Cori E.",
       location: "Altedena, CA",
       rating: 5,
-      text: "KMBX West Homes made our dream home a reality. The process was seamless and the quality exceeded our expectations.",
+      text: "KMBX West made our dream home a reality. The process was seamless and the quality exceeded our expectations.",
       image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
     },
     {

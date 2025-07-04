@@ -1,8 +1,8 @@
-# KMBX West Homes - Modular Housing Platform
+# KMBX West - Modular Housing Platform
 
 ## Overview
 
-KMBX West Homes is a modern full-stack web application for showcasing and managing modular homes. The platform serves as a digital storefront for a modular housing company, featuring home galleries, contact forms, newsletter subscriptions, and appointment scheduling. Built with a React frontend and Express backend, the application emphasizes user experience with modern UI components and smooth animations.
+KMBX West is a modern full-stack web application for showcasing and managing modular homes. The platform serves as a digital storefront for a modular housing company, featuring home galleries, contact forms, newsletter subscriptions, and appointment scheduling. Built with a React frontend and Express backend, the application emphasizes user experience with modern UI components and smooth animations.
 
 ## System Architecture
 
@@ -95,7 +95,7 @@ Changelog:
 - June 18, 2025. Fixed View Details buttons - now open detailed home information modals with pricing and features
 - June 18, 2025. Enhanced Schedule Tour button readability with improved contrast and styling
 - June 18, 2025. Improved all text colors for better readability with high contrast throughout the website
-- June 18, 2025. Updated company name from ModularFuture to KMBX West Homes throughout the website
+- June 18, 2025. Updated company name from ModularFuture to KMBX West throughout the website
 - June 18, 2025. Added YouTube video integration with custom video components and embedded client's video (tui3ig3GZg0) on homepage
 - June 18, 2025. Updated founders' last name from Thompson to Wellington throughout the website
 - June 18, 2025. Removed specific statistics and dates from about section to keep content more generic and authentic
@@ -105,7 +105,7 @@ Changelog:
 - June 18, 2025. Added Tesla-style home selection system with modular and container homes featuring clean filtering interface
 - June 18, 2025. Updated main hero headline from "The Future of Living is Modular" to "Fast Builds. Forever Homes."
 - June 18, 2025. Expanded modular vs traditional homes comparison chart with 13 comprehensive data points
-- June 21, 2025. Replaced all founder names (Sandra and Rod Wellington) with KMBX West Homes branding throughout the website
+- June 21, 2025. Replaced all founder names (Sandra and Rod Wellington) with KMBX West branding throughout the website
 - June 29, 2025. Combined "Why Modular" page content with Home page for streamlined single-page experience
 - June 29, 2025. Merged "Our Homes" and "Gallery" pages into unified home showcase with Tesla-style filtering and detailed gallery view
 - June 29, 2025. Updated all website images to exclusively feature Black people across home galleries, blog posts, and process workflow
@@ -114,7 +114,7 @@ Changelog:
 - June 29, 2025. Added scroll-to-top button with smooth animations for better user navigation experience
 - June 29, 2025. Implemented automatic scroll-to-top functionality when navigating between pages
 - June 29, 2025. Removed floating testimonial card from About section per user request
-- July 2, 2025. Updated footer copyright from "2023 ModularFuture" to "2025 KMBX West Homes"
+- July 2, 2025. Updated footer copyright from "2023 ModularFuture" to "2025 KMBX West"
 - July 4, 2025. Major visual redesign - Transformed website from sales-focused to buyer-focused visual showcase per Instructions.md plan
 - July 4, 2025. Expanded home collection from 8 to 16 homes featuring traditional architectural styles (Colonial, Ranch, Farmhouse, Craftsman)
 - July 4, 2025. Removed all pricing information from frontend display - kept data in backend for future use
@@ -144,11 +144,12 @@ Changelog:
 - July 4, 2025. Enhanced VideoSection component to support multiple images and custom captions for flexible content display
 - July 4, 2025. Added side-by-side image layout featuring modular design optimization and kitchen interior design
 - July 4, 2025. Separated descriptions for dual image display - each image now has its own individual caption beneath it
+- July 4, 2025. Updated all instances of "KMBX West Homes" to "KMBX West" throughout the entire website and codebase
 ```
 
 ## User Preferences
 
 ```
 Preferred communication style: Simple, everyday language.
-Company branding: KMBX West Homes (removed individual founder names per user request)
+Company branding: KMBX West (shortened from KMBX West Homes per user request)
 ```

@@ -25,7 +25,7 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-6 text-lg text-gray-800">
               <p>
-                KMBX West Homes is passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
+                KMBX West is passionate about revolutionizing the way people think about homebuilding. After experiencing the frustrations of traditional construction firsthand, we discovered the incredible potential of modular homes.
               </p>
               <p>
                 Our vision is simple: make high-quality, sustainable housing accessible to everyone through innovative modular construction. We believe that the future of living is modular – faster, greener, and more affordable without compromising on quality or design.
@@ -62,7 +62,7 @@ const AboutSection = () => {
           >
             <img 
               src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-              alt="KMBX West Homes team" 
+              alt="KMBX West team" 
               className="rounded-2xl shadow-2xl w-full"
             />
             

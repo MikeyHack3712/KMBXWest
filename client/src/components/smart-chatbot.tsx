@@ -18,7 +18,7 @@ const SmartChatbot = () => {
     {
       id: '1',
       role: 'assistant',
-      content: 'Hello! I\'m here to help you learn about KMBX West Homes and our modular housing solutions. How can I assist you today?',
+      content: 'Hello! I\'m here to help you learn about KMBX West and our modular housing solutions. How can I assist you today?',
       timestamp: new Date()
     }
   ]);
@@ -102,12 +102,12 @@ const SmartChatbot = () => {
     
     // Company questions
     if (input.includes('company') || input.includes('founded') || input.includes('about')) {
-      return 'KMBX West Homes was founded with a vision to revolutionize housing through modular construction. We\'re passionate about providing "Fast Builds. Forever Homes" - combining speed, quality, and sustainability in every home we build.';
+      return 'KMBX West was founded with a vision to revolutionize housing through modular construction. We\'re passionate about providing "Fast Builds. Forever Homes" - combining speed, quality, and sustainability in every home we build.';
     }
     
     // General greetings
     if (input.includes('hello') || input.includes('hi') || input.includes('hey') || input.includes('good morning') || input.includes('good afternoon')) {
-      return 'Hello! Welcome to KMBX West Homes. I\'m here to help you learn about our modular homes. Would you like to know about our home models, pricing, or the benefits of modular construction?';
+      return 'Hello! Welcome to KMBX West. I\'m here to help you learn about our modular homes. Would you like to know about our home models, pricing, or the benefits of modular construction?';
     }
     
     // Thank you
@@ -116,7 +116,7 @@ const SmartChatbot = () => {
     }
     
     // Default helpful response
-    return 'I\'d be happy to help you with information about KMBX West Homes! I can tell you about our home models and design styles, the advantages of modular construction, customization options, or help you schedule a consultation. What would you like to know more about?';
+    return 'I\'d be happy to help you with information about KMBX West! I can tell you about our home models and design styles, the advantages of modular construction, customization options, or help you schedule a consultation. What would you like to know more about?';
   };
 
   const sendMessage = async () => {

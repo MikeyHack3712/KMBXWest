@@ -86,7 +86,7 @@ const Footer = () => {
             viewport={{ once: true }}
           >
             <div className="font-bold text-2xl mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              KMBX West Homes
+              KMBX West
             </div>
             <p className="text-gray-300 mb-6">
               Building the future of sustainable, affordable housing through innovative modular construction.
@@ -184,7 +184,7 @@ const Footer = () => {
           viewport={{ once: true }}
         >
           <div className="text-gray-300 text-sm">
-            © 2025 KMBX West Homes. All rights reserved.
+            © 2025 KMBX West. All rights reserved.
           </div>
           <div className="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-300">
             {legalLinks.map((link, index) => (
