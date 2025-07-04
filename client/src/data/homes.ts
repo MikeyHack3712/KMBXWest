@@ -143,7 +143,7 @@ export const homes: HomeData[] = [
     bedrooms: 4,
     bathrooms: 3,
     squareFeet: 1950,
-    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     features: ['Shiplap Walls', 'Farmhouse Sink', 'Wide Plank Flooring', 'Barn Door Details'],
     deliveryTime: '12-16 weeks',
     energyRating: 'A+',
