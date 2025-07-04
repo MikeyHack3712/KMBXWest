@@ -9,8 +9,6 @@ import Home from "@/pages/home";
 import Homes from "@/pages/homes";
 
 import About from "@/pages/about";
-import ScheduleTour from "@/pages/schedule-tour";
-import Testimonials from "@/pages/testimonials";
 import Contact from "@/pages/contact";
 import Blog from "@/pages/blog";
 import Navigation from "@/components/navigation";
@@ -28,8 +26,6 @@ function Router() {
       <Route path="/homes" component={Homes} />
 
       <Route path="/about" component={About} />
-      <Route path="/schedule-tour" component={ScheduleTour} />
-      <Route path="/testimonials" component={Testimonials} />
       <Route path="/contact" component={Contact} />
       <Route path="/blog" component={Blog} />
       <Route component={NotFound} />
