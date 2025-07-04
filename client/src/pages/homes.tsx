@@ -133,7 +133,7 @@ const Homes = () => {
                 <div className="flex items-end justify-center gap-6 h-32 mb-6">
                   {/* Small */}
                   <div className="flex flex-col items-center">
-                    <div className="w-12 h-16 bg-gradient-to-t from-blue-500 to-blue-400 rounded-t shadow-md mb-2 relative">
+                    <div className="w-12 h-16 bg-gradient-to-t from-amber-800 to-amber-700 rounded-t shadow-md mb-2 relative">
                       <div className="absolute inset-1 bg-earth-primary/40 rounded opacity-60"></div>
                     </div>
                     <div className="text-xs font-semibold text-earth-primary">Small</div>
@@ -142,28 +142,28 @@ const Homes = () => {
                   
                   {/* Medium */}
                   <div className="flex flex-col items-center">
-                    <div className="w-16 h-20 bg-gradient-to-t from-green-500 to-green-400 rounded-t shadow-md mb-2 relative">
+                    <div className="w-16 h-20 bg-gradient-to-t from-yellow-800 to-yellow-700 rounded-t shadow-md mb-2 relative">
                       <div className="absolute inset-1 bg-green-300 rounded opacity-60"></div>
                     </div>
-                    <div className="text-xs font-semibold text-green-600">Medium</div>
+                    <div className="text-xs font-semibold text-yellow-800">Medium</div>
                     <div className="text-xs text-gray-500">800-1200 sq ft</div>
                   </div>
                   
                   {/* Large */}
                   <div className="flex flex-col items-center">
-                    <div className="w-20 h-24 bg-gradient-to-t from-purple-500 to-purple-400 rounded-t shadow-md mb-2 relative">
+                    <div className="w-20 h-24 bg-gradient-to-t from-orange-900 to-orange-800 rounded-t shadow-md mb-2 relative">
                       <div className="absolute inset-1 bg-purple-300 rounded opacity-60"></div>
                     </div>
-                    <div className="text-xs font-semibold text-purple-600">Large</div>
+                    <div className="text-xs font-semibold text-orange-900">Large</div>
                     <div className="text-xs text-gray-500">1400-1800 sq ft</div>
                   </div>
                   
                   {/* XL */}
                   <div className="flex flex-col items-center">
-                    <div className="w-24 h-28 bg-gradient-to-t from-orange-500 to-orange-400 rounded-t shadow-md mb-2 relative">
+                    <div className="w-24 h-28 bg-gradient-to-t from-amber-900 to-amber-800 rounded-t shadow-md mb-2 relative">
                       <div className="absolute inset-1 bg-orange-300 rounded opacity-60"></div>
                     </div>
-                    <div className="text-xs font-semibold text-orange-600">Extra Large</div>
+                    <div className="text-xs font-semibold text-amber-900">Extra Large</div>
                     <div className="text-xs text-gray-500">2000+ sq ft</div>
                   </div>
                 </div>
