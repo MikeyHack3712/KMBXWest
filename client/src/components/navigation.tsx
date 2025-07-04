@@ -15,7 +15,6 @@ const Navigation = () => {
     { href: '/homes', label: 'Our Homes' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
-    { href: '/blog', label: 'Blog' },
   ];
 
   const isScrolled = scrollPosition > 50;
