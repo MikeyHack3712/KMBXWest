@@ -242,5 +242,61 @@ export const homes: HomeData[] = [
     deliveryTime: '8-12 weeks',
     energyRating: 'A+',
     customizable: true
+  },
+
+  // MODERN ARCHITECTURAL HOMES
+  {
+    id: 'm13',
+    name: 'Sleek Modern',
+    description: 'Clean lines and minimalist design with floor-to-ceiling windows and open concept living.',
+    type: 'modular',
+    category: 'family',
+    architecturalStyle: 'modern',
+    size: 'medium',
+    price: 195000,
+    bedrooms: 3,
+    bathrooms: 2,
+    squareFeet: 1400,
+    image: 'https://images.unsplash.com/photo-1449844908441-8829872d2607?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    features: ['Floor-to-Ceiling Windows', 'Open Concept', 'Minimalist Design', 'Smart Home Ready'],
+    deliveryTime: '10-14 weeks',
+    energyRating: 'A++',
+    customizable: true
+  },
+  {
+    id: 'm14',
+    name: 'Contemporary Cube',
+    description: 'Bold geometric design with industrial materials and cutting-edge architecture.',
+    type: 'modular',
+    category: 'luxury',
+    architecturalStyle: 'modern',
+    size: 'large',
+    price: 275000,
+    bedrooms: 4,
+    bathrooms: 3,
+    squareFeet: 2100,
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    features: ['Geometric Design', 'Industrial Materials', 'Rooftop Deck', 'Energy Efficient Systems'],
+    deliveryTime: '14-18 weeks',
+    energyRating: 'A++',
+    customizable: true
+  },
+  {
+    id: 'm15',
+    name: 'Modern Studio Loft',
+    description: 'Urban-inspired loft design with high ceilings and industrial-chic finishes.',
+    type: 'modular',
+    category: 'studio',
+    architecturalStyle: 'modern',
+    size: 'small',
+    price: 145000,
+    bedrooms: 1,
+    bathrooms: 1,
+    squareFeet: 850,
+    image: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    features: ['High Ceilings', 'Industrial Finishes', 'Open Layout', 'Urban Design'],
+    deliveryTime: '8-12 weeks',
+    energyRating: 'A+',
+    customizable: true
   }
 ];
