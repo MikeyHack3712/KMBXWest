@@ -31,7 +31,7 @@ const Navigation = () => {
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled 
           ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200' 
-          : 'bg-transparent'
+          : 'bg-white/10 backdrop-blur-md'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -42,7 +42,7 @@ const Navigation = () => {
               <img 
                 src={logoPath} 
                 alt="KMBX West" 
-                className="h-16 w-auto drop-shadow-sm"
+                className="h-16 w-auto drop-shadow-lg"
               />
             </div>
           </Link>
@@ -53,8 +53,8 @@ const Navigation = () => {
               <Link key={item.href} href={item.href}>
                 <span className={`transition-colors duration-300 font-medium cursor-pointer ${
                   location === item.href 
-                    ? (isScrolled ? 'text-blue-600' : 'text-white') 
-                    : (isScrolled ? 'text-gray-700 hover:text-blue-600' : 'text-white/90 hover:text-white')
+                    ? (isScrolled ? 'text-blue-600' : 'text-white drop-shadow-lg') 
+                    : (isScrolled ? 'text-gray-700 hover:text-blue-600' : 'text-white/95 hover:text-white drop-shadow-lg')
                 }`}>
                   {item.label}
                 </span>
@@ -66,8 +66,8 @@ const Navigation = () => {
               <DropdownMenuTrigger asChild>
                 <button className={`flex items-center space-x-1 transition-colors duration-300 font-medium cursor-pointer ${
                   location === '/contact' || location === '/consultation' 
-                    ? (isScrolled ? 'text-blue-600' : 'text-white') 
-                    : (isScrolled ? 'text-gray-700 hover:text-blue-600' : 'text-white/90 hover:text-white')
+                    ? (isScrolled ? 'text-blue-600' : 'text-white drop-shadow-lg') 
+                    : (isScrolled ? 'text-gray-700 hover:text-blue-600' : 'text-white/95 hover:text-white drop-shadow-lg')
                 }`}>
                   <span>Contact</span>
                   <ChevronDown className="h-4 w-4" />
@@ -91,7 +91,7 @@ const Navigation = () => {
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className={isScrolled ? 'text-gray-700' : 'text-white'}>
+                <Button variant="ghost" size="icon" className={isScrolled ? 'text-gray-700' : 'text-white drop-shadow-lg'}>
                   <Menu className="h-6 w-6" />
                 </Button>
               </SheetTrigger>
