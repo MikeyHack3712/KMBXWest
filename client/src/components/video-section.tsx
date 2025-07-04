@@ -65,19 +65,41 @@ const VideoSection = ({
         >
           {useImageOnly && sideBySideImages ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-                <img 
-                  src={modularDesignImage}
-                  alt="Modular home design optimization"
-                  className="w-full h-full object-cover"
-                />
+              <div className="space-y-4">
+                <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
+                  <img 
+                    src={modularDesignImage}
+                    alt="Modular home design optimization"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <motion.p 
+                  className="text-center text-gray-600 text-sm"
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  transition={{ duration: 0.6, delay: 0.4 }}
+                  viewport={{ once: true }}
+                >
+                  These Modular designs optimize space and resources by emphasizing vertical layouts and minimizing the need for excessive elements.
+                </motion.p>
               </div>
-              <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-                <img 
-                  src={kitchenInteriorImage}
-                  alt="Modular home interior kitchen design"
-                  className="w-full h-full object-cover"
-                />
+              <div className="space-y-4">
+                <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
+                  <img 
+                    src={kitchenInteriorImage}
+                    alt="Modular home interior kitchen design"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <motion.p 
+                  className="text-center text-gray-600 text-sm"
+                  initial={{ opacity: 0 }}
+                  whileInView={{ opacity: 1 }}
+                  transition={{ duration: 0.6, delay: 0.5 }}
+                  viewport={{ once: true }}
+                >
+                  Modular home interior design of a large kitchen with modular furniture in white color.
+                </motion.p>
               </div>
             </div>
           ) : (
@@ -121,8 +143,8 @@ const VideoSection = ({
             </div>
           )}
           
-          {/* Image caption for image-only mode */}
-          {useImageOnly && (
+          {/* Image caption for single image mode only */}
+          {useImageOnly && !sideBySideImages && (
             <motion.p 
               className="text-center text-gray-600 text-sm mt-4 max-w-4xl mx-auto"
               initial={{ opacity: 0 }}
@@ -130,10 +152,7 @@ const VideoSection = ({
               transition={{ duration: 0.6, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              {sideBySideImages 
-                ? "These Modular designs optimize space and resources by emphasizing vertical layouts and minimizing the need for excessive elements. Modular home interior design of a large kitchen with modular furniture in white color."
-                : (customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques.")
-              }
+              {customCaption || "A modular home construction site with a half-completed house structure being assembled, highlighting efficient, modern building techniques."}
             </motion.p>
           )}
         </motion.div>

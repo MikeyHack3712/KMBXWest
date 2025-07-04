@@ -143,7 +143,7 @@ Changelog:
 - July 4, 2025. Added second image section showcasing modular design optimization with custom caption functionality
 - July 4, 2025. Enhanced VideoSection component to support multiple images and custom captions for flexible content display
 - July 4, 2025. Added side-by-side image layout featuring modular design optimization and kitchen interior design
-- July 4, 2025. Combined descriptions for dual image display showcasing both architectural and interior design elements
+- July 4, 2025. Separated descriptions for dual image display - each image now has its own individual caption beneath it
 ```
 
 ## User Preferences
