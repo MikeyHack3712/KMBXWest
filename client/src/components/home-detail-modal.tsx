@@ -185,8 +185,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
                 <div className="flex flex-col sm:flex-row gap-3">
                   <Link href="/consultation">
                     <Button 
-                      variant="outline" 
-                      className="border-earth-primary text-earth-primary hover:bg-earth-primary hover:text-white"
+                      className="bg-gradient-to-r from-blue-600 to-blue-700 text-white hover:from-blue-700 hover:to-blue-800"
                       onClick={onClose}
                     >
                       <Calendar className="w-4 h-4 mr-2" />

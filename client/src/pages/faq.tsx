@@ -99,7 +99,7 @@ const FAQ = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/consultation">
-                  <button className="inline-flex items-center justify-center px-8 py-3 bg-gradient-to-r from-earth-primary to-earth-secondary text-white font-semibold rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105">
+                  <button className="inline-flex items-center justify-center px-8 py-3 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-semibold rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105 hover:from-blue-700 hover:to-blue-800">
                     Schedule Consultation
                   </button>
                 </Link>

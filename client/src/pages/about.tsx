@@ -312,7 +312,7 @@ const About = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/consultation">
-                <Button size="lg" variant="secondary" className="bg-white text-earth-primary hover:bg-gray-100 font-semibold px-8 py-4">
+                <Button size="lg" className="bg-gradient-to-r from-blue-600 to-blue-700 text-white hover:from-blue-700 hover:to-blue-800 font-semibold px-8 py-4">
                   <Calendar className="w-5 h-5 mr-2" />
                   Schedule Consultation
                 </Button>
