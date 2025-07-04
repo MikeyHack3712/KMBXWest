@@ -5,6 +5,7 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { useScrollPosition } from '@/lib/hooks';
+import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
 
 const Navigation = () => {
   const [location] = useLocation();
@@ -37,8 +38,12 @@ const Navigation = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/">
-            <div className="font-bold text-xl text-dark-primary cursor-pointer" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              KMBX West
+            <div className="cursor-pointer">
+              <img 
+                src={logoPath} 
+                alt="KMBX West" 
+                className="h-10 w-auto"
+              />
             </div>
           </Link>
 
@@ -46,8 +51,8 @@ const Navigation = () => {
           <div className="hidden md:flex space-x-8 items-center">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <span className={`text-gray-700 hover:text-earth-primary transition-colors duration-300 font-medium cursor-pointer ${
-                  location === item.href ? 'text-earth-primary' : ''
+                <span className={`text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium cursor-pointer ${
+                  location === item.href ? 'text-blue-600' : ''
                 }`}>
                   {item.label}
                 </span>
@@ -57,8 +62,8 @@ const Navigation = () => {
             {/* Contact Dropdown */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <button className={`flex items-center space-x-1 text-gray-700 hover:text-earth-primary transition-colors duration-300 font-medium cursor-pointer ${
-                  location === '/contact' || location === '/consultation' ? 'text-earth-primary' : ''
+                <button className={`flex items-center space-x-1 text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium cursor-pointer ${
+                  location === '/contact' || location === '/consultation' ? 'text-blue-600' : ''
                 }`}>
                   <span>Contact</span>
                   <ChevronDown className="h-4 w-4" />
@@ -93,8 +98,8 @@ const Navigation = () => {
                       <span 
                         className={`text-lg font-medium transition-colors duration-300 cursor-pointer ${
                           location === item.href 
-                            ? 'text-earth-primary' 
-                            : 'text-gray-700 hover:text-earth-primary'
+                            ? 'text-blue-600' 
+                            : 'text-gray-700 hover:text-blue-600'
                         }`}
                         onClick={() => setIsMobileMenuOpen(false)}
                       >
@@ -112,8 +117,8 @@ const Navigation = () => {
                           <span 
                             className={`block text-base font-medium transition-colors duration-300 cursor-pointer ${
                               location === item.href 
-                                ? 'text-earth-primary' 
-                                : 'text-gray-600 hover:text-earth-primary'
+                                ? 'text-blue-600' 
+                                : 'text-gray-600 hover:text-blue-600'
                             }`}
                             onClick={() => setIsMobileMenuOpen(false)}
                           >
