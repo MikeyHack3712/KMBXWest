@@ -59,8 +59,8 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
     },
     onSuccess: () => {
       toast({
-        title: "Appointment Scheduled!",
-        description: "We'll contact you to confirm your tour appointment.",
+        title: "Consultation Scheduled!",
+        description: "We'll contact you to confirm your consultation appointment.",
       });
       form.reset();
       onClose();
@@ -107,7 +107,7 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
             <div className="flex items-center">
               <Calendar className="w-6 h-6 text-earth-primary mr-3" />
               <h2 className="text-2xl font-semibold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                Schedule Tour
+                Schedule Consultation
               </h2>
             </div>
             <Button
@@ -231,7 +231,7 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
                     <FormControl>
                       <Textarea 
                         rows={3} 
-                        placeholder="Tell us about your housing needs or any specific questions..."
+                        placeholder="Tell us about your project vision, site details, or any specific questions..."
                         {...field} 
                       />
                     </FormControl>
@@ -254,7 +254,7 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
                   className="flex-1 bg-gradient-to-r from-gray-800 to-gray-900 text-white hover:shadow-xl transition-all duration-300 border-2 border-gray-700 hover:from-gray-900 hover:to-black shadow-lg"
                   disabled={appointmentMutation.isPending}
                 >
-                  {appointmentMutation.isPending ? 'Scheduling...' : 'Schedule Tour'}
+                  {appointmentMutation.isPending ? 'Scheduling...' : 'Schedule Consultation'}
                 </Button>
               </div>
             </form>
