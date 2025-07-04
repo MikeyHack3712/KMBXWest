@@ -59,7 +59,7 @@ const GallerySection = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Our Modular Homes
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -138,7 +138,7 @@ const GallerySection = () => {
                     </span>
                   </div>
                   <Button 
-                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
+                    className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
                     onClick={() => setSelectedHome(home)}
                   >
                     View Details
@@ -160,7 +160,7 @@ const GallerySection = () => {
           <Link href="/gallery">
             <Button 
               variant="outline" 
-              className="border-2 border-earth-primary text-earth-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-earth-primary hover:text-white transition-all duration-300"
+              className="border-2 border-earth-primary text-gray-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-earth-primary hover:text-white transition-all duration-300"
             >
               View All Homes
             </Button>

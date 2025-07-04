@@ -62,7 +62,7 @@ const HomeSelector = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Choose Your Perfect Home
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -79,7 +79,7 @@ const HomeSelector = () => {
           viewport={{ once: true }}
         >
           <div className="bg-gray-50 rounded-3xl p-8">
-            <h3 className="text-2xl font-bold text-dark-primary mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Size Comparison Guide
             </h3>
             
@@ -138,7 +138,7 @@ const HomeSelector = () => {
                 <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <span className="text-white font-bold text-lg">S</span>
                 </div>
-                <h4 className="font-bold text-dark-primary mb-2 text-lg">Small</h4>
+                <h4 className="font-bold text-gray-900 mb-2 text-lg">Small</h4>
                 <div className="space-y-2 mb-4">
                   <p className="text-lg font-semibold text-blue-600">480-650 sq ft</p>
                   <p className="text-sm text-gray-600">1 bed, 1 bath</p>
@@ -154,7 +154,7 @@ const HomeSelector = () => {
                 <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <span className="text-white font-bold text-lg">M</span>
                 </div>
-                <h4 className="font-bold text-dark-primary mb-2 text-lg">Medium</h4>
+                <h4 className="font-bold text-gray-900 mb-2 text-lg">Medium</h4>
                 <div className="space-y-2 mb-4">
                   <p className="text-lg font-semibold text-green-600">960-1,400 sq ft</p>
                   <p className="text-sm text-gray-600">2-3 bed, 1.5-2 bath</p>
@@ -170,7 +170,7 @@ const HomeSelector = () => {
                 <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <span className="text-white font-bold text-lg">L</span>
                 </div>
-                <h4 className="font-bold text-dark-primary mb-2 text-lg">Large</h4>
+                <h4 className="font-bold text-gray-900 mb-2 text-lg">Large</h4>
                 <div className="space-y-2 mb-4">
                   <p className="text-lg font-semibold text-purple-600">1,680-2,200 sq ft</p>
                   <p className="text-sm text-gray-600">3-4 bed, 2.5-3 bath</p>
@@ -186,7 +186,7 @@ const HomeSelector = () => {
                 <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <span className="text-white font-bold text-lg">XL</span>
                 </div>
-                <h4 className="font-bold text-dark-primary mb-2 text-lg">Extra Large</h4>
+                <h4 className="font-bold text-gray-900 mb-2 text-lg">Extra Large</h4>
                 <div className="space-y-2 mb-4">
                   <p className="text-lg font-semibold text-orange-600">2,400-3,200 sq ft</p>
                   <p className="text-sm text-gray-600">4-5 bed, 4+ bath</p>
@@ -211,7 +211,7 @@ const HomeSelector = () => {
           <div className="bg-gray-50 rounded-2xl p-6 space-y-6">
             {/* Type Filter */}
             <div>
-              <h3 className="text-lg font-semibold mb-3 text-dark-primary">Home Type</h3>
+              <h3 className="text-lg font-semibold mb-3 text-gray-900">Home Type</h3>
               <div className="flex flex-wrap gap-3">
                 {typeOptions.map((option) => (
                   <Button
@@ -231,7 +231,7 @@ const HomeSelector = () => {
 
             {/* Category Filter */}
             <div>
-              <h3 className="text-lg font-semibold mb-3 text-dark-primary">Category</h3>
+              <h3 className="text-lg font-semibold mb-3 text-gray-900">Category</h3>
               <div className="flex flex-wrap gap-3">
                 {categoryOptions.map((option) => (
                   <Button
@@ -251,7 +251,7 @@ const HomeSelector = () => {
 
             {/* Size Filter */}
             <div>
-              <h3 className="text-lg font-semibold mb-3 text-dark-primary">Size</h3>
+              <h3 className="text-lg font-semibold mb-3 text-gray-900">Size</h3>
               <div className="flex flex-wrap gap-3">
                 {sizeOptions.map((option) => (
                   <Button
@@ -312,7 +312,7 @@ const HomeSelector = () => {
                     </Badge>
                   </div>
                   <div className="absolute top-4 right-4">
-                    <Badge className="bg-white/90 text-dark-primary">
+                    <Badge className="bg-white/90 text-gray-900">
                       {home.energyRating}
                     </Badge>
                   </div>
@@ -320,11 +320,11 @@ const HomeSelector = () => {
                 
                 <CardContent className="p-6">
                   <div className="flex justify-between items-start mb-3">
-                    <h3 className="text-xl font-bold text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    <h3 className="text-xl font-bold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {home.name}
                     </h3>
                     <div className="text-right">
-                      <div className="text-2xl font-bold text-dark-primary">
+                      <div className="text-2xl font-bold text-gray-900">
                         {formatPrice(home.price)}
                       </div>
                     </div>
@@ -337,15 +337,15 @@ const HomeSelector = () => {
                   {/* Specs */}
                   <div className="grid grid-cols-3 gap-4 mb-4 text-sm">
                     <div className="text-center">
-                      <div className="font-semibold text-dark-primary">{home.bedrooms}</div>
+                      <div className="font-semibold text-gray-900">{home.bedrooms}</div>
                       <div className="text-gray-500">Bedrooms</div>
                     </div>
                     <div className="text-center">
-                      <div className="font-semibold text-dark-primary">{home.bathrooms}</div>
+                      <div className="font-semibold text-gray-900">{home.bathrooms}</div>
                       <div className="text-gray-500">Bathrooms</div>
                     </div>
                     <div className="text-center">
-                      <div className="font-semibold text-dark-primary">{home.squareFeet.toLocaleString()}</div>
+                      <div className="font-semibold text-gray-900">{home.squareFeet.toLocaleString()}</div>
                       <div className="text-gray-500">Sq Ft</div>
                     </div>
                   </div>

@@ -29,7 +29,7 @@ const BlogSection = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Latest Insights
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -60,7 +60,7 @@ const BlogSection = () => {
                     <Badge className={`${getCategoryColor(post.category)} mb-2`}>
                       {post.category}
                     </Badge>
-                    <h3 className="text-xl font-semibold mb-3 group-hover:text-earth-primary transition-colors duration-300" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    <h3 className="text-xl font-semibold mb-3 group-hover:text-gray-900 transition-colors duration-300" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {post.title}
                     </h3>
                     <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
@@ -85,7 +85,7 @@ const BlogSection = () => {
           <Link href="/blog">
             <Button 
               variant="outline" 
-              className="border-2 border-earth-primary text-earth-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-earth-primary hover:text-white transition-all duration-300"
+              className="border-2 border-earth-primary text-gray-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-earth-primary hover:text-white transition-all duration-300"
             >
               View All Articles
             </Button>

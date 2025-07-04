@@ -61,6 +61,11 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
+        "earth-primary": "var(--earth-primary)",
+        "earth-secondary": "var(--earth-secondary)",
+        "tech-blue": "var(--tech-blue)",
+        "tech-silver": "var(--tech-silver)",
+        "dark-primary": "var(--dark-primary)",
       },
       keyframes: {
         "accordion-down": {

@@ -67,7 +67,7 @@ const TestimonialsSection = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             What Our Homeowners Say
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -87,7 +87,7 @@ const TestimonialsSection = () => {
               viewport={{ once: true }}
             >
               <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-                <div className="text-3xl lg:text-4xl font-bold text-dark-primary mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                <div className="text-3xl lg:text-4xl font-bold text-gray-900 mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   {stat.number}
                 </div>
                 <div className="text-lg font-semibold text-gray-800 mb-1">
@@ -137,7 +137,7 @@ const TestimonialsSection = () => {
                       className="w-12 h-12 rounded-full object-cover mb-3"
                     />
                     <div>
-                      <div className="font-semibold text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                      <div className="font-semibold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                         {testimonial.name}
                       </div>
                       <div className="text-sm text-gray-600">

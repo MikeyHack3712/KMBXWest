@@ -30,7 +30,7 @@ const VideoGallery = ({
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             {title}
           </h2>
           <p className="text-xl text-gray-800 max-w-3xl mx-auto">
@@ -54,7 +54,7 @@ const VideoGallery = ({
                 className="rounded-t-xl"
               />
               <div className="p-6">
-                <h3 className="text-xl font-semibold text-dark-primary mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                <h3 className="text-xl font-semibold text-gray-900 mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                   {video.title}
                 </h3>
                 <p className="text-gray-700 text-sm">

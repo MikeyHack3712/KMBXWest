@@ -110,7 +110,7 @@ const Homes = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Beautiful Homes, Beautifully Built
             </h1>
             <p className="text-xl text-gray-800 max-w-3xl mx-auto">
@@ -126,7 +126,7 @@ const Homes = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <div className="bg-gray-50 rounded-3xl p-8">
-              <h3 className="text-2xl font-bold text-dark-primary mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Size Comparison Guide
               </h3>
               
@@ -247,7 +247,7 @@ const Homes = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Results Header */}
           <div className="flex justify-between items-center mb-8">
-            <h2 className="text-2xl font-bold text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h2 className="text-2xl font-bold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               {filteredHomes.length} Home{filteredHomes.length !== 1 ? 's' : ''} Found
             </h2>
           </div>
@@ -335,7 +335,7 @@ const Homes = () => {
                     </div>
 
                     <Button 
-                      className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
+                      className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
                       onClick={() => setSelectedHome(home)}
                     >
                       <Eye className="w-4 h-4 mr-2" />

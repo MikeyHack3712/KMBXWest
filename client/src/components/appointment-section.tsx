@@ -41,7 +41,7 @@ const AppointmentSection = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Schedule Your Consultation
           </h2>
           <p className="text-xl text-gray-800 max-w-3xl mx-auto mb-8">
@@ -70,7 +70,7 @@ const AppointmentSection = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg border-2 border-blue-500">
                     <benefit.icon className="text-white w-8 h-8 drop-shadow-lg" />
                   </div>
-                  <h3 className="text-lg font-semibold mb-3 text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                  <h3 className="text-lg font-semibold mb-3 text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                     {benefit.title}
                   </h3>
                   <p className="text-gray-800 text-sm leading-relaxed">{benefit.description}</p>
@@ -90,7 +90,7 @@ const AppointmentSection = () => {
         >
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h3 className="text-3xl font-bold text-dark-primary mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              <h3 className="text-3xl font-bold text-gray-900 mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 What to Expect During Your Consultation
               </h3>
               <div className="space-y-6">
@@ -99,7 +99,7 @@ const AppointmentSection = () => {
                     1
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Vision Discussion</h4>
+                    <h4 className="font-semibold text-gray-900 mb-2">Vision Discussion</h4>
                     <p className="text-gray-800">Share your ideas and requirements while we explore possibilities for your modular home project.</p>
                   </div>
                 </div>
@@ -108,7 +108,7 @@ const AppointmentSection = () => {
                     2
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Site Evaluation</h4>
+                    <h4 className="font-semibold text-gray-900 mb-2">Site Evaluation</h4>
                     <p className="text-gray-800">Review your building site requirements and discuss feasibility and construction methods.</p>
                   </div>
                 </div>
@@ -117,7 +117,7 @@ const AppointmentSection = () => {
                     3
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Project Planning</h4>
+                    <h4 className="font-semibold text-gray-900 mb-2">Project Planning</h4>
                     <p className="text-gray-800">Discuss budget considerations, timeline expectations, and design preferences.</p>
                   </div>
                 </div>
@@ -126,7 +126,7 @@ const AppointmentSection = () => {
                     4
                   </div>
                   <div>
-                    <h4 className="font-semibold text-dark-primary mb-2">Next Steps</h4>
+                    <h4 className="font-semibold text-gray-900 mb-2">Next Steps</h4>
                     <p className="text-gray-800">Outline the path forward and establish a clear plan for your modular construction project.</p>
                   </div>
                 </div>

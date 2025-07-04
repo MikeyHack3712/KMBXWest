@@ -174,7 +174,7 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
                 <div>
                   <div className="flex items-center space-x-2 mb-2">
                     <Eye className="w-5 h-5 text-blue-600" />
-                    <span className="text-2xl font-bold text-dark-primary">
+                    <span className="text-2xl font-bold text-gray-900">
                       {getArchitecturalStyleLabel(home.architecturalStyle)}
                     </span>
                   </div>

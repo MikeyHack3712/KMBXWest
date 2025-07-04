@@ -45,7 +45,7 @@ const FAQ = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Frequently Asked Questions
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -68,7 +68,7 @@ const FAQ = () => {
                 {faqs.map((faq, index) => (
                   <AccordionItem key={index} value={`item-${index}`} className="border-b border-gray-100 last:border-b-0">
                     <AccordionTrigger className="px-8 py-6 text-left hover:bg-gray-50 transition-colors duration-200">
-                      <h3 className="text-lg md:text-xl font-semibold text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                      <h3 className="text-lg md:text-xl font-semibold text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                         {faq.question}
                       </h3>
                     </AccordionTrigger>
@@ -91,7 +91,7 @@ const FAQ = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             <div className="bg-gradient-to-r from-earth-primary/10 to-earth-secondary/10 rounded-2xl p-8">
-              <h3 className="text-2xl md:text-3xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Have More Questions?
               </h3>
               <p className="text-gray-700 mb-6 text-lg max-w-2xl mx-auto">

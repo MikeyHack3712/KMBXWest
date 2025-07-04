@@ -50,7 +50,7 @@ const Blog = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               KMBX West Blog
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -107,7 +107,7 @@ const Blog = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-3xl font-bold text-dark-primary mb-8" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              <h2 className="text-3xl font-bold text-gray-900 mb-8" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Featured Article
               </h2>
               <Card className="overflow-hidden hover:shadow-2xl transition-all duration-300 bg-white">
@@ -125,7 +125,7 @@ const Blog = () => {
                     </div>
                   </div>
                   <CardContent className="p-8 lg:p-12 flex flex-col justify-center">
-                    <h3 className="text-2xl md:text-3xl font-bold mb-4 text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                    <h3 className="text-2xl md:text-3xl font-bold mb-4 text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {featuredPost.title}
                     </h3>
                     <p className="text-gray-600 mb-6 text-lg leading-relaxed">
@@ -162,7 +162,7 @@ const Blog = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-3xl font-bold text-dark-primary mb-8" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h2 className="text-3xl font-bold text-gray-900 mb-8" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               {searchTerm || selectedCategory !== 'all' ? 'Search Results' : 'All Articles'}
             </h2>
           </motion.div>
@@ -242,7 +242,7 @@ const Blog = () => {
       </section>
 
       {/* Newsletter CTA */}
-      <section className="py-20 bg-gradient-to-r from-earth-primary to-earth-secondary">
+      <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-700">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}

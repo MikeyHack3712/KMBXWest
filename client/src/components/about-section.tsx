@@ -20,7 +20,7 @@ const AboutSection = () => {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Our Story
             </h2>
             <div className="space-y-6 text-lg text-gray-800">
@@ -45,7 +45,7 @@ const AboutSection = () => {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                 >
-                  <div className="text-3xl font-bold text-earth-primary">{stat.number}</div>
+                  <div className="text-3xl font-bold text-gray-900">{stat.number}</div>
                   <div className="text-sm text-gray-700">{stat.label}</div>
                 </motion.div>
               ))}

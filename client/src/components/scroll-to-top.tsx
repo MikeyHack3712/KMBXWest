@@ -41,7 +41,7 @@ const ScrollToTop = () => {
         >
           <Button
             onClick={scrollToTop}
-            className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110"
+            className="bg-gradient-to-r from-blue-600 to-blue-700 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110"
             size="icon"
           >
             <ChevronUp className="h-5 w-5" />

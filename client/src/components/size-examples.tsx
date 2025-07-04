@@ -229,7 +229,7 @@ const SizeExamples = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Size Examples & Floor Plans
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -268,13 +268,13 @@ const SizeExamples = () => {
               <div className="p-6">
                 {/* Floor Plan Visualization */}
                 <div className="mb-8">
-                  <h4 className="text-lg font-semibold mb-4 text-dark-primary">Typical Layout</h4>
+                  <h4 className="text-lg font-semibold mb-4 text-gray-900">Typical Layout</h4>
                   {sizeCategory.floorPlan}
                 </div>
 
                 {/* Examples */}
                 <div>
-                  <h4 className="text-lg font-semibold mb-4 text-dark-primary">Available Models</h4>
+                  <h4 className="text-lg font-semibold mb-4 text-gray-900">Available Models</h4>
                   <div className="grid md:grid-cols-2 gap-6">
                     {sizeCategory.examples.map((example, exampleIndex) => (
                       <Card key={exampleIndex} className="hover:shadow-md transition-all duration-300">
@@ -287,7 +287,7 @@ const SizeExamples = () => {
                             />
                             <div className="flex-1">
                               <div className="flex items-center gap-2 mb-2">
-                                <h5 className="font-semibold text-dark-primary">{example.name}</h5>
+                                <h5 className="font-semibold text-gray-900">{example.name}</h5>
                                 <Badge 
                                   variant="outline" 
                                   className={example.type === 'Modular' ? 'border-blue-300 text-blue-700' : 'border-green-300 text-green-700'}
@@ -309,7 +309,7 @@ const SizeExamples = () => {
                                   <span>{example.bathrooms} bath</span>
                                 </div>
                               </div>
-                              <div className="text-lg font-bold text-dark-primary">
+                              <div className="text-lg font-bold text-gray-900">
                                 {formatPrice(example.price)}
                               </div>
                             </div>

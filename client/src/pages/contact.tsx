@@ -127,7 +127,7 @@ const Contact = () => {
       >
         {/* Header */}
         <motion.div variants={itemVariants} className="text-center mb-16">
-          <h1 className="text-5xl font-bold text-dark-primary mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h1 className="text-5xl font-bold text-gray-900 mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Get In Touch
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -141,7 +141,7 @@ const Contact = () => {
           <motion.div variants={itemVariants}>
             <Card className="shadow-lg border-0 bg-white/80 backdrop-blur-sm">
               <CardHeader>
-                <CardTitle className="text-2xl font-semibold text-dark-primary">Send Us a Message</CardTitle>
+                <CardTitle className="text-2xl font-semibold text-gray-900">Send Us a Message</CardTitle>
                 <CardDescription>
                   Fill out the form below and we'll get back to you as soon as possible.
                 </CardDescription>
@@ -268,7 +268,7 @@ const Contact = () => {
           <motion.div variants={itemVariants} className="space-y-8">
             <Card className="shadow-lg border-0 bg-white/80 backdrop-blur-sm">
               <CardHeader>
-                <CardTitle className="text-2xl font-semibold text-dark-primary">Contact Information</CardTitle>
+                <CardTitle className="text-2xl font-semibold text-gray-900">Contact Information</CardTitle>
                 <CardDescription>
                   Get in touch with our team through any of these channels.
                 </CardDescription>
@@ -326,7 +326,7 @@ const Contact = () => {
 
             <Card className="shadow-lg border-0 bg-white/80 backdrop-blur-sm">
               <CardHeader>
-                <CardTitle className="text-xl font-semibold text-dark-primary">What to Expect</CardTitle>
+                <CardTitle className="text-xl font-semibold text-gray-900">What to Expect</CardTitle>
               </CardHeader>
               <CardContent>
                 <div className="space-y-4">

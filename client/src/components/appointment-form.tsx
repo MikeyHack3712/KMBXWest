@@ -110,7 +110,7 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
           {/* Header */}
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center">
-              <Calendar className="w-6 h-6 text-earth-primary mr-3" />
+              <Calendar className="w-6 h-6 text-gray-900 mr-3" />
               <h2 className="text-2xl font-semibold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Schedule Consultation
               </h2>
