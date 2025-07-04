@@ -60,7 +60,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Appointment booking
   app.post("/api/appointments", async (req, res) => {
     try {
-      const validatedData = insertAppointmentSchema.parse(req.body);
+      // Convert preferredDate string to Date object if needed
+      const requestData = { ...req.body };
+      if (requestData.preferredDate && typeof requestData.preferredDate === 'string') {
+        requestData.preferredDate = new Date(requestData.preferredDate);
+      }
+      
+      const validatedData = insertAppointmentSchema.parse(requestData);
       const appointment = await storage.createAppointment(validatedData);
       res.json({ success: true, appointment });
     } catch (error) {

@@ -46,6 +46,11 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
       // Combine date and time into a Date object
       const preferredDateTime = new Date(`${data.preferredDate}T${data.preferredTime}`);
       
+      // Validate that the date is valid
+      if (isNaN(preferredDateTime.getTime())) {
+        throw new Error('Invalid date or time selected');
+      }
+      
       const appointmentData = {
         firstName: data.firstName,
         lastName: data.lastName,
