@@ -11,9 +11,9 @@ import modularScaleImage from '@assets/AdobeStock_1268733767-2048x1148_175162367
 const About = () => {
 
   return (
-    <div className="pt-16 min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
+      <section className="py-20 pt-32 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-8"

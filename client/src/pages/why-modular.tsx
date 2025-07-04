@@ -4,7 +4,7 @@ import ProcessSection from '@/components/process-section';
 
 const WhyModular = () => {
   return (
-    <div className="pt-16 min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
