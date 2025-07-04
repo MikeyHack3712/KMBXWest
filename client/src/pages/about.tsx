@@ -4,6 +4,8 @@ import { Button } from '@/components/ui/button';
 import { Users, Target, Award, Building, Calendar, CheckCircle } from 'lucide-react';
 import { Link } from 'wouter';
 import aboutImage from '@assets/AdobeStock_1018489625-scaled_1751622512457.jpeg';
+import scopeImage1 from '@assets/AdobeStock_977338453-scaled_1751623119395.jpeg';
+import scopeImage2 from '@assets/AdobeStock_845254034-2048x1148_1751623122744.jpeg';
 
 const About = () => {
   const experienceAreas = [
@@ -93,29 +95,68 @@ const About = () => {
             </h2>
           </motion.div>
 
-          <motion.div
-            className="max-w-5xl mx-auto"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            viewport={{ once: true }}
-          >
-            <div className="bg-white rounded-2xl p-8 md:p-12 shadow-lg">
-              <div className="prose prose-lg max-w-none">
-                <p className="text-lg leading-relaxed text-gray-700 mb-6">
-                  Throughout our years of extensive experience in the real estate industry, we have benefited from the establishment of outstanding relationships, in every aspect of the real estate and construction industry. We will offer and provide dependable and experienced professionals within our team, to bring your project to completion.
-                </p>
-                
-                <p className="text-lg leading-relaxed text-gray-700 mb-6">
-                  The construction process in the factory as well as on the site, demands the coordination of a team working together as one. Therefore in navigating the intricacies, and at times complexities throughout the overall project, it is of the utmost importance that the clarity of YOUR vision be understood, communicated, and cohesively implemented to all parties involved in the building process.
-                </p>
-                
-                <p className="text-lg leading-relaxed text-gray-700">
-                  In so doing we will work together with an expectation of good, based on the experience, trust, and professionalism, of all parties contributing to the completion of the job. These characteristics will be the hallmark of our commitment to excellence on your behalf.
-                </p>
+          <div className="grid lg:grid-cols-3 gap-8 items-start">
+            {/* First Image */}
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="relative"
+            >
+              <div className="relative rounded-2xl overflow-hidden shadow-xl">
+                <img 
+                  src={scopeImage1} 
+                  alt="Professional construction team coordination" 
+                  className="w-full h-80 object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
               </div>
-            </div>
-          </motion.div>
+            </motion.div>
+
+            {/* Text Content */}
+            <motion.div
+              className="lg:col-span-1"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              viewport={{ once: true }}
+            >
+              <div className="bg-white rounded-2xl p-8 shadow-lg h-full">
+                <div className="prose prose-base max-w-none">
+                  <p className="text-base leading-relaxed text-gray-700 mb-4">
+                    Throughout our years of extensive experience in the real estate industry, we have benefited from the establishment of outstanding relationships, in every aspect of the real estate and construction industry. We will offer and provide dependable and experienced professionals within our team, to bring your project to completion.
+                  </p>
+                  
+                  <p className="text-base leading-relaxed text-gray-700 mb-4">
+                    The construction process in the factory as well as on the site, demands the coordination of a team working together as one. Therefore in navigating the intricacies, and at times complexities throughout the overall project, it is of the utmost importance that the clarity of YOUR vision be understood, communicated, and cohesively implemented to all parties involved in the building process.
+                  </p>
+                  
+                  <p className="text-base leading-relaxed text-gray-700">
+                    In so doing we will work together with an expectation of good, based on the experience, trust, and professionalism, of all parties contributing to the completion of the job. These characteristics will be the hallmark of our commitment to excellence on your behalf.
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Second Image */}
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="relative"
+            >
+              <div className="relative rounded-2xl overflow-hidden shadow-xl">
+                <img 
+                  src={scopeImage2} 
+                  alt="Modular construction site management" 
+                  className="w-full h-80 object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
 
