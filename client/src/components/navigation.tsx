@@ -51,9 +51,9 @@ const Navigation = () => {
           <div className="hidden md:flex space-x-8 items-center">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <span className={`text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium cursor-pointer ${
-                  location === item.href ? 'text-blue-600' : ''
-                }`}>
+                <span className={`text-gray-900 hover:text-blue-700 transition-colors duration-300 font-semibold cursor-pointer shadow-sm ${
+                  location === item.href ? 'text-blue-700' : ''
+                }`} style={{ textShadow: '0 1px 2px rgba(255, 255, 255, 0.8)' }}>
                   {item.label}
                 </span>
               </Link>
@@ -62,9 +62,9 @@ const Navigation = () => {
             {/* Contact Dropdown */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <button className={`flex items-center space-x-1 text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium cursor-pointer ${
-                  location === '/contact' || location === '/consultation' ? 'text-blue-600' : ''
-                }`}>
+                <button className={`flex items-center space-x-1 text-gray-900 hover:text-blue-700 transition-colors duration-300 font-semibold cursor-pointer shadow-sm ${
+                  location === '/contact' || location === '/consultation' ? 'text-blue-700' : ''
+                }`} style={{ textShadow: '0 1px 2px rgba(255, 255, 255, 0.8)' }}>
                   <span>Contact</span>
                   <ChevronDown className="h-4 w-4" />
                 </button>
@@ -87,7 +87,7 @@ const Navigation = () => {
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
+                <Button variant="ghost" size="icon" className="text-gray-900" style={{ textShadow: '0 1px 2px rgba(255, 255, 255, 0.8)' }}>
                   <Menu className="h-6 w-6" />
                 </Button>
               </SheetTrigger>
