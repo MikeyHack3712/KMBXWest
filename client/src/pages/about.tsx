@@ -6,29 +6,6 @@ import { Link } from 'wouter';
 import aboutImage from '@assets/AdobeStock_1018489625-scaled_1751622512457.jpeg';
 
 const About = () => {
-  const services = [
-    {
-      icon: Target,
-      title: 'Project Management',
-      description: 'Complete oversight from initial planning through final construction completion'
-    },
-    {
-      icon: Building,
-      title: 'Construction Coordination',
-      description: 'Managing all moving parts and ensuring seamless coordination between teams'
-    },
-    {
-      icon: Users,
-      title: 'Client Advocacy',
-      description: 'Working on your behalf to protect your interests throughout the entire process'
-    },
-    {
-      icon: CheckCircle,
-      title: 'Quality Oversight',
-      description: 'Ensuring your vision comes to fruition with attention to every detail'
-    }
-  ];
-
   const experienceAreas = [
     'Real Estate Construction',
     'Development',
@@ -101,7 +78,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Services Section */}
+      {/* Scope of What We Do Section */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
@@ -112,36 +89,33 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Our Services
+              Scope of What We Do
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Comprehensive project management for your modular construction journey
-            </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {services.map((service, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                viewport={{ once: true }}
-              >
-                <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
-                  <CardContent className="p-8 text-center">
-                    <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                      <service.icon className="text-white text-2xl w-8 h-8" />
-                    </div>
-                    <h3 className="text-xl font-semibold mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                      {service.title}
-                    </h3>
-                    <p className="text-gray-600">{service.description}</p>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
-          </div>
+          <motion.div
+            className="max-w-5xl mx-auto"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            viewport={{ once: true }}
+          >
+            <div className="bg-white rounded-2xl p-8 md:p-12 shadow-lg">
+              <div className="prose prose-lg max-w-none">
+                <p className="text-lg leading-relaxed text-gray-700 mb-6">
+                  Throughout our years of extensive experience in the real estate industry, we have benefited from the establishment of outstanding relationships, in every aspect of the real estate and construction industry. We will offer and provide dependable and experienced professionals within our team, to bring your project to completion.
+                </p>
+                
+                <p className="text-lg leading-relaxed text-gray-700 mb-6">
+                  The construction process in the factory as well as on the site, demands the coordination of a team working together as one. Therefore in navigating the intricacies, and at times complexities throughout the overall project, it is of the utmost importance that the clarity of YOUR vision be understood, communicated, and cohesively implemented to all parties involved in the building process.
+                </p>
+                
+                <p className="text-lg leading-relaxed text-gray-700">
+                  In so doing we will work together with an expectation of good, based on the experience, trust, and professionalism, of all parties contributing to the completion of the job. These characteristics will be the hallmark of our commitment to excellence on your behalf.
+                </p>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
