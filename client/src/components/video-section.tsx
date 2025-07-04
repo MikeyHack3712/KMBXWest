@@ -67,13 +67,11 @@ const VideoSection = ({
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="space-y-4">
                 <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-                  <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700">
-                    <img 
-                      src={modularDesignImage}
-                      alt="Modular home design optimization"
-                      className="w-full h-full object-cover opacity-40"
-                    />
-                  </div>
+                  <img 
+                    src={modularDesignImage}
+                    alt="Modular home design optimization"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <motion.p 
                   className="text-center text-gray-600 text-sm"
@@ -87,13 +85,11 @@ const VideoSection = ({
               </div>
               <div className="space-y-4">
                 <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
-                  <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700">
-                    <img 
-                      src={kitchenInteriorImage}
-                      alt="Modular home interior kitchen design"
-                      className="w-full h-full object-cover opacity-40"
-                    />
-                  </div>
+                  <img 
+                    src={kitchenInteriorImage}
+                    alt="Modular home interior kitchen design"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <motion.p 
                   className="text-center text-gray-600 text-sm"
@@ -109,22 +105,20 @@ const VideoSection = ({
           ) : (
             <div className="relative bg-gray-900 rounded-2xl overflow-hidden shadow-2xl aspect-video">
               {useImageOnly ? (
-                <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700">
+                <>
                   <img 
                     src={displayImage}
                     alt={customImage === 'modular-design' ? "Modular home design optimization" : "Modern modular home construction"}
-                    className="w-full h-full object-cover opacity-40"
+                    className="w-full h-full object-cover"
                   />
-                </div>
+                </>
               ) : !isPlaying ? (
               <>
-                <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700">
-                  <img 
-                    src={thumbnailUrl}
-                    alt="Video thumbnail"
-                    className="w-full h-full object-cover opacity-40"
-                  />
-                </div>
+                <img 
+                  src={thumbnailUrl}
+                  alt="Video thumbnail"
+                  className="w-full h-full object-cover"
+                />
                 <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
                   <motion.button
                     onClick={handlePlayVideo}
