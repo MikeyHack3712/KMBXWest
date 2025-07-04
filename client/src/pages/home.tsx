@@ -30,19 +30,19 @@ const Home = () => {
                   <div className="bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10 rounded-2xl p-6">
                     <h3 className="font-semibold text-earth-primary mb-3 text-center">Key Benefits</h3>
                     <ul className="text-earth-primary space-y-1 text-base text-left">
-                      <li>• Design flexibility</li>
-                      <li>• Customization options</li>
-                      <li>• Faster construction time</li>
-                      <li>• Weather resistance</li>
+                      <li>Design flexibility</li>
+                      <li>Customization options</li>
+                      <li>Faster construction time</li>
+                      <li>Weather resistance</li>
                     </ul>
                   </div>
                   <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6">
                     <h3 className="font-semibold text-green-900 mb-3 text-center">Sustainability</h3>
                     <ul className="text-green-800 space-y-1 text-base text-left">
-                      <li>• Fire resistant materials</li>
-                      <li>• Eco-friendly construction</li>
-                      <li>• Energy efficiency</li>
-                      <li>• Lower overall cost</li>
+                      <li>Fire resistant materials</li>
+                      <li>Eco-friendly construction</li>
+                      <li>Energy efficiency</li>
+                      <li>Lower overall cost</li>
                     </ul>
                   </div>
                 </div>
