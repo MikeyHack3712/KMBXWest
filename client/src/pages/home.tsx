@@ -26,7 +26,16 @@ const Home = () => {
                   Modular building is not a new concept, and has existed in the United States for almost <strong>two (2) centuries</strong>. What was once only envisioned for a single family home, has evolved to building multi unit modular apartment structures, commercial properties, dormitories, churches, cottages, cabins, and ADU's.
                 </p>
                 
-                <div className="grid md:grid-cols-1 gap-6 my-8">
+                <div className="grid md:grid-cols-2 gap-6 my-8">
+                  <div className="bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10 rounded-2xl p-6">
+                    <h3 className="font-semibold text-earth-primary mb-3 text-center">Key Benefits</h3>
+                    <ul className="text-earth-primary space-y-1 text-base text-left">
+                      <li>• Design flexibility</li>
+                      <li>• Customization options</li>
+                      <li>• Faster construction time</li>
+                      <li>• Weather resistance</li>
+                    </ul>
+                  </div>
                   <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6">
                     <h3 className="font-semibold text-green-900 mb-3 text-center">Sustainability</h3>
                     <ul className="text-green-800 space-y-1 text-base text-left">
