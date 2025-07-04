@@ -10,6 +10,7 @@ import Homes from "@/pages/homes";
 
 import About from "@/pages/about";
 import FAQ from "@/pages/faq";
+import Contact from "@/pages/contact";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import LiveChatWidget from "@/components/live-chat-widget";
@@ -26,6 +27,7 @@ function Router() {
 
       <Route path="/about" component={About} />
       <Route path="/faq" component={FAQ} />
+      <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
     </Switch>
   );
