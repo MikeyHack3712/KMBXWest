@@ -18,6 +18,18 @@ const FAQ = () => {
     {
       question: "Can Modular homes be built fire resistant?",
       answer: "Especially in today's environment a modular home can be built to be highly fire resistant, through material selection, utilizing steel, concrete, fiber cement siding, and fire retardant insulation in the home."
+    },
+    {
+      question: "Is there a difference between a Modular home and a manufactured home?",
+      answer: "Modular homes are built in the factory under a controlled environment. They are built and transported to the site in sections and modules, and set in a permanent foundation. A modular home like a site built home is considered \"real property.\" Modular homes are constructed under the same safety and construction standards as a site built home, and thus governed by state and local building codes. A manufactured home formerly known as a \"mobile\" home until 1976, is also built in a factory. However, a manufactured home is built on a chassis according to Federal (Dept. of Housing and Urban Development (HUD) guidelines, and is typically not built on a permanent foundation. A manufactured home unlike a modular home is considered \"personal property.\""
+    },
+    {
+      question: "Are floor plans available for Modular home buyers to see?",
+      answer: "There are state approved floor plans a home buyer can see and review. As well, customizations and modifications are possible to the floor plans, finishes, and other amenities, but may include additional costs."
+    },
+    {
+      question: "Can you finance a Modular home?",
+      answer: "Modular homes can be financed through traditional lenders, just as site built homes are financed through conventional, FHA, or VA loans."
     }
   ];
 
