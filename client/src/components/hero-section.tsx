@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Clock, Home, Leaf, ChevronDown } from 'lucide-react';
 import { Link } from 'wouter';
 import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
+import houseImagePath from '@assets/pexels-expect-best-79873-323780_1751632169512.jpg';
 
 const HeroSection = () => {
   const benefits = [
@@ -16,7 +17,7 @@ const HeroSection = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700">
         <img 
-          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+          src={houseImagePath} 
           alt="Modern modular home exterior" 
           className="w-full h-full object-cover opacity-40"
         />
