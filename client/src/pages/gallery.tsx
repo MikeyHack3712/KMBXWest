@@ -27,7 +27,7 @@ const Gallery = () => {
       case 'studio':
         return 'bg-earth-primary';
       case 'family':
-        return 'bg-blue-500';
+        return 'bg-earth-primary';
       case 'luxury':
         return 'bg-purple-500';
       default:

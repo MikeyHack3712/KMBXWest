@@ -274,7 +274,7 @@ const Process360Viewer = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {currentProcess.highlights.map((highlight, index) => (
                     <div key={index} className="flex items-center gap-2 text-gray-300">
-                      <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
+                      <div className="w-2 h-2 bg-earth-primary rounded-full"></div>
                       <span>{highlight}</span>
                     </div>
                   ))}
@@ -301,7 +301,7 @@ const Process360Viewer = () => {
                     >
                       <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold ${
                         index === currentStage 
-                          ? 'bg-blue-500 text-white' 
+                          ? 'bg-earth-primary text-white' 
                           : index < currentStage 
                             ? 'bg-green-500 text-white'
                             : 'bg-gray-600 text-gray-300'

@@ -41,7 +41,7 @@ const SizeExamples = () => {
             <Bed className="w-3 h-3 text-blue-800" />
           </div>
           {/* Bathroom */}
-          <div className="absolute bottom-2 right-2 w-4 h-4 bg-blue-400 rounded flex items-center justify-center">
+          <div className="absolute bottom-2 right-2 w-4 h-4 bg-earth-primary rounded flex items-center justify-center">
             <Bath className="w-2 h-2 text-white" />
           </div>
         </div>
