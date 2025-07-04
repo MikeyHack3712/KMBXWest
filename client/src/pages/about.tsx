@@ -29,7 +29,7 @@ const About = () => {
       </section>
 
       {/* Main Content Section */}
-      <section className="pt-8 pb-20 bg-white">
+      <section className="pt-8 pb-20 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Text Content */}
@@ -53,20 +53,31 @@ const About = () => {
               </div>
             </motion.div>
 
-            {/* Image */}
+            {/* Image with Card Design */}
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="relative"
+              className="group"
             >
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-                <img 
-                  src={aboutImage} 
-                  alt="KMBX WEST team construction management" 
-                  className="w-full h-auto object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+                <div className="aspect-[4/3] relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 to-sky-600/10 z-10"></div>
+                  <img 
+                    src={aboutImage} 
+                    alt="KMBX WEST team construction management" 
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
+                  <div className="flex items-center mb-3">
+                    <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                    <h3 className="font-semibold text-gray-900 text-lg">Professional Team</h3>
+                  </div>
+                  <p className="text-gray-700 leading-relaxed">
+                    KMBX WEST team providing professional construction management and project oversight services.
+                  </p>
+                </div>
               </div>
             </motion.div>
           </div>
@@ -74,7 +85,7 @@ const About = () => {
       </section>
 
       {/* Scope of What We Do Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -95,15 +106,26 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
               viewport={{ once: true }}
-              className="relative"
+              className="group"
             >
-              <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <img 
-                  src={scopeImage1} 
-                  alt="Professional construction team coordination" 
-                  className="w-full h-80 object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+                <div className="aspect-[4/3] relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 to-sky-600/10 z-10"></div>
+                  <img 
+                    src={scopeImage1} 
+                    alt="Professional construction team coordination" 
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
+                  <div className="flex items-center mb-3">
+                    <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                    <h3 className="font-semibold text-gray-900 text-lg">Team Coordination</h3>
+                  </div>
+                  <p className="text-gray-700 leading-relaxed">
+                    Professional construction team coordination and project management expertise.
+                  </p>
+                </div>
               </div>
             </motion.div>
 
@@ -138,15 +160,26 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.3 }}
               viewport={{ once: true }}
-              className="relative"
+              className="group"
             >
-              <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <img 
-                  src={scopeImage2} 
-                  alt="Modular construction site management" 
-                  className="w-full h-80 object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+                <div className="aspect-[4/3] relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-green-600/10 to-emerald-600/10 z-10"></div>
+                  <img 
+                    src={scopeImage2} 
+                    alt="Modular construction site management" 
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-6 bg-gradient-to-br from-white to-green-50/30">
+                  <div className="flex items-center mb-3">
+                    <div className="w-2 h-2 bg-gradient-to-r from-green-600 to-green-700 rounded-full mr-3"></div>
+                    <h3 className="font-semibold text-gray-900 text-lg">Site Management</h3>
+                  </div>
+                  <p className="text-gray-700 leading-relaxed">
+                    Comprehensive modular construction site management and quality oversight.
+                  </p>
+                </div>
               </div>
             </motion.div>
           </div>
@@ -154,7 +187,7 @@ const About = () => {
       </section>
 
       {/* The Process Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -249,7 +282,7 @@ const About = () => {
       </section>
 
       {/* Modular Home at Scale Section */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-gray-100">
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-sky-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -264,29 +297,29 @@ const About = () => {
           </motion.div>
 
           <motion.div
-            className="max-w-6xl mx-auto"
+            className="max-w-5xl mx-auto group"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <div className="relative">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl">
+            <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.01] group-hover:shadow-3xl">
+              <div className="aspect-[16/10] relative overflow-hidden">
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 to-sky-600/10 z-10"></div>
                 <img 
                   src={modularScaleImage} 
                   alt="Modular white house, hilltop view, evening light, landscaping" 
-                  className="w-full h-auto object-cover"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-                
-                {/* Description overlay */}
-                <div className="absolute bottom-0 left-0 right-0 p-8">
-                  <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-lg">
-                    <p className="text-gray-800 text-lg italic text-center leading-relaxed" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                      Modular white house, hilltop view, evening light, landscaping
-                    </p>
-                  </div>
+              </div>
+              <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
+                <div className="flex items-center mb-3">
+                  <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                  <h3 className="font-semibold text-gray-900 text-lg">Modular Excellence</h3>
                 </div>
+                <p className="text-gray-700 leading-relaxed">
+                  Modular white house, hilltop view, evening light, landscaping
+                </p>
               </div>
             </div>
           </motion.div>
