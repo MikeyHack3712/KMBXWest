@@ -3,7 +3,7 @@ import TestimonialsSection from '@/components/testimonials-section';
 
 const Testimonials = () => {
   return (
-    <div className="pt-20">
+    <div className="pt-16">
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
