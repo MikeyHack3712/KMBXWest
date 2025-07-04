@@ -4,7 +4,7 @@ import ProcessSection from '@/components/process-section';
 
 const WhyModular = () => {
   return (
-    <div className="pt-16">
+    <div className="pt-20">
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

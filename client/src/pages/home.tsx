@@ -3,7 +3,7 @@ import VideoSection from '@/components/video-section';
 
 const Home = () => {
   return (
-    <div className="pt-16">
+    <div className="pt-20">
       <HeroSection />
       <VideoSection 
         title="Modular building offers a technological advantage to construction"
