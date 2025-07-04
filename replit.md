@@ -153,6 +153,8 @@ Changelog:
 - July 4, 2025. Moved KMBX West logo from header navigation to hero section center, positioned above "Fast Builds." heading
 - July 4, 2025. Restored text-based "KMBX West" branding in header navigation after logo relocation to hero section
 - July 4, 2025. Updated hero section button styling to use blue gradient consistent with overall design theme
+- July 4, 2025. Replaced hero section background with modern house image provided by user for better brand alignment
+- July 4, 2025. Applied consistent dark overlay (bg-gradient-to-br from-gray-900 to-gray-700, opacity-40) to all images on home page for visual consistency
 ```
 
 ## User Preferences
