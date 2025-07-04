@@ -121,6 +121,8 @@ Changelog:
 - July 4, 2025. Added architectural style filtering system to replace size-based filtering for better visual navigation
 - July 4, 2025. Updated hero section and page copy to emphasize design aesthetics over pricing and specifications
 - July 4, 2025. Modified chatbot to focus on design styles and construction process rather than pricing discussions
+- July 4, 2025. Completely rebuilt About page with new content focusing on KMBX WEST as project management service provider
+- July 4, 2025. Added professional services sections highlighting 60+ years combined experience in construction, development, finance, legal, and sales
 ```
 
 ## User Preferences

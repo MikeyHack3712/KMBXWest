@@ -1,64 +1,46 @@
 import { motion } from 'framer-motion';
-import AboutSection from '@/components/about-section';
 import { Card, CardContent } from '@/components/ui/card';
-import { Award, Users, Home, Leaf } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Users, Target, Award, Building, Calendar, CheckCircle } from 'lucide-react';
+import { Link } from 'wouter';
 
 const About = () => {
-  const values = [
+  const services = [
     {
-      icon: Award,
-      title: 'Quality Excellence',
-      description: 'We partner with only the most trusted manufacturers to ensure every home meets our rigorous quality standards.'
+      icon: Target,
+      title: 'Project Management',
+      description: 'Complete oversight from initial planning through final construction completion'
+    },
+    {
+      icon: Building,
+      title: 'Construction Coordination',
+      description: 'Managing all moving parts and ensuring seamless coordination between teams'
     },
     {
       icon: Users,
-      title: 'Customer First',
-      description: 'Your dream home journey is our priority. We provide personalized service from consultation to move-in.'
+      title: 'Client Advocacy',
+      description: 'Working on your behalf to protect your interests throughout the entire process'
     },
     {
-      icon: Home,
-      title: 'Innovation',
-      description: 'We embrace cutting-edge modular construction techniques and smart home technologies.'
-    },
-    {
-      icon: Leaf,
-      title: 'Sustainability',
-      description: 'Environmental responsibility guides our choices in materials, processes, and energy efficiency.'
+      icon: CheckCircle,
+      title: 'Quality Oversight',
+      description: 'Ensuring your vision comes to fruition with attention to every detail'
     }
   ];
 
-  const timeline = [
-    {
-      year: '2019',
-      title: 'Company Founded',
-      description: 'KMBX West Homes was established with a vision to revolutionize homebuilding through modular construction.'
-    },
-    {
-      year: '2020',
-      title: 'First 50 Homes',
-      description: 'Successfully delivered our first 50 modular homes, establishing our reputation for quality and service.'
-    },
-    {
-      year: '2021',
-      title: 'Sustainability Focus',
-      description: 'Launched our eco-friendly home line with net-zero energy options and sustainable materials.'
-    },
-    {
-      year: '2022',
-      title: 'Smart Home Integration',
-      description: 'Introduced comprehensive smart home packages with cutting-edge automation technology.'
-    },
-    {
-      year: '2023',
-      title: '200+ Homes Delivered',
-      description: 'Reached our milestone of 200+ happy families in their new modular homes.'
-    }
+  const experienceAreas = [
+    'Real Estate Construction',
+    'Development',
+    'Consultation', 
+    'Finance',
+    'Legal',
+    'Sales'
   ];
 
   return (
     <div className="pt-16 min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-tech-blue to-blue-50">
+      <section className="py-20 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -66,20 +48,39 @@ const About = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              About KMBX West Homes
+            <h1 className="text-4xl md:text-6xl font-bold text-dark-primary mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              About Us
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We're passionate about making high-quality, sustainable housing accessible to everyone through innovative modular construction
-            </p>
           </motion.div>
         </div>
       </section>
 
-      {/* About Section Component */}
-      <AboutSection />
+      {/* Main Content Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
+            <div className="prose prose-lg max-w-none">
+              <p className="text-xl leading-relaxed text-gray-800 mb-8">
+                The KMBX WEST team exists to be of service to <strong>YOU</strong>, the new homeowner, business owner, developer, church, or governmental entity. From Project Management through construction we will work together with you and for you, to ensure that you as an owner experience a smooth modular building process from beginning to end.
+              </p>
+              
+              <p className="text-lg leading-relaxed text-gray-700 mb-8">
+                With over <strong>60 years of combined experience</strong> in every facet of real estate construction, development, consultation, finance, legal, and sales, we are committed not only to the development, and enhancement of the modular building industry. But most importantly we're dedicated to carry out your vision, and the overall completion of your modular construction project.
+              </p>
+              
+              <p className="text-lg leading-relaxed text-gray-700 mb-12">
+                The benefits for modular construction are many, however it involves several moving parts, that must be coordinated and managed from beginning to end. The KMBX team will manage, implement, coordinate, and work on your behalf, to provide you as a new modular owner, with the oversight and management, necessary to bring your design and vision to fruition.
+              </p>
+            </div>
+          </motion.div>
+        </div>
+      </section>
 
-      {/* Values Section */}
+      {/* Services Section */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
@@ -90,15 +91,15 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Our Values
+              Our Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              The principles that guide everything we do
+              Comprehensive project management for your modular construction journey
             </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {values.map((value, index) => (
+            {services.map((service, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 30 }}
@@ -109,12 +110,12 @@ const About = () => {
                 <Card className="h-full hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group">
                   <CardContent className="p-8 text-center">
                     <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                      <value.icon className="text-white text-2xl w-8 h-8" />
+                      <service.icon className="text-white text-2xl w-8 h-8" />
                     </div>
                     <h3 className="text-xl font-semibold mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                      {value.title}
+                      {service.title}
                     </h3>
-                    <p className="text-gray-600">{value.description}</p>
+                    <p className="text-gray-600">{service.description}</p>
                   </CardContent>
                 </Card>
               </motion.div>
@@ -123,7 +124,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Timeline Section */}
+      {/* Experience Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
@@ -134,49 +135,59 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Our Journey
+              60+ Years of Combined Experience
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Milestones that shaped our mission
+              Our expertise spans every aspect of real estate and construction
             </p>
           </motion.div>
 
-          <div className="relative">
-            {/* Timeline Line */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 w-1 bg-earth-primary h-full"></div>
-            
-            <div className="space-y-12">
-              {timeline.map((item, index) => (
-                <motion.div
-                  key={index}
-                  className={`flex items-center ${index % 2 === 0 ? 'flex-row' : 'flex-row-reverse'}`}
-                  initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  viewport={{ once: true }}
-                >
-                  <div className={`w-1/2 ${index % 2 === 0 ? 'pr-8 text-right' : 'pl-8 text-left'}`}>
-                    <Card className="hover:shadow-lg transition-shadow duration-300">
-                      <CardContent className="p-6">
-                        <div className="text-2xl font-bold text-earth-primary mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                          {item.year}
-                        </div>
-                        <h3 className="text-xl font-semibold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                          {item.title}
-                        </h3>
-                        <p className="text-gray-600">{item.description}</p>
-                      </CardContent>
-                    </Card>
-                  </div>
-                  
-                  {/* Timeline Dot */}
-                  <div className="w-8 h-8 bg-earth-primary rounded-full border-4 border-white shadow-lg z-10"></div>
-                  
-                  <div className="w-1/2"></div>
-                </motion.div>
-              ))}
-            </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            {experienceAreas.map((area, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                viewport={{ once: true }}
+                className="bg-gradient-to-r from-earth-primary to-earth-secondary text-white p-6 rounded-xl text-center font-semibold text-lg"
+              >
+                {area}
+              </motion.div>
+            ))}
           </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-r from-earth-primary to-earth-secondary">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              Ready to Start Your Project?
+            </h2>
+            <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+              Let's work together to bring your modular construction vision to life with professional project management from start to finish.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="/contact">
+                <Button size="lg" variant="secondary" className="bg-white text-earth-primary hover:bg-gray-100 font-semibold px-8 py-4">
+                  <Calendar className="w-5 h-5 mr-2" />
+                  Schedule Consultation
+                </Button>
+              </Link>
+              <Link href="/homes">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-earth-primary font-semibold px-8 py-4">
+                  View Our Homes
+                </Button>
+              </Link>
+            </div>
+          </motion.div>
         </div>
       </section>
     </div>
