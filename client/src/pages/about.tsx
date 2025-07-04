@@ -160,8 +160,103 @@ const About = () => {
         </div>
       </section>
 
-      {/* Experience Section */}
+      {/* The Process Section */}
       <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div 
+            className="text-center mb-16"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-4xl md:text-5xl font-bold text-dark-primary mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              The Process
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Our comprehensive approach to bringing your modular construction project to life
+            </p>
+          </motion.div>
+
+          <div className="max-w-5xl mx-auto">
+            <div className="space-y-8">
+              {[
+                {
+                  step: "01",
+                  title: "Initial Consultation",
+                  content: "We begin with an initial consultation(s) regarding your vision, your budget, the site, and potential time lines."
+                },
+                {
+                  step: "02", 
+                  title: "Site Analysis",
+                  content: "We will do a site analysis, to determine the feasibility of land to determine method(s) of the construction"
+                },
+                {
+                  step: "03",
+                  title: "Fabricator Selection", 
+                  content: "We will advise, determine, and select a licensed Fabricator in the Modular building industry, that best fits the needs and desires associated with your specific project"
+                },
+                {
+                  step: "04",
+                  title: "Design & Planning",
+                  content: "The KMBX team will provide you with floor plans, design options, engineering, and options in general and sub contracting partners, that will efficiently and creatively complete construction of your modular home or project."
+                },
+                {
+                  step: "05",
+                  title: "Permits & Compliance",
+                  content: "We will oversee and secure the necessary Permits needed to proceed, and complete construction, and fulfill the compliance of all local building and ordinance requirements"
+                },
+                {
+                  step: "06",
+                  title: "Concurrent Construction",
+                  content: "Fabrication and construction site work can take place concurrently, which in turn can be a potential savings in time and money"
+                },
+                {
+                  step: "07",
+                  title: "Site Coordination",
+                  content: "We will coordinate and oversee the on sight contractor and trades, beginning with the foundation, delivery and assembly of the home, connection of the utilities, and interior finishes."
+                },
+                {
+                  step: "08",
+                  title: "Fire Safety Compliance",
+                  content: "We will advise and ensure fire resistant designs with fire retardant materials, that will meet codes in those areas that are considered high risk"
+                },
+                {
+                  step: "09",
+                  title: "Interior Design & Finishes",
+                  content: "Advise and provide options for overall interior design and finishes, that will include sustainable, eco-friendly, and energy efficient systems"
+                }
+              ].map((item, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, x: index % 2 === 0 ? -30 : 30 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                  className={`flex items-start gap-6 ${index % 2 === 1 ? 'flex-row-reverse' : ''}`}
+                >
+                  <div className="flex-shrink-0 w-20 h-20 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center">
+                    <span className="text-white font-bold text-lg" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                      {item.step}
+                    </span>
+                  </div>
+                  <div className={`flex-1 bg-white rounded-2xl p-6 shadow-lg ${index % 2 === 1 ? 'text-right' : ''}`}>
+                    <h3 className="text-xl font-semibold mb-3 text-dark-primary" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                      {item.title}
+                    </h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      {item.content}
+                    </p>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Experience Section */}
+      <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
