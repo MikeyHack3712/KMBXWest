@@ -138,6 +138,8 @@ Changelog:
 - July 4, 2025. Removed "watch virtual tours and learn about our construction process" description text
 - July 4, 2025. Replaced YouTube video with static image display using provided Adobe Stock image of modern modular construction
 - July 4, 2025. Added descriptive caption below image frame explaining modular construction site and building techniques
+- July 4, 2025. Removed Modular vs Traditional comparison section and Process section with badges from home page for cleaner visual showcase
+- July 4, 2025. Updated hero section buttons to "Explore Our Homes" (to /homes) and "Learn More" (to /about) after removing scrolling sections
 ```
 
 ## User Preferences

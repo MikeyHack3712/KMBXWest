@@ -68,23 +68,19 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
         >
-          <Button 
-            className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
-            onClick={() => {
-              const whyModularSection = document.querySelector('#why-modular-section');
-              if (whyModularSection) {
-                whyModularSection.scrollIntoView({ behavior: 'smooth' });
-              }
-            }}
-          >
-            Learn More
-          </Button>
           <Link href="/homes">
+            <Button 
+              className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+            >
+              Explore Our Homes
+            </Button>
+          </Link>
+          <Link href="/about">
             <Button 
               variant="outline" 
               className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300 bg-transparent"
             >
-              View Our Gallery
+              Learn More
             </Button>
           </Link>
         </motion.div>
