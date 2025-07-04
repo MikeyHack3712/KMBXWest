@@ -2,7 +2,8 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, X } from 'lucide-react';
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
+import { Menu, X, ChevronDown } from 'lucide-react';
 import { useScrollPosition } from '@/lib/hooks';
 
 const Navigation = () => {
@@ -15,8 +16,11 @@ const Navigation = () => {
     { href: '/homes', label: 'Gallery' },
     { href: '/about', label: 'About' },
     { href: '/faq', label: 'FAQ' },
+  ];
+
+  const contactItems = [
     { href: '/contact', label: 'Contact' },
-    { href: '/consultation', label: 'Consultation' },
+    { href: '/consultation', label: 'Schedule Consultation' },
   ];
 
   const isScrolled = scrollPosition > 50;
@@ -39,7 +43,7 @@ const Navigation = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden md:flex space-x-8 items-center">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
                 <span className={`text-gray-700 hover:text-earth-primary transition-colors duration-300 font-medium cursor-pointer ${
@@ -49,6 +53,27 @@ const Navigation = () => {
                 </span>
               </Link>
             ))}
+            
+            {/* Contact Dropdown */}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button className={`flex items-center space-x-1 text-gray-700 hover:text-earth-primary transition-colors duration-300 font-medium cursor-pointer ${
+                  location === '/contact' || location === '/consultation' ? 'text-earth-primary' : ''
+                }`}>
+                  <span>Contact</span>
+                  <ChevronDown className="h-4 w-4" />
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="w-48">
+                {contactItems.map((item) => (
+                  <DropdownMenuItem key={item.href} asChild>
+                    <Link href={item.href}>
+                      <span className="w-full cursor-pointer">{item.label}</span>
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
 
 
@@ -77,6 +102,27 @@ const Navigation = () => {
                       </span>
                     </Link>
                   ))}
+                  
+                  {/* Contact submenu in mobile */}
+                  <div className="space-y-3">
+                    <span className="text-lg font-medium text-gray-700">Contact</span>
+                    <div className="ml-4 space-y-3">
+                      {contactItems.map((item) => (
+                        <Link key={item.href} href={item.href}>
+                          <span 
+                            className={`block text-base font-medium transition-colors duration-300 cursor-pointer ${
+                              location === item.href 
+                                ? 'text-earth-primary' 
+                                : 'text-gray-600 hover:text-earth-primary'
+                            }`}
+                            onClick={() => setIsMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </SheetContent>
             </Sheet>
