@@ -8,6 +8,7 @@ import { useState } from 'react';
 import AppointmentForm from './appointment-form';
 import type { HomeData } from '@/data/homes';
 import { Link } from 'wouter';
+import { ImageModal } from './image-modal';
 
 interface HomeDetailModalProps {
   home: HomeData | null;
@@ -17,6 +18,12 @@ interface HomeDetailModalProps {
 
 const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
   const [isAppointmentFormOpen, setIsAppointmentFormOpen] = useState(false);
+  const [imageModal, setImageModal] = useState<{ isOpen: boolean; src: string; alt: string; title: string }>({
+    isOpen: false,
+    src: '',
+    alt: '',
+    title: ''
+  });
 
   if (!home) return null;
 
@@ -73,6 +80,24 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
     }
   };
 
+  const openImageModal = (src: string, alt: string, title: string) => {
+    setImageModal({
+      isOpen: true,
+      src,
+      alt,
+      title
+    });
+  };
+
+  const closeImageModal = () => {
+    setImageModal({
+      isOpen: false,
+      src: '',
+      alt: '',
+      title: ''
+    });
+  };
+
   return (
     <>
       <Dialog open={isOpen} onOpenChange={onClose}>
@@ -104,7 +129,8 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
               <img 
                 src={home.image} 
                 alt={home.name}
-                className="w-full h-64 md:h-80 object-cover"
+                className="w-full h-64 md:h-80 object-cover cursor-pointer hover:opacity-90 transition-opacity"
+                onClick={() => openImageModal(home.image, home.name, home.name)}
               />
               <div className="absolute top-4 left-4">
                 <Badge className={`${getCategoryColor(home.category)} text-white text-sm`}>
@@ -218,6 +244,14 @@ const HomeDetailModal = ({ home, isOpen, onClose }: HomeDetailModalProps) => {
       <AppointmentForm 
         isOpen={isAppointmentFormOpen} 
         onClose={() => setIsAppointmentFormOpen(false)} 
+      />
+
+      <ImageModal
+        isOpen={imageModal.isOpen}
+        onClose={closeImageModal}
+        src={imageModal.src}
+        alt={imageModal.alt}
+        title={imageModal.title}
       />
     </>
   );

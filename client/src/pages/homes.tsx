@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Bed, Bath, Square, ArrowRight, Zap, Clock, Star, Eye, Heart, Home as HomeIcon } from 'lucide-react';
 import { homes, type HomeData } from '@/data/homes';
 import HomeDetailModal from '@/components/home-detail-modal';
+import { ImageModal } from '@/components/image-modal';
 
 const Homes = () => {
   const [selectedType, setSelectedType] = useState<'all' | 'modular'>('all');
@@ -13,6 +14,12 @@ const Homes = () => {
   const [selectedStyle, setSelectedStyle] = useState<'all' | 'colonial' | 'ranch' | 'farmhouse' | 'craftsman' | 'contemporary' | 'traditional' | 'modern'>('all');
   const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
   const [viewMode, setViewMode] = useState<'grid' | 'comparison'>('grid');
+  const [imageModal, setImageModal] = useState<{ isOpen: boolean; src: string; alt: string; title: string }>({
+    isOpen: false,
+    src: '',
+    alt: '',
+    title: ''
+  });
 
   const filteredHomes = homes.filter(home => {
     const typeMatch = selectedType === 'all' || home.type === selectedType;
@@ -96,6 +103,24 @@ const Homes = () => {
       default:
         return 'Custom Style';
     }
+  };
+
+  const openImageModal = (src: string, alt: string, title: string) => {
+    setImageModal({
+      isOpen: true,
+      src,
+      alt,
+      title
+    });
+  };
+
+  const closeImageModal = () => {
+    setImageModal({
+      isOpen: false,
+      src: '',
+      alt: '',
+      title: ''
+    });
   };
 
   return (
@@ -265,7 +290,8 @@ const Homes = () => {
                     <img 
                       src={home.image} 
                       alt={home.name}
-                      className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110"
+                      className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110 cursor-pointer"
+                      onClick={() => openImageModal(home.image, home.name, home.name)}
                     />
                     <div className="absolute top-4 left-4">
                       <Badge className={`${getCategoryColor(home.category)} text-white`}>
@@ -378,6 +404,14 @@ const Homes = () => {
         home={selectedHome}
         isOpen={!!selectedHome}
         onClose={() => setSelectedHome(null)}
+      />
+
+      <ImageModal
+        isOpen={imageModal.isOpen}
+        onClose={closeImageModal}
+        src={imageModal.src}
+        alt={imageModal.alt}
+        title={imageModal.title}
       />
     </div>
   );
