@@ -87,7 +87,7 @@ const HeroSection = () => {
             <Button 
               className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
             >
-              Explore Our Homes
+              View Our Gallery
             </Button>
           </Link>
           <Link href="/about">
