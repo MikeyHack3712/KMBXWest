@@ -22,7 +22,7 @@ const Navigation = () => {
 
   const aboutItems = [
     { href: '/about', label: 'About' },
-    { href: '/sow', label: 'SOW' },
+    { href: '/sow', label: 'Scope of Work' },
     { href: '/process', label: 'The Process' },
   ];
 
