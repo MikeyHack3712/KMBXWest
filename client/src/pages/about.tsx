@@ -39,15 +39,15 @@ const About = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <div className="prose prose-lg max-w-none">
-                <p className="text-xl leading-relaxed text-gray-800 mb-8">
+                <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-6">
                   The KMBX WEST team exists to be of service to <strong>YOU</strong>, the new homeowner, business owner, developer, church, or governmental entity. From Project Management through construction we will work together with you and for you, to ensure that you as an owner experience a smooth modular building process from beginning to end.
                 </p>
                 
-                <p className="text-lg leading-relaxed text-gray-700 mb-8">
+                <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-6">
                   With over <strong>60 years of combined experience</strong> in every facet of real estate construction, development, consultation, finance, legal, and sales, we are committed not only to the development, and enhancement of the modular building industry. But most importantly we're dedicated to carry out your vision, and the overall completion of your modular construction project.
                 </p>
                 
-                <p className="text-lg leading-relaxed text-gray-700 mb-12">
+                <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-6">
                   The benefits for modular construction are many, however it involves several moving parts, that must be coordinated and managed from beginning to end. The KMBX team will manage, implement, coordinate, and work on your behalf, to provide you as a new modular owner, with the oversight and management, necessary to bring your design and vision to fruition.
                 </p>
               </div>
