@@ -16,9 +16,14 @@ const Navigation = () => {
 
   const navItems = [
     { href: '/', label: 'Home' },
-    { href: '/about', label: 'About' },
     { href: '/homes', label: 'Gallery' },
     { href: '/faq', label: 'FAQ' },
+  ];
+
+  const aboutItems = [
+    { href: '/about', label: 'About' },
+    { href: '/sop', label: 'SOP' },
+    { href: '/process', label: 'The Process' },
   ];
 
   const contactItems = [
@@ -85,6 +90,27 @@ const Navigation = () => {
               </Link>
             ))}
             
+            {/* About Dropdown */}
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button className={`flex items-center space-x-1 text-gray-900 hover:text-gray-700 transition-colors duration-300 font-bold cursor-pointer ${
+                  location === '/about' || location === '/sop' || location === '/process' ? 'text-gray-700' : ''
+                }`} style={{ textShadow: '2px 2px 4px rgba(255, 255, 255, 0.8)' }}>
+                  <span>About</span>
+                  <ChevronDown className="h-4 w-4" />
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="w-48">
+                {aboutItems.map((item) => (
+                  <DropdownMenuItem key={item.href} asChild>
+                    <Link href={item.href}>
+                      <span className="w-full cursor-pointer">{item.label}</span>
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
+            
             {/* Contact Dropdown */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
@@ -124,8 +150,8 @@ const Navigation = () => {
                       <span 
                         className={`text-lg font-medium transition-colors duration-300 cursor-pointer ${
                           location === item.href 
-                            ? 'text-earth-primary' 
-                            : 'text-gray-700 hover:text-earth-primary'
+                            ? 'text-blue-600' 
+                            : 'text-gray-700 hover:text-blue-600'
                         }`}
                         onClick={() => setIsMobileMenuOpen(false)}
                       >
@@ -133,6 +159,27 @@ const Navigation = () => {
                       </span>
                     </Link>
                   ))}
+                  
+                  {/* About submenu in mobile */}
+                  <div className="space-y-3">
+                    <span className="text-lg font-medium text-gray-700">About</span>
+                    <div className="ml-4 space-y-3">
+                      {aboutItems.map((item) => (
+                        <Link key={item.href} href={item.href}>
+                          <span 
+                            className={`block text-base font-medium transition-colors duration-300 cursor-pointer ${
+                              location === item.href 
+                                ? 'text-blue-600' 
+                                : 'text-gray-600 hover:text-blue-600'
+                            }`}
+                            onClick={() => setIsMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
                   
                   {/* Contact submenu in mobile */}
                   <div className="space-y-3">
