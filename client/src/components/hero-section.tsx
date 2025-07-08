@@ -55,7 +55,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
-          Discover modular homes that look and feel like traditional homes, built with modern precision and care
+          Expertly managed modular home projects — traditional style, modern efficiency
         </motion.p>
         
         {/* Quick Benefits */}
