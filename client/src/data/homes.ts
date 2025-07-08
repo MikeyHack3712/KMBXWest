@@ -22,7 +22,7 @@ export const homes: HomeData[] = [
   {
     id: 'm1',
     name: 'Colonial Revival',
-    description: 'Classic American colonial design with symmetrical facade and traditional charm that feels like home.',
+    description: 'Two-story colonial home with symmetrical facade, covered front porch, and traditional shutters.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'colonial',
@@ -40,7 +40,7 @@ export const homes: HomeData[] = [
   {
     id: 'm2',
     name: 'Suburban Ranch',
-    description: 'Single-story ranch home with open floor plan and easy living that blends seamlessly into any neighborhood.',
+    description: 'Single-story ranch home with attached garage, front windows, and traditional ranch styling.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'ranch',
@@ -58,7 +58,7 @@ export const homes: HomeData[] = [
   {
     id: 'm3',
     name: 'Traditional Two-Story',
-    description: 'Timeless two-story design with classic proportions and elegant details that neighbors will admire.',
+    description: 'Two-story traditional home with front entry, multiple windows, and classic residential styling.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'traditional',
@@ -76,7 +76,7 @@ export const homes: HomeData[] = [
   {
     id: 'm4',
     name: 'Contemporary Split-Level',
-    description: 'Modern interpretation of the split-level design with clean lines and functional spaces.',
+    description: 'Split-level home with modern exterior, large windows, and multi-level design.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'contemporary',
@@ -96,7 +96,7 @@ export const homes: HomeData[] = [
   {
     id: 'm5',
     name: 'Craftsman Bungalow',
-    description: 'Arts and Crafts inspired home with rich wood details and cozy front porch perfect for evening relaxation.',
+    description: 'Single-story craftsman home with covered front porch, exposed wood beams, and natural stone details.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'craftsman',
@@ -114,7 +114,7 @@ export const homes: HomeData[] = [
   {
     id: 'm6',
     name: 'Prairie Style',
-    description: 'Inspired by Frank Lloyd Wright with horizontal lines and natural materials that complement the landscape.',
+    description: 'Prairie-style home with horizontal lines, overhanging eaves, and natural stone accents.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'craftsman',
@@ -134,7 +134,7 @@ export const homes: HomeData[] = [
   {
     id: 'm7',
     name: 'Modern Farmhouse',
-    description: 'Contemporary take on farmhouse living with board and batten siding and a welcoming front porch.',
+    description: 'Two-story farmhouse with board and batten siding, covered front porch, and modern windows.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'farmhouse',
@@ -152,7 +152,7 @@ export const homes: HomeData[] = [
   {
     id: 'm8',
     name: 'Rustic Contemporary',
-    description: 'Blend of rustic charm and modern convenience with natural materials and clean design.',
+    description: 'Contemporary farmhouse with exposed beams, stone accent wall, and vaulted ceilings.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'farmhouse',
@@ -172,7 +172,7 @@ export const homes: HomeData[] = [
   {
     id: 'm9',
     name: 'Executive Estate',
-    description: 'Impressive luxury home with grand architectural details perfect for entertaining and family living.',
+    description: 'Large traditional estate home with grand foyer, multiple gables, and three-car garage.',
     type: 'modular',
     category: 'luxury',
     architecturalStyle: 'traditional',
@@ -190,7 +190,7 @@ export const homes: HomeData[] = [
   {
     id: 'm10',
     name: 'Luxury Contemporary',
-    description: 'Modern luxury living with sophisticated design elements and premium finishes throughout.',
+    description: 'Contemporary luxury home with floor-to-ceiling windows, flat roof, and modern geometric design.',
     type: 'modular',
     category: 'luxury',
     architecturalStyle: 'contemporary',
@@ -210,7 +210,7 @@ export const homes: HomeData[] = [
   {
     id: 'm11',
     name: 'Studio Cottage',
-    description: 'Cozy single-level living with thoughtful design that maximizes every square foot.',
+    description: 'Single-level cottage with covered patio, traditional siding, and compact design.',
     type: 'modular',
     category: 'studio',
     architecturalStyle: 'traditional',
@@ -228,7 +228,7 @@ export const homes: HomeData[] = [
   {
     id: 'm12',
     name: 'Traditional Starter',
-    description: 'Perfect first home with classic styling and practical layout for modern living.',
+    description: 'Small traditional home with formal entry, classic styling, and two-bedroom layout.',
     type: 'modular',
     category: 'studio',
     architecturalStyle: 'traditional',
@@ -248,10 +248,10 @@ export const homes: HomeData[] = [
   {
     id: 'm13',
     name: 'Sleek Modern',
-    description: 'Clean lines and minimalist design with floor-to-ceiling windows and open concept living.',
+    description: 'Modern home with clean lines, floor-to-ceiling windows, and minimalist exterior design.',
     type: 'modular',
     category: 'family',
-    architecturalStyle: 'traditional',
+    architecturalStyle: 'modern',
     size: 'medium',
     price: 195000,
     bedrooms: 3,
@@ -266,7 +266,7 @@ export const homes: HomeData[] = [
   {
     id: 'm14',
     name: 'Contemporary Cube',
-    description: 'Bold geometric design with industrial materials and cutting-edge architecture.',
+    description: 'Geometric modern home with cubic design, industrial materials, and rooftop deck.',
     type: 'modular',
     category: 'luxury',
     architecturalStyle: 'modern',
@@ -284,7 +284,7 @@ export const homes: HomeData[] = [
   {
     id: 'm15',
     name: 'Modern Studio Loft',
-    description: 'Urban-inspired loft design with high ceilings and industrial-chic finishes.',
+    description: 'Modern loft with high ceilings, industrial finishes, and urban design.',
     type: 'modular',
     category: 'studio',
     architecturalStyle: 'modern',
