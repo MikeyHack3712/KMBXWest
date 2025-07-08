@@ -165,6 +165,11 @@ Changelog:
 - July 4, 2025. Cleaned home data from 16 homes to 12 unique modular homes following visual-first approach outlined in Instructions.md
 - July 4, 2025. Updated filtering systems in gallery and home selector to remove container home options
 - July 4, 2025. Removed container home references from contact form inquiry options
+- July 8, 2025. Applied minimal spacing (py-2) consistently throughout all website sections for tight visual layout
+- July 8, 2025. Updated About page typography to match consistent site-wide font sizes and formatting
+- July 8, 2025. Changed hero button text from "Explore Our Homes" to "View Our Gallery" per user preference
+- July 8, 2025. Updated navigation text colors to black/gray-900 with white text shadow for improved readability
+- July 8, 2025. Implemented smart navigation that hides when scrolling down and reappears when scrolling up for better user experience
 ```
 
 ## User Preferences
