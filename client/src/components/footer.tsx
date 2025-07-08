@@ -164,27 +164,7 @@ const Footer = () => {
               ))}
             </ul>
           </motion.div>
-          
-          {/* Quick Links */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            viewport={{ once: true }}
-          >
-            <h3 className="font-semibold text-lg mb-4">Quick Links</h3>
-            <ul className="space-y-2 text-gray-300">
-              {quickLinks.map((link, index) => (
-                <li key={index}>
-                  <Link href={link.href}>
-                    <span className="hover:text-white transition-colors duration-300 cursor-pointer">
-                      {link.label}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
+
           
           {/* Design Specialties */}
           <motion.div
