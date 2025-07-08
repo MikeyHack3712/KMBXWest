@@ -76,7 +76,7 @@ export const homes: HomeData[] = [
   {
     id: 'm4',
     name: 'Contemporary Split-Level',
-    description: 'Split-level home with modern exterior, large windows, and multi-level design.',
+    description: 'Open kitchen with modern cabinetry, large island, and contemporary lighting fixtures.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'contemporary',
@@ -152,7 +152,7 @@ export const homes: HomeData[] = [
   {
     id: 'm8',
     name: 'Rustic Contemporary',
-    description: 'Contemporary farmhouse with exposed beams, stone accent wall, and vaulted ceilings.',
+    description: 'Living room with exposed wooden beams, stone accent wall, and vaulted ceilings.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'farmhouse',
@@ -248,7 +248,7 @@ export const homes: HomeData[] = [
   {
     id: 'm13',
     name: 'Sleek Modern',
-    description: 'Modern home with clean lines, floor-to-ceiling windows, and minimalist exterior design.',
+    description: 'Modern interior with floor-to-ceiling windows, open concept layout, and minimalist design.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'modern',
