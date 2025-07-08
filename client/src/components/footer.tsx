@@ -72,7 +72,7 @@ const Footer = () => {
     { icon: Facebook, href: '#', platform: 'Facebook' },
     { icon: Instagram, href: '#', platform: 'Instagram' },
     { icon: Linkedin, href: '#', platform: 'LinkedIn' },
-    { icon: Youtube, href: '#', platform: 'YouTube' }
+    { icon: Youtube, href: 'https://www.youtube.com/watch?v=mXxc-T4i-z0', platform: 'YouTube' }
   ];
 
   const legalLinks = [
