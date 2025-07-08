@@ -80,15 +80,14 @@ const Navigation = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8 items-center">
-            {navItems.map((item) => (
-              <Link key={item.href} href={item.href}>
-                <span className={`text-gray-900 hover:text-gray-700 transition-colors duration-300 font-bold cursor-pointer ${
-                  location === item.href ? 'text-gray-700' : ''
-                }`} style={{ textShadow: '2px 2px 4px rgba(255, 255, 255, 0.8)' }}>
-                  {item.label}
-                </span>
-              </Link>
-            ))}
+            {/* Home */}
+            <Link href="/">
+              <span className={`text-gray-900 hover:text-gray-700 transition-colors duration-300 font-bold cursor-pointer ${
+                location === '/' ? 'text-gray-700' : ''
+              }`} style={{ textShadow: '2px 2px 4px rgba(255, 255, 255, 0.8)' }}>
+                Home
+              </span>
+            </Link>
             
             {/* About Dropdown */}
             <DropdownMenu>
@@ -110,6 +109,17 @@ const Navigation = () => {
                 ))}
               </DropdownMenuContent>
             </DropdownMenu>
+            
+            {/* Other nav items */}
+            {navItems.slice(1).map((item) => (
+              <Link key={item.href} href={item.href}>
+                <span className={`text-gray-900 hover:text-gray-700 transition-colors duration-300 font-bold cursor-pointer ${
+                  location === item.href ? 'text-gray-700' : ''
+                }`} style={{ textShadow: '2px 2px 4px rgba(255, 255, 255, 0.8)' }}>
+                  {item.label}
+                </span>
+              </Link>
+            ))}
             
             {/* Contact Dropdown */}
             <DropdownMenu>
