@@ -9,7 +9,7 @@ import HomeDetailModal from '@/components/home-detail-modal';
 import { ImageModal } from '@/components/image-modal';
 
 const Homes = () => {
-  const [selectedType, setSelectedType] = useState<'all' | 'modular'>('all');
+  const [selectedType, setSelectedType] = useState<'all' | 'modular'>('modular');
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'studio' | 'family' | 'luxury' | 'commercial'>('all');
   const [selectedStyle, setSelectedStyle] = useState<'all' | 'colonial' | 'ranch' | 'farmhouse' | 'craftsman' | 'contemporary' | 'traditional' | 'modern'>('all');
   const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
@@ -29,7 +29,6 @@ const Homes = () => {
   });
 
   const typeOptions = [
-    { value: 'all', label: 'All Homes' },
     { value: 'modular', label: 'Modular Homes' }
   ] as const;
 
@@ -387,11 +386,11 @@ const Homes = () => {
               <p className="text-xl text-gray-600 mb-6">Try adjusting your selection to see more options</p>
               <Button 
                 onClick={() => {
-                  setSelectedType('all');
+                  setSelectedType('modular');
                   setSelectedCategory('all');
                   setSelectedStyle('all');
                 }}
-                className="bg-earth-primary text-white px-8 py-3 rounded-full font-medium hover:shadow-lg transition-all duration-300"
+                className="bg-blue-600 text-white px-8 py-3 rounded-full font-medium hover:shadow-lg transition-all duration-300"
               >
                 Clear All Filters
               </Button>
