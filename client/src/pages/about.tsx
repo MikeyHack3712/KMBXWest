@@ -126,7 +126,6 @@ const About = () => {
               {/* Main image card */}
               <div className="relative bg-white/80 backdrop-blur-sm rounded-3xl overflow-hidden shadow-2xl border border-earth-primary/20 transform transition-all duration-700 hover:scale-[1.02] hover:shadow-3xl group">
                 <div className="aspect-[4/3] relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10 z-10"></div>
                   <img 
                     src={aboutImage} 
                     alt="Professional construction team managing modular building project" 
@@ -229,7 +228,6 @@ const About = () => {
               
               <div className="relative bg-white/90 backdrop-blur-lg rounded-3xl overflow-hidden shadow-2xl border border-earth-primary/20 transform transition-all duration-700 hover:scale-[1.01] hover:shadow-3xl">
                 <div className="aspect-[16/9] relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10 z-10"></div>
                   <img 
                     src={modularScaleImage} 
                     alt="Stunning modular home showcasing architectural excellence and landscape integration" 
