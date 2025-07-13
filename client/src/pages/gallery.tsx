@@ -40,12 +40,12 @@ const Gallery = () => {
   return (
     <div className="min-h-screen relative overflow-hidden">
       {/* Enhanced Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100"></div>
-      <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/5 via-transparent to-indigo-600/10"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-stone-50 via-amber-50 to-orange-100"></div>
+      <div className="absolute inset-0 bg-gradient-to-tr from-earth-primary/5 via-transparent to-earth-secondary/10"></div>
       <div className="absolute inset-0 opacity-30">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl"></div>
-        <div className="absolute top-40 right-20 w-96 h-96 bg-indigo-400/15 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-32 left-1/3 w-80 h-80 bg-sky-400/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-earth-primary/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-40 right-20 w-96 h-96 bg-earth-secondary/15 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-32 left-1/3 w-80 h-80 bg-amber-400/20 rounded-full blur-3xl"></div>
       </div>
       
       <div className="relative z-10">
@@ -155,8 +155,8 @@ const Gallery = () => {
                   onClick={() => goToSlide(index)}
                   className={`flex-shrink-0 w-16 h-16 md:w-24 md:h-24 rounded-2xl overflow-hidden border-3 transition-all duration-500 backdrop-blur-sm ${
                     currentIndex === index 
-                      ? 'border-blue-600 shadow-2xl scale-110 ring-4 ring-blue-200' 
-                      : 'border-white/40 hover:border-blue-400 opacity-60 hover:opacity-90 hover:scale-105'
+                      ? 'border-earth-primary shadow-2xl scale-110 ring-4 ring-earth-primary/20' 
+                      : 'border-white/40 hover:border-earth-primary/60 opacity-60 hover:opacity-90 hover:scale-105'
                   }`}
                 >
                   <img 
@@ -176,7 +176,7 @@ const Gallery = () => {
                   onClick={() => goToSlide(index)}
                   className={`w-4 h-4 rounded-full transition-all duration-500 backdrop-blur-sm ${
                     currentIndex === index 
-                      ? 'bg-blue-600 scale-125 shadow-lg ring-2 ring-blue-200' 
+                      ? 'bg-earth-primary scale-125 shadow-lg ring-2 ring-earth-primary/20' 
                       : 'bg-white/60 hover:bg-white/80 border border-gray-300'
                   }`}
                   aria-label={`Go to slide ${index + 1}`}
