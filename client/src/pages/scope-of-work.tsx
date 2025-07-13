@@ -4,9 +4,9 @@ import scopeImage2 from '@assets/AdobeStock_845254034-2048x1148_1751623122744.jp
 
 const ScopeOfWork = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
+    <div className="min-h-screen bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5">
       {/* Hero Section */}
-      <section className="py-2 pt-20 bg-gradient-to-br from-blue-600/10 to-sky-600/10">
+      <section className="py-2 pt-20 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-8"
@@ -25,7 +25,7 @@ const ScopeOfWork = () => {
       </section>
 
       {/* Main Content Section */}
-      <section className="py-8 bg-gradient-to-br from-blue-50 to-sky-50">
+      <section className="py-8 bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-3 gap-8 items-start">
             {/* First Image */}
@@ -35,18 +35,18 @@ const ScopeOfWork = () => {
               transition={{ duration: 0.8, delay: 0.1 }}
               className="group"
             >
-              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-earth-primary/10 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
                 <div className="aspect-[4/3] relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 to-sky-600/10 z-10"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10 z-10"></div>
                   <img 
                     src={scopeImage1} 
                     alt="Professional construction team coordination" 
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-6 bg-gradient-to-br from-white to-blue-50/30">
+                <div className="p-6 bg-gradient-to-br from-white to-earth-primary/5">
                   <div className="flex items-center mb-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full mr-3"></div>
+                    <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                     <h3 className="font-semibold text-gray-900 text-lg">Team Coordination</h3>
                   </div>
                   <p className="text-gray-700 leading-relaxed">
@@ -91,7 +91,7 @@ const ScopeOfWork = () => {
               transition={{ duration: 0.8, delay: 0.3 }}
               className="group"
             >
-              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-blue-100/50 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-2xl border border-earth-primary/10 transform transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-3xl">
                 <div className="aspect-[4/3] relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-br from-green-600/10 to-emerald-600/10 z-10"></div>
                   <img 
@@ -100,9 +100,9 @@ const ScopeOfWork = () => {
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-6 bg-gradient-to-br from-white to-green-50/30">
+                <div className="p-6 bg-gradient-to-br from-white to-earth-secondary/5">
                   <div className="flex items-center mb-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-green-600 to-green-700 rounded-full mr-3"></div>
+                    <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                     <h3 className="font-semibold text-gray-900 text-lg">Site Management</h3>
                   </div>
                   <p className="text-gray-700 leading-relaxed">
@@ -120,7 +120,7 @@ const ScopeOfWork = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <div className="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-blue-100/50">
+            <div className="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-earth-primary/10">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 What We Deliver
               </h2>
@@ -159,7 +159,7 @@ const ScopeOfWork = () => {
                     transition={{ duration: 0.6, delay: 0.5 + index * 0.1 }}
                     className="text-center"
                   >
-                    <div className="bg-gradient-to-br from-blue-50 to-sky-50 rounded-2xl p-6">
+                    <div className="bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5 rounded-2xl p-6">
                       <h3 className="text-lg font-semibold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                         {service.title}
                       </h3>

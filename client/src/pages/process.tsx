@@ -50,9 +50,9 @@ const Process = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
+    <div className="min-h-screen bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5">
       {/* Hero Section */}
-      <section className="py-2 pt-20 bg-gradient-to-br from-blue-600/10 to-sky-600/10">
+      <section className="py-2 pt-20 bg-gradient-to-br from-earth-primary/10 to-earth-secondary/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-8"
@@ -71,7 +71,7 @@ const Process = () => {
       </section>
 
       {/* Process Steps Section */}
-      <section className="py-8 bg-gradient-to-br from-blue-50 to-sky-50">
+      <section className="py-8 bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-5xl mx-auto">
             <div className="space-y-8">
@@ -83,12 +83,12 @@ const Process = () => {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   className={`flex items-start gap-6 ${index % 2 === 1 ? 'flex-row-reverse' : ''}`}
                 >
-                  <div className="flex-shrink-0 w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center shadow-lg">
+                  <div className="flex-shrink-0 w-20 h-20 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center shadow-lg">
                     <span className="text-white font-bold text-lg" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {item.step}
                     </span>
                   </div>
-                  <div className={`flex-1 bg-white rounded-2xl p-6 shadow-lg border border-blue-100/50 ${index % 2 === 1 ? 'text-right' : ''}`}>
+                  <div className={`flex-1 bg-white rounded-2xl p-6 shadow-lg border border-earth-primary/10 ${index % 2 === 1 ? 'text-right' : ''}`}>
                     <h3 className="text-xl font-semibold mb-3 text-gray-900" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                       {item.title}
                     </h3>
@@ -108,15 +108,15 @@ const Process = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 1.0 }}
           >
-            <div className="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-blue-100/50">
+            <div className="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-earth-primary/10">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 text-center" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 Why Our Process Works
               </h2>
               
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="text-center">
-                  <div className="bg-gradient-to-br from-blue-50 to-sky-50 rounded-2xl p-6">
-                    <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <div className="bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5 rounded-2xl p-6">
+                    <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-4">
                       <span className="text-white font-bold text-xl">✓</span>
                     </div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
@@ -129,8 +129,8 @@ const Process = () => {
                 </div>
 
                 <div className="text-center">
-                  <div className="bg-gradient-to-br from-blue-50 to-sky-50 rounded-2xl p-6">
-                    <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <div className="bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5 rounded-2xl p-6">
+                    <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-4">
                       <span className="text-white font-bold text-xl">⚡</span>
                     </div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
@@ -143,8 +143,8 @@ const Process = () => {
                 </div>
 
                 <div className="text-center">
-                  <div className="bg-gradient-to-br from-blue-50 to-sky-50 rounded-2xl p-6">
-                    <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <div className="bg-gradient-to-br from-earth-primary/5 to-earth-secondary/5 rounded-2xl p-6">
+                    <div className="w-16 h-16 bg-gradient-to-br from-earth-primary to-earth-secondary rounded-full flex items-center justify-center mx-auto mb-4">
                       <span className="text-white font-bold text-xl">🎯</span>
                     </div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-3" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
