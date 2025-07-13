@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 
 import Homes from "@/pages/homes";
+import Gallery from "@/pages/gallery";
 
 import About from "@/pages/about";
 import FAQ from "@/pages/faq";
@@ -25,6 +26,7 @@ function Router() {
       <Route path="/" component={Home} />
 
       <Route path="/homes" component={Homes} />
+      <Route path="/gallery" component={Gallery} />
 
       <Route path="/about" component={About} />
       <Route path="/faq" component={FAQ} />
