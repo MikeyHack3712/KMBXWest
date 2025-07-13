@@ -10,6 +10,8 @@ import Homes from "@/pages/homes";
 import Gallery from "@/pages/gallery";
 
 import About from "@/pages/about";
+import ScopeOfWork from "@/pages/scope-of-work";
+import Process from "@/pages/process";
 import FAQ from "@/pages/faq";
 import Contact from "@/pages/contact";
 import Consultation from "@/pages/consultation";
@@ -29,6 +31,8 @@ function Router() {
       <Route path="/gallery" component={Gallery} />
 
       <Route path="/about" component={About} />
+      <Route path="/scope-of-work" component={ScopeOfWork} />
+      <Route path="/process" component={Process} />
       <Route path="/faq" component={FAQ} />
       <Route path="/contact" component={Contact} />
       <Route path="/consultation" component={Consultation} />

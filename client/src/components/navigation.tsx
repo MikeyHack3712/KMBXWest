@@ -22,7 +22,7 @@ const Navigation = () => {
 
   const aboutItems = [
     { href: '/about', label: 'About' },
-    { href: '/sow', label: 'Scope of Work' },
+    { href: '/scope-of-work', label: 'Scope of Work' },
     { href: '/process', label: 'The Process' },
   ];
 
@@ -93,7 +93,7 @@ const Navigation = () => {
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <button className={`flex items-center space-x-1 text-gray-900 hover:text-gray-700 transition-colors duration-300 font-bold cursor-pointer ${
-                  location === '/about' || location === '/sow' || location === '/process' ? 'text-gray-700' : ''
+                  location === '/about' || location === '/scope-of-work' || location === '/process' ? 'text-gray-700' : ''
                 }`} style={{ textShadow: '2px 2px 4px rgba(255, 255, 255, 0.8)' }}>
                   <span>About</span>
                   <ChevronDown className="h-4 w-4" />
