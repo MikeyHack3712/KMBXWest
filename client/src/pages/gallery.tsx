@@ -1,188 +1,181 @@
-import { useState } from 'react';
-import { motion } from 'framer-motion';
+import { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { Bed, Bath, Square, ArrowRight } from 'lucide-react';
-import { homes, type HomeData } from '@/data/homes';
-import HomeDetailModal from '@/components/home-detail-modal';
+import { ChevronLeft, ChevronRight, Play, Pause } from 'lucide-react';
+import { homes } from '@/data/homes';
 
 const Gallery = () => {
-  const [activeFilter, setActiveFilter] = useState<string>('all');
-  const [selectedHome, setSelectedHome] = useState<HomeData | null>(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(true);
 
-  const filters = [
-    { id: 'all', label: 'All Homes' },
-    { id: 'studio', label: 'Studio (1 BR)' },
-    { id: 'family', label: 'Family (2-3 BR)' },
-    { id: 'luxury', label: 'Luxury (4+ BR)' }
-  ];
+  // Auto-advance slideshow
+  useEffect(() => {
+    if (!isPlaying) return;
 
-  const filteredHomes = activeFilter === 'all' 
-    ? homes 
-    : homes.filter(home => home.category === activeFilter);
+    const interval = setInterval(() => {
+      setCurrentIndex((prevIndex) => 
+        prevIndex === homes.length - 1 ? 0 : prevIndex + 1
+      );
+    }, 4000);
 
-  const getCategoryColor = (category: string) => {
-    switch (category) {
-      case 'studio':
-        return 'bg-blue-600';
-      case 'family':
-        return 'bg-blue-600';
-      case 'luxury':
-        return 'bg-purple-500';
-      default:
-        return 'bg-gray-500';
-    }
+    return () => clearInterval(interval);
+  }, [isPlaying]);
+
+  const goToSlide = (index: number) => {
+    setCurrentIndex(index);
   };
 
-  const getCategoryLabel = (category: string) => {
-    switch (category) {
-      case 'studio':
-        return 'Studio';
-      case 'family':
-        return 'Family';
-      case 'luxury':
-        return 'Luxury';
-      default:
-        return 'Home';
-    }
+  const goToPrevious = () => {
+    setCurrentIndex(currentIndex === 0 ? homes.length - 1 : currentIndex - 1);
+  };
+
+  const goToNext = () => {
+    setCurrentIndex(currentIndex === homes.length - 1 ? 0 : currentIndex + 1);
+  };
+
+  const togglePlayPause = () => {
+    setIsPlaying(!isPlaying);
   };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-sky-50">
       {/* Header Section */}
-      <section className="py-20 pt-32 bg-white">
+      <section className="py-16 pt-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
-            className="text-center mb-16"
+            className="text-center mb-12"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-              Our Modular Homes
+              Home Gallery
             </h1>
             <p className="text-xl text-gray-800 max-w-3xl mx-auto">
-              Explore our complete collection of beautifully designed modular homes, each crafted with precision and attention to detail
+              Discover our collection of beautifully designed modular homes
             </p>
           </motion.div>
 
-          {/* Filter Buttons */}
+          {/* Slideshow Controls */}
           <motion.div 
-            className="flex flex-wrap justify-center gap-4 mb-12"
+            className="flex justify-center items-center gap-6 mb-8"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            {filters.map((filter) => (
-              <Button
-                key={filter.id}
-                onClick={() => setActiveFilter(filter.id)}
-                className={`px-6 py-3 rounded-full font-medium transition-all duration-300 hover:shadow-lg ${
-                  activeFilter === filter.id
-                    ? 'bg-blue-600 text-white'
-                    : 'bg-gray-100 text-gray-900 hover:bg-gray-200'
-                }`}
-              >
-                {filter.label}
-              </Button>
-            ))}
+            <Button
+              onClick={togglePlayPause}
+              className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-full font-medium hover:shadow-lg transition-all duration-300"
+            >
+              {isPlaying ? <Pause className="w-5 h-5 mr-2" /> : <Play className="w-5 h-5 mr-2" />}
+              {isPlaying ? 'Pause' : 'Play'}
+            </Button>
+            <div className="text-sm text-gray-600 font-medium">
+              {currentIndex + 1} of {homes.length}
+            </div>
           </motion.div>
         </div>
       </section>
 
-      {/* Gallery Grid */}
+      {/* Slideshow Container */}
       <section className="pb-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filteredHomes.map((home, index) => (
-              <motion.div
-                key={home.id}
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-              >
-                <Card className="overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group bg-white">
-                  <div className="relative overflow-hidden">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative">
+            {/* Main Slideshow */}
+            <div className="relative h-[500px] md:h-[600px] lg:h-[700px] rounded-3xl overflow-hidden shadow-2xl bg-white">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={currentIndex}
+                  initial={{ opacity: 0, x: 300 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -300 }}
+                  transition={{ 
+                    duration: 0.6,
+                    ease: [0.25, 0.1, 0.25, 1]
+                  }}
+                  className="absolute inset-0"
+                >
+                  <div className="relative h-full">
                     <img 
-                      src={home.image} 
-                      alt={home.name}
-                      className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110"
+                      src={homes[currentIndex].image} 
+                      alt={homes[currentIndex].name}
+                      className="w-full h-full object-cover"
                     />
-                    <div className="absolute top-4 left-4">
-                      <Badge className={`${getCategoryColor(home.category)} text-white`}>
-                        {getCategoryLabel(home.category)}
-                      </Badge>
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                    
+                    {/* Title Overlay */}
+                    <div className="absolute bottom-0 left-0 right-0 p-8 md:p-12">
+                      <motion.h2 
+                        className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-2"
+                        style={{ fontFamily: 'Space Grotesk, sans-serif' }}
+                        initial={{ opacity: 0, y: 30 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.8, delay: 0.3 }}
+                      >
+                        {homes[currentIndex].name}
+                      </motion.h2>
                     </div>
                   </div>
-                  <CardContent className="p-6">
-                    <h3 className="text-xl font-semibold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                      {home.name}
-                    </h3>
-                    <p className="text-gray-800 mb-4">{home.description}</p>
-                    <div className="flex justify-between items-center text-sm text-gray-700 mb-4">
-                      <span className="flex items-center">
-                        <Bed className="w-4 h-4 mr-1" />
-                        {home.bedrooms} Bedroom{home.bedrooms !== 1 ? 's' : ''}
-                      </span>
-                      <span className="flex items-center">
-                        <Bath className="w-4 h-4 mr-1" />
-                        {home.bathrooms} Bath{home.bathrooms !== 1 ? 's' : ''}
-                      </span>
-                      <span className="flex items-center">
-                        <Square className="w-4 h-4 mr-1" />
-                        {home.squareFeet.toLocaleString()} sq ft
-                      </span>
-                    </div>
-                    
-                    {/* Features */}
-                    <div className="mb-4">
-                      <h4 className="text-sm font-semibold text-gray-800 mb-2">Key Features:</h4>
-                      <div className="flex flex-wrap gap-1">
-                        {home.features.slice(0, 2).map((feature, idx) => (
-                          <Badge key={idx} variant="outline" className="text-xs">
-                            {feature}
-                          </Badge>
-                        ))}
-                        {home.features.length > 2 && (
-                          <Badge variant="outline" className="text-xs">
-                            +{home.features.length - 2} more
-                          </Badge>
-                        )}
-                      </div>
-                    </div>
+                </motion.div>
+              </AnimatePresence>
 
-                    <Button 
-                      className="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
-                      onClick={() => setSelectedHome(home)}
-                    >
-                      View Details
-                      <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                    </Button>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
+              {/* Navigation Arrows */}
+              <button
+                onClick={goToPrevious}
+                className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
+                aria-label="Previous image"
+              >
+                <ChevronLeft className="w-6 h-6" />
+              </button>
+              
+              <button
+                onClick={goToNext}
+                className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
+                aria-label="Next image"
+              >
+                <ChevronRight className="w-6 h-6" />
+              </button>
+            </div>
+
+            {/* Thumbnail Navigation */}
+            <div className="flex justify-center mt-8 gap-3 overflow-x-auto pb-4">
+              {homes.map((home, index) => (
+                <button
+                  key={home.id}
+                  onClick={() => goToSlide(index)}
+                  className={`flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-xl overflow-hidden border-3 transition-all duration-300 ${
+                    currentIndex === index 
+                      ? 'border-blue-600 shadow-lg scale-110' 
+                      : 'border-gray-300 hover:border-blue-400 opacity-70 hover:opacity-100'
+                  }`}
+                >
+                  <img 
+                    src={home.image} 
+                    alt={home.name}
+                    className="w-full h-full object-cover"
+                  />
+                </button>
+              ))}
+            </div>
+
+            {/* Progress Indicators */}
+            <div className="flex justify-center mt-6 gap-2">
+              {homes.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => goToSlide(index)}
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                    currentIndex === index 
+                      ? 'bg-blue-600 scale-125' 
+                      : 'bg-gray-300 hover:bg-gray-400'
+                  }`}
+                  aria-label={`Go to slide ${index + 1}`}
+                />
+              ))}
+            </div>
           </div>
-
-          {filteredHomes.length === 0 && (
-            <motion.div 
-              className="text-center py-16"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6 }}
-            >
-              <p className="text-xl text-gray-700">No homes found in this category.</p>
-            </motion.div>
-          )}
         </div>
       </section>
-
-      <HomeDetailModal 
-        home={selectedHome}
-        isOpen={!!selectedHome}
-        onClose={() => setSelectedHome(null)}
-      />
     </div>
   );
 };
