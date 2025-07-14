@@ -69,7 +69,7 @@ function App() {
   if (!isAuthenticated) {
     return (
       <QueryClientProvider client={queryClient}>
-        <LoginPage />
+        <LoginPage onLogin={() => window.location.reload()} />
       </QueryClientProvider>
     );
   }

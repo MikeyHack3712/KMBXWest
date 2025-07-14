@@ -91,6 +91,11 @@ export default function LoginPage({ onLogin }: LoginPageProps) {
             <CardDescription className="text-gray-300">
               Access your personalized demo experience
             </CardDescription>
+            <div className="mt-4 p-3 bg-blue-500/20 rounded-lg border border-blue-500/30">
+              <p className="text-sm text-blue-200 font-medium">Demo Credentials:</p>
+              <p className="text-sm text-white">Username: <span className="font-mono">demo</span></p>
+              <p className="text-sm text-white">Password: <span className="font-mono">demo123</span></p>
+            </div>
           </CardHeader>
           <CardContent>
             <Form {...form}>
