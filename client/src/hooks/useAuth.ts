@@ -41,24 +41,22 @@ export function useAuth() {
   };
 
   const logout = async () => {
-    // Clear user state immediately
+    console.log('LOGOUT FUNCTION CALLED');
     setUser(null);
     
-    // Make logout request and reload page
+    // Clear cookie manually
+    document.cookie = 'demo_session=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+    
     try {
       await fetch('/api/auth/logout', {
         method: 'POST',
-        credentials: 'include',
-        headers: {
-          'Content-Type': 'application/json'
-        }
+        credentials: 'include'
       });
     } catch (error) {
       console.error('Logout error:', error);
     }
     
-    // Force reload to login page
-    window.location.href = '/';
+    window.location.replace('/');
   };
 
   return {

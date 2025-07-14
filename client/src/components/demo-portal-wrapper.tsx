@@ -47,25 +47,21 @@ export default function DemoPortalWrapper({ children }: DemoPortalWrapperProps) 
             </div>
           </div>
           <button
-            onClick={(e) => {
-              e.preventDefault();
-              console.log('Sign out button clicked');
+            onClick={() => {
+              console.log('LOGOUT BUTTON CLICKED - STARTING LOGOUT');
+              // Clear any auth state immediately
+              document.cookie = 'demo_session=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+              
+              // Make logout request
               fetch('/api/auth/logout', {
                 method: 'POST',
-                credentials: 'include',
-                headers: {
-                  'Content-Type': 'application/json'
-                }
-              }).then(() => {
-                console.log('Logout request sent, reloading page...');
-                window.location.href = '/';
-              }).catch(error => {
-                console.error('Logout error:', error);
-                // Force reload even if logout fails
-                window.location.href = '/';
+                credentials: 'include'
+              }).finally(() => {
+                console.log('LOGOUT - FORCING RELOAD');
+                window.location.replace('/');
               });
             }}
-            className="flex items-center space-x-2 bg-white/10 border border-white/20 text-white hover:bg-white/20 hover:text-white px-3 py-1.5 rounded-md text-sm font-medium transition-colors"
+            className="flex items-center space-x-2 bg-white/10 border border-white/20 text-white hover:bg-white/20 hover:text-white px-3 py-1.5 rounded-md text-sm font-medium transition-colors cursor-pointer"
           >
             <LogOut className="w-4 h-4" />
             <span>Sign Out</span>
