@@ -1,12 +1,17 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { ChevronLeft, ChevronRight, Play, Pause } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Play, Pause, Expand } from 'lucide-react';
 import { homes } from '@/data/homes';
+import { ImageModal } from '@/components/image-modal';
 
 const Gallery = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [modalImageSrc, setModalImageSrc] = useState('');
+  const [modalImageAlt, setModalImageAlt] = useState('');
+  const [modalImageTitle, setModalImageTitle] = useState('');
 
   // Auto-advance slideshow
   useEffect(() => {
@@ -35,6 +40,20 @@ const Gallery = () => {
 
   const togglePlayPause = () => {
     setIsPlaying(!isPlaying);
+  };
+
+  const openImageModal = (imageSrc: string, imageAlt: string, imageTitle: string) => {
+    setModalImageSrc(imageSrc);
+    setModalImageAlt(imageAlt);
+    setModalImageTitle(imageTitle);
+    setIsModalOpen(true);
+  };
+
+  const closeImageModal = () => {
+    setIsModalOpen(false);
+    setModalImageSrc('');
+    setModalImageAlt('');
+    setModalImageTitle('');
   };
 
   return (
@@ -127,13 +146,28 @@ const Gallery = () => {
                   }}
                   className="absolute inset-0"
                 >
-                  <div className="relative h-full">
+                  <div 
+                    className="relative h-full cursor-pointer group"
+                    onClick={() => openImageModal(homes[currentIndex].image, homes[currentIndex].name, homes[currentIndex].name)}
+                  >
                     <img 
                       src={homes[currentIndex].image} 
                       alt={homes[currentIndex].name}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                    
+                    {/* Expand Button */}
+                    <div className="absolute top-4 right-4 bg-white/20 hover:bg-white/30 backdrop-blur-sm rounded-full p-3 transition-all duration-300 opacity-0 group-hover:opacity-100 hover:scale-110">
+                      <Expand className="w-5 h-5 text-white" />
+                    </div>
+                    
+                    {/* Hover Overlay */}
+                    <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                      <div className="text-white text-lg font-medium bg-black/50 px-6 py-3 rounded-full backdrop-blur-sm">
+                        Click to enlarge
+                      </div>
+                    </div>
                     
                     {/* Title Overlay */}
                     <div className="absolute bottom-0 left-0 right-0 p-8 md:p-12">
@@ -172,21 +206,34 @@ const Gallery = () => {
             {/* Thumbnail Navigation */}
             <div className="flex justify-center mt-12 gap-4 overflow-x-auto pb-4">
               {homes.map((home, index) => (
-                <button
-                  key={home.id}
-                  onClick={() => goToSlide(index)}
-                  className={`flex-shrink-0 w-16 h-16 md:w-24 md:h-24 rounded-2xl overflow-hidden border-3 transition-all duration-500 backdrop-blur-sm ${
-                    currentIndex === index 
-                      ? 'border-earth-primary shadow-2xl scale-110 ring-4 ring-earth-primary/20' 
-                      : 'border-white/40 hover:border-earth-primary/60 opacity-60 hover:opacity-90 hover:scale-105'
-                  }`}
-                >
-                  <img 
-                    src={home.image} 
-                    alt={home.name}
-                    className="w-full h-full object-cover"
-                  />
-                </button>
+                <div key={home.id} className="relative group flex-shrink-0">
+                  <button
+                    onClick={() => goToSlide(index)}
+                    className={`w-16 h-16 md:w-24 md:h-24 rounded-2xl overflow-hidden border-3 transition-all duration-500 backdrop-blur-sm ${
+                      currentIndex === index 
+                        ? 'border-earth-primary shadow-2xl scale-110 ring-4 ring-earth-primary/20' 
+                        : 'border-white/40 hover:border-earth-primary/60 opacity-60 hover:opacity-90 hover:scale-105'
+                    }`}
+                  >
+                    <img 
+                      src={home.image} 
+                      alt={home.name}
+                      className="w-full h-full object-cover"
+                    />
+                  </button>
+                  
+                  {/* Expand Button for Thumbnails */}
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      openImageModal(home.image, home.name, home.name);
+                    }}
+                    className="absolute top-1 right-1 bg-black/60 hover:bg-black/80 backdrop-blur-sm rounded-full p-1.5 opacity-0 group-hover:opacity-100 transition-all duration-300 hover:scale-110"
+                    aria-label={`Enlarge ${home.name}`}
+                  >
+                    <Expand className="w-3 h-3 text-white" />
+                  </button>
+                </div>
               ))}
             </div>
 
@@ -209,6 +256,15 @@ const Gallery = () => {
           </div>
         </section>
       </div>
+
+      {/* Image Modal */}
+      <ImageModal
+        isOpen={isModalOpen}
+        onClose={closeImageModal}
+        src={modalImageSrc}
+        alt={modalImageAlt}
+        title={modalImageTitle}
+      />
     </div>
   );
 };
