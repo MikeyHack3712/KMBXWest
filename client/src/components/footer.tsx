@@ -76,9 +76,9 @@ const Footer = () => {
   ];
 
   const legalLinks = [
-    { href: '#', label: 'Privacy Policy' },
-    { href: '#', label: 'Terms of Service' },
-    { href: '#', label: 'Cookie Policy' }
+    { href: '/privacy-policy', label: 'Privacy Policy' },
+    { href: '/terms-of-service', label: 'Terms of Service' },
+    { href: '/cookie-policy', label: 'Cookie Policy' }
   ];
 
   return (
@@ -279,15 +279,15 @@ const Footer = () => {
             {/* Legal Links with Modern Design */}
             <div className="flex flex-wrap justify-center lg:justify-end space-x-8 text-sm">
               {legalLinks.map((link, index) => (
-                <motion.a 
-                  key={index}
-                  href={link.href} 
-                  className="text-gray-400 hover:text-white transition-all duration-300 relative group"
-                  whileHover={{ y: -1 }}
-                >
-                  {link.label}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-earth-primary to-earth-secondary group-hover:w-full transition-all duration-300"></span>
-                </motion.a>
+                <Link key={index} href={link.href}>
+                  <motion.span 
+                    className="text-gray-400 hover:text-white transition-all duration-300 relative group cursor-pointer"
+                    whileHover={{ y: -1 }}
+                  >
+                    {link.label}
+                    <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-earth-primary to-earth-secondary group-hover:w-full transition-all duration-300"></span>
+                  </motion.span>
+                </Link>
               ))}
             </div>
           </div>

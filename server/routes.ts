@@ -4,10 +4,20 @@ import { storage } from "./storage";
 import { insertNewsletterSchema, insertAppointmentSchema, insertContactSchema } from "@shared/schema";
 import { z } from "zod";
 import { generateChatResponse } from "./openai";
+import { 
+  sanitizeInput, 
+  emailValidation, 
+  nameValidation, 
+  phoneValidation, 
+  messageValidation,
+  inquiryTypeValidation 
+} from "./security";
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Newsletter subscription
-  app.post("/api/newsletter", async (req, res) => {
+  // Newsletter subscription with validation
+  app.post("/api/newsletter", 
+    sanitizeInput([emailValidation()]), 
+    async (req, res) => {
     try {
       const validatedData = insertNewsletterSchema.parse(req.body);
       const subscription = await storage.createNewsletterSubscription(validatedData);
@@ -34,8 +44,16 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Contact form submission
-  app.post("/api/contact", async (req, res) => {
+  // Contact form submission with validation
+  app.post("/api/contact", 
+    sanitizeInput([
+      nameValidation(), 
+      emailValidation(), 
+      phoneValidation(), 
+      messageValidation(),
+      inquiryTypeValidation()
+    ]), 
+    async (req, res) => {
     try {
       const validatedData = insertContactSchema.parse(req.body);
       const contact = await storage.createContact(validatedData);
@@ -71,8 +89,14 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Appointment booking
-  app.post("/api/appointments", async (req, res) => {
+  // Appointment booking with validation
+  app.post("/api/appointments", 
+    sanitizeInput([
+      nameValidation(), 
+      emailValidation(), 
+      phoneValidation()
+    ]), 
+    async (req, res) => {
     try {
       // Convert preferredDate string to Date object if needed
       const requestData = { ...req.body };
