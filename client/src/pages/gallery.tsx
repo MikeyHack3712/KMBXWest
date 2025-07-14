@@ -39,14 +39,25 @@ const Gallery = () => {
 
   return (
     <div className="min-h-screen relative overflow-hidden">
-      {/* Enhanced Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-stone-50 via-amber-50 to-orange-100"></div>
-      <div className="absolute inset-0 bg-gradient-to-tr from-earth-primary/5 via-transparent to-earth-secondary/10"></div>
-      <div className="absolute inset-0 opacity-30">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-earth-primary/20 rounded-full blur-3xl"></div>
-        <div className="absolute top-40 right-20 w-96 h-96 bg-earth-secondary/15 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-32 left-1/3 w-80 h-80 bg-amber-400/20 rounded-full blur-3xl"></div>
+      {/* Multi-layered Enhanced Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-stone-50 via-amber-50/80 to-orange-100/90"></div>
+      <div className="absolute inset-0 bg-gradient-to-tr from-earth-primary/8 via-transparent to-earth-secondary/12"></div>
+      <div className="absolute inset-0 bg-gradient-to-bl from-transparent via-amber-100/30 to-stone-100/40"></div>
+      
+      {/* Floating Decorative Elements */}
+      <div className="absolute inset-0 opacity-40">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-br from-earth-primary/25 to-earth-secondary/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute top-40 right-20 w-96 h-96 bg-gradient-to-bl from-earth-secondary/20 to-amber-400/15 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-32 left-1/3 w-80 h-80 bg-gradient-to-tr from-amber-400/25 to-earth-primary/15 rounded-full blur-3xl"></div>
+        <div className="absolute top-1/2 right-1/4 w-64 h-64 bg-gradient-to-r from-earth-primary/10 to-stone-300/20 rounded-full blur-2xl"></div>
+        <div className="absolute bottom-20 right-10 w-48 h-48 bg-gradient-to-l from-earth-secondary/20 to-amber-300/15 rounded-full blur-2xl"></div>
       </div>
+      
+      {/* Subtle Pattern Overlay */}
+      <div className="absolute inset-0 opacity-5" style={{
+        backgroundImage: `radial-gradient(circle at 2px 2px, ${getComputedStyle(document.documentElement).getPropertyValue('--earth-primary') || '#8B4513'} 1px, transparent 0)`,
+        backgroundSize: '40px 40px'
+      }}></div>
       
       <div className="relative z-10">
         {/* Header Section */}
@@ -58,11 +69,22 @@ const Gallery = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                Home Gallery
+              {/* Floating Badge */}
+              <motion.div 
+                className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm px-6 py-3 rounded-full border border-earth-primary/20 shadow-lg mb-6"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+              >
+                <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full"></div>
+                <span className="text-earth-primary font-medium">Visual Showcase</span>
+              </motion.div>
+              
+              <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+                Our <span className="bg-gradient-to-r from-earth-primary to-earth-secondary bg-clip-text text-transparent">Gallery</span>
               </h1>
-              <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-                Discover our collection of beautifully designed modular homes
+              <p className="text-xl md:text-2xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
+                Discover our stunning collection of <strong>modular homes</strong> featuring traditional architectural styles and modern craftsmanship
               </p>
             </motion.div>
 
@@ -75,12 +97,12 @@ const Gallery = () => {
             >
               <Button
                 onClick={togglePlayPause}
-                className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-8 py-4 rounded-full font-medium shadow-xl hover:shadow-2xl transition-all duration-300"
+                className="bg-gradient-to-r from-earth-primary to-earth-secondary hover:from-earth-primary/90 hover:to-earth-secondary/90 text-white px-8 py-4 rounded-full font-medium shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105"
               >
                 {isPlaying ? <Pause className="w-5 h-5 mr-2" /> : <Play className="w-5 h-5 mr-2" />}
                 {isPlaying ? 'Pause' : 'Play'}
               </Button>
-              <div className="text-sm text-gray-600 font-medium bg-white/60 backdrop-blur-sm px-4 py-2 rounded-full">
+              <div className="text-sm text-gray-700 font-medium bg-white/80 backdrop-blur-sm px-6 py-3 rounded-full border border-earth-primary/10 shadow-md">
                 {currentIndex + 1} of {homes.length}
               </div>
             </motion.div>
@@ -92,7 +114,7 @@ const Gallery = () => {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="relative">
             {/* Main Slideshow */}
-            <div className="relative h-[500px] md:h-[600px] lg:h-[700px] rounded-3xl overflow-hidden shadow-2xl bg-white/80 backdrop-blur-sm border border-white/20">
+            <div className="relative h-[500px] md:h-[600px] lg:h-[700px] rounded-3xl overflow-hidden shadow-2xl bg-white/90 backdrop-blur-sm border border-earth-primary/10 ring-1 ring-white/50">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={currentIndex}
