@@ -47,7 +47,10 @@ export default function DemoPortalWrapper({ children }: DemoPortalWrapperProps) 
             </div>
           </div>
           <Button
-            onClick={logout}
+            onClick={async () => {
+              console.log('Sign out button clicked');
+              await logout();
+            }}
             variant="outline"
             size="sm"
             className="bg-white/10 border-white/20 text-white hover:bg-white/20 hover:text-white"

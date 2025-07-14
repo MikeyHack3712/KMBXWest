@@ -41,25 +41,37 @@ export function useAuth() {
   };
 
   const logout = async () => {
+    console.log('Logout function called');
+    
     try {
+      console.log('Making logout request...');
       const response = await fetch('/api/auth/logout', {
         method: 'POST',
-        credentials: 'include'
+        credentials: 'include',
+        headers: {
+          'Content-Type': 'application/json'
+        }
       });
       
+      console.log('Logout response:', response.status);
+      
       if (response.ok) {
-        console.log('Logout successful');
+        const result = await response.json();
+        console.log('Logout successful:', result);
       } else {
         console.error('Logout failed:', response.status);
       }
     } catch (error) {
-      console.error('Logout failed:', error);
+      console.error('Logout network error:', error);
     }
     
     // Always clear user state and reload page
+    console.log('Clearing user state and reloading...');
     setUser(null);
     // Force a page reload to clear any cached state and return to login
-    window.location.reload();
+    setTimeout(() => {
+      window.location.reload();
+    }, 100);
   };
 
   return {
