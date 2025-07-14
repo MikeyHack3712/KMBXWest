@@ -23,7 +23,8 @@ import Footer from "@/components/footer";
 import LiveChatWidget from "@/components/live-chat-widget";
 import SmartChatbot from "@/components/smart-chatbot";
 import ScrollToTop from "@/components/scroll-to-top";
-import DemoPortalWrapper from "@/components/demo-portal-wrapper";
+import LoginPage from "@/pages/login";
+import { useAuth } from "@/hooks/useAuth";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 
 function Router() {
@@ -50,22 +51,42 @@ function Router() {
 
 function App() {
   useScrollToTop();
+  const { isAuthenticated, isLoading } = useAuth();
+
+  if (isLoading) {
+    return (
+      <QueryClientProvider client={queryClient}>
+        <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 flex items-center justify-center">
+          <div className="text-center">
+            <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+            <p className="text-white text-lg">Loading...</p>
+          </div>
+        </div>
+      </QueryClientProvider>
+    );
+  }
+
+  if (!isAuthenticated) {
+    return (
+      <QueryClientProvider client={queryClient}>
+        <LoginPage />
+      </QueryClientProvider>
+    );
+  }
   
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <DemoPortalWrapper>
-          <div className="min-h-screen bg-background">
-            <Navigation />
-            <main>
-              <Router />
-            </main>
-            <Footer />
-            <SmartChatbot />
-            <ScrollToTop />
-            <Toaster />
-          </div>
-        </DemoPortalWrapper>
+        <div className="min-h-screen bg-background">
+          <Navigation />
+          <main>
+            <Router />
+          </main>
+          <Footer />
+          <SmartChatbot />
+          <ScrollToTop />
+          <Toaster />
+        </div>
       </TooltipProvider>
     </QueryClientProvider>
   );
