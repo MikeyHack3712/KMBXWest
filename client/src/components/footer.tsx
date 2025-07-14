@@ -49,7 +49,7 @@ const Footer = () => {
 
   const quickLinks = [
     { href: '/', label: 'Home', icon: Home },
-    { href: '/homes', label: 'Gallery', icon: Sparkles },
+    { href: '/gallery', label: 'Gallery', icon: Sparkles },
     { href: '/about', label: 'About Us', icon: null },
     { href: '/consultation', label: 'Consultation', icon: null }
   ];

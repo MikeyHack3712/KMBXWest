@@ -83,7 +83,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.8 }}
         >
-          <Link href="/homes">
+          <Link href="/gallery">
             <Button 
               className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
             >
