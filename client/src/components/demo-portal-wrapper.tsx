@@ -46,18 +46,30 @@ export default function DemoPortalWrapper({ children }: DemoPortalWrapperProps) 
               Role: {user?.role}
             </div>
           </div>
-          <Button
-            onClick={async () => {
+          <button
+            onClick={(e) => {
+              e.preventDefault();
               console.log('Sign out button clicked');
-              await logout();
+              fetch('/api/auth/logout', {
+                method: 'POST',
+                credentials: 'include',
+                headers: {
+                  'Content-Type': 'application/json'
+                }
+              }).then(() => {
+                console.log('Logout request sent, reloading page...');
+                window.location.href = '/';
+              }).catch(error => {
+                console.error('Logout error:', error);
+                // Force reload even if logout fails
+                window.location.href = '/';
+              });
             }}
-            variant="outline"
-            size="sm"
-            className="bg-white/10 border-white/20 text-white hover:bg-white/20 hover:text-white"
+            className="flex items-center space-x-2 bg-white/10 border border-white/20 text-white hover:bg-white/20 hover:text-white px-3 py-1.5 rounded-md text-sm font-medium transition-colors"
           >
-            <LogOut className="w-4 h-4 mr-2" />
-            Sign Out
-          </Button>
+            <LogOut className="w-4 h-4" />
+            <span>Sign Out</span>
+          </button>
         </div>
       </motion.div>
 
