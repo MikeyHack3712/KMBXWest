@@ -162,12 +162,7 @@ const Gallery = () => {
                       <Expand className="w-5 h-5 text-white" />
                     </div>
                     
-                    {/* Hover Overlay */}
-                    <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                      <div className="text-white text-lg font-medium bg-black/50 px-6 py-3 rounded-full backdrop-blur-sm">
-                        Click to enlarge
-                      </div>
-                    </div>
+
                     
                     {/* Title Overlay */}
                     <div className="absolute bottom-0 left-0 right-0 p-8 md:p-12">
