@@ -23,6 +23,7 @@ import Footer from "@/components/footer";
 import LiveChatWidget from "@/components/live-chat-widget";
 import SmartChatbot from "@/components/smart-chatbot";
 import ScrollToTop from "@/components/scroll-to-top";
+import DemoPortalWrapper from "@/components/demo-portal-wrapper";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 
 function Router() {
@@ -53,16 +54,18 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div className="min-h-screen bg-background">
-          <Navigation />
-          <main>
-            <Router />
-          </main>
-          <Footer />
-          <SmartChatbot />
-          <ScrollToTop />
-          <Toaster />
-        </div>
+        <DemoPortalWrapper>
+          <div className="min-h-screen bg-background">
+            <Navigation />
+            <main>
+              <Router />
+            </main>
+            <Footer />
+            <SmartChatbot />
+            <ScrollToTop />
+            <Toaster />
+          </div>
+        </DemoPortalWrapper>
       </TooltipProvider>
     </QueryClientProvider>
   );

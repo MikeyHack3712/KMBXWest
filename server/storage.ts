@@ -1,129 +1,53 @@
-import { users, contacts, newsletterSubscriptions, appointments, type User, type InsertUser, type Contact, type InsertContact, type NewsletterSubscription, type InsertNewsletterSubscription, type Appointment, type InsertAppointment } from "@shared/schema";
+import { 
+  users, 
+  sessions,
+  contacts, 
+  newsletterSubscriptions, 
+  appointments, 
+  type User, 
+  type InsertUser, 
+  type LoginUser,
+  type Session,
+  type InsertSession,
+  type Contact, 
+  type InsertContact, 
+  type NewsletterSubscription, 
+  type InsertNewsletterSubscription, 
+  type Appointment, 
+  type InsertAppointment 
+} from "@shared/schema";
 import { db } from "./db";
 import { eq } from "drizzle-orm";
+import bcrypt from "bcryptjs";
+import crypto from "crypto";
 
 export interface IStorage {
+  // User management
   getUser(id: number): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
+  validateUser(username: string, password: string): Promise<User | undefined>;
+  
+  // Session management
+  createSession(session: InsertSession): Promise<Session>;
+  getSession(sessionId: string): Promise<Session | undefined>;
+  deleteSession(sessionId: string): Promise<void>;
+  
+  // Contact management
   createContact(contact: InsertContact): Promise<Contact>;
   getContacts(): Promise<Contact[]>;
+  
+  // Newsletter management
   createNewsletterSubscription(subscription: InsertNewsletterSubscription): Promise<NewsletterSubscription>;
   getNewsletterSubscriptions(): Promise<NewsletterSubscription[]>;
+  
+  // Appointment management
   createAppointment(appointment: InsertAppointment): Promise<Appointment>;
   getAppointments(): Promise<Appointment[]>;
   updateAppointmentStatus(id: number, status: string): Promise<Appointment | undefined>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<number, User>;
-  private contacts: Map<number, Contact>;
-  private newsletterSubscriptions: Map<number, NewsletterSubscription>;
-  private appointments: Map<number, Appointment>;
-  private currentUserId: number;
-  private currentContactId: number;
-  private currentNewsletterSubscriptionId: number;
-  private currentAppointmentId: number;
-
-  constructor() {
-    this.users = new Map();
-    this.contacts = new Map();
-    this.newsletterSubscriptions = new Map();
-    this.appointments = new Map();
-    this.currentUserId = 1;
-    this.currentContactId = 1;
-    this.currentNewsletterSubscriptionId = 1;
-    this.currentAppointmentId = 1;
-  }
-
-  async getUser(id: number): Promise<User | undefined> {
-    return this.users.get(id);
-  }
-
-  async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
-  }
-
-  async createUser(insertUser: InsertUser): Promise<User> {
-    const id = this.currentUserId++;
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
-    return user;
-  }
-
-  async createContact(insertContact: InsertContact): Promise<Contact> {
-    const id = this.currentContactId++;
-    const contact: Contact = { 
-      ...insertContact, 
-      id, 
-      createdAt: new Date() 
-    };
-    this.contacts.set(id, contact);
-    return contact;
-  }
-
-  async getContacts(): Promise<Contact[]> {
-    return Array.from(this.contacts.values()).sort(
-      (a, b) => b.createdAt.getTime() - a.createdAt.getTime()
-    );
-  }
-
-  async createNewsletterSubscription(insertSubscription: InsertNewsletterSubscription): Promise<NewsletterSubscription> {
-    // Check if email already exists
-    const existingSubscription = Array.from(this.newsletterSubscriptions.values()).find(
-      sub => sub.email === insertSubscription.email
-    );
-    
-    if (existingSubscription) {
-      throw new Error("Email already subscribed to newsletter");
-    }
-
-    const id = this.currentNewsletterSubscriptionId++;
-    const subscription: NewsletterSubscription = { 
-      ...insertSubscription, 
-      id, 
-      createdAt: new Date() 
-    };
-    this.newsletterSubscriptions.set(id, subscription);
-    return subscription;
-  }
-
-  async getNewsletterSubscriptions(): Promise<NewsletterSubscription[]> {
-    return Array.from(this.newsletterSubscriptions.values()).sort(
-      (a, b) => b.createdAt.getTime() - a.createdAt.getTime()
-    );
-  }
-
-  async createAppointment(insertAppointment: InsertAppointment): Promise<Appointment> {
-    const id = this.currentAppointmentId++;
-    const appointment: Appointment = { 
-      ...insertAppointment, 
-      id, 
-      status: "pending",
-      createdAt: new Date() 
-    };
-    this.appointments.set(id, appointment);
-    return appointment;
-  }
-
-  async getAppointments(): Promise<Appointment[]> {
-    return Array.from(this.appointments.values()).sort(
-      (a, b) => b.createdAt.getTime() - a.createdAt.getTime()
-    );
-  }
-
-  async updateAppointmentStatus(id: number, status: string): Promise<Appointment | undefined> {
-    const appointment = this.appointments.get(id);
-    if (appointment) {
-      const updatedAppointment = { ...appointment, status };
-      this.appointments.set(id, updatedAppointment);
-      return updatedAppointment;
-    }
-    return undefined;
-  }
-}
+// Using DatabaseStorage only for production readiness
 
 // Database storage implementation
 export class DatabaseStorage implements IStorage {
@@ -138,11 +62,60 @@ export class DatabaseStorage implements IStorage {
   }
 
   async createUser(insertUser: InsertUser): Promise<User> {
+    // Hash password before storing
+    const hashedPassword = await bcrypt.hash(insertUser.password, 10);
+    
     const [user] = await db
       .insert(users)
-      .values(insertUser)
+      .values({
+        ...insertUser,
+        password: hashedPassword
+      })
       .returning();
     return user;
+  }
+
+  async validateUser(username: string, password: string): Promise<User | undefined> {
+    const [user] = await db.select().from(users).where(eq(users.username, username));
+    
+    if (!user || !user.isActive) {
+      return undefined;
+    }
+
+    const isValidPassword = await bcrypt.compare(password, user.password);
+    return isValidPassword ? user : undefined;
+  }
+
+  async createSession(insertSession: InsertSession): Promise<Session> {
+    const sessionId = crypto.randomUUID();
+    const [session] = await db
+      .insert(sessions)
+      .values({
+        ...insertSession,
+        id: sessionId
+      })
+      .returning();
+    return session;
+  }
+
+  async getSession(sessionId: string): Promise<Session | undefined> {
+    const [session] = await db.select().from(sessions).where(eq(sessions.id, sessionId));
+    
+    if (!session) {
+      return undefined;
+    }
+
+    // Check if session is expired
+    if (session.expiresAt < new Date()) {
+      await this.deleteSession(sessionId);
+      return undefined;
+    }
+
+    return session;
+  }
+
+  async deleteSession(sessionId: string): Promise<void> {
+    await db.delete(sessions).where(eq(sessions.id, sessionId));
   }
 
   async createContact(insertContact: InsertContact): Promise<Contact> {

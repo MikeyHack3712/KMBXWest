@@ -12,8 +12,161 @@ import {
   messageValidation,
   inquiryTypeValidation 
 } from "./security";
+import { body } from "express-validator";
 
 export async function registerRoutes(app: Express): Promise<Server> {
+  // Authentication routes
+  app.post("/api/auth/login", 
+    sanitizeInput([
+      body('username').trim().isLength({ min: 3, max: 50 }),
+      body('password').isLength({ min: 6 })
+    ]), 
+    async (req, res) => {
+      try {
+        const { username, password } = req.body;
+        
+        const user = await storage.validateUser(username, password);
+        
+        if (!user) {
+          return res.status(401).json({ 
+            success: false, 
+            message: "Invalid username or password" 
+          });
+        }
+
+        // Create session
+        const expiresAt = new Date();
+        expiresAt.setHours(expiresAt.getHours() + 24); // 24 hour session
+        
+        const session = await storage.createSession({
+          userId: user.id,
+          expiresAt
+        });
+
+        // Set session cookie
+        res.cookie('demo_session', session.id, {
+          httpOnly: true,
+          secure: process.env.NODE_ENV === 'production',
+          maxAge: 24 * 60 * 60 * 1000 // 24 hours
+        });
+
+        res.json({ 
+          success: true, 
+          user: {
+            id: user.id,
+            username: user.username,
+            email: user.email,
+            firstName: user.firstName,
+            lastName: user.lastName,
+            role: user.role
+          }
+        });
+      } catch (error) {
+        console.error("Login error:", error);
+        res.status(500).json({ 
+          success: false, 
+          message: "Login failed" 
+        });
+      }
+    });
+
+  app.post("/api/auth/logout", async (req, res) => {
+    try {
+      const sessionId = req.cookies.demo_session;
+      if (sessionId) {
+        await storage.deleteSession(sessionId);
+      }
+      res.clearCookie('demo_session');
+      res.json({ success: true });
+    } catch (error) {
+      console.error("Logout error:", error);
+      res.status(500).json({ success: false, message: "Logout failed" });
+    }
+  });
+
+  app.get("/api/auth/me", async (req, res) => {
+    try {
+      const sessionId = req.cookies.demo_session;
+      if (!sessionId) {
+        return res.status(401).json({ success: false, message: "Not authenticated" });
+      }
+
+      const session = await storage.getSession(sessionId);
+      if (!session) {
+        return res.status(401).json({ success: false, message: "Invalid session" });
+      }
+
+      const user = await storage.getUser(session.userId);
+      if (!user) {
+        return res.status(401).json({ success: false, message: "User not found" });
+      }
+
+      res.json({ 
+        success: true, 
+        user: {
+          id: user.id,
+          username: user.username,
+          email: user.email,
+          firstName: user.firstName,
+          lastName: user.lastName,
+          role: user.role
+        }
+      });
+    } catch (error) {
+      console.error("Auth check error:", error);
+      res.status(500).json({ success: false, message: "Authentication check failed" });
+    }
+  });
+
+  // Demo user creation route (for setup only)
+  app.post("/api/auth/create-demo-user", async (req, res) => {
+    try {
+      const demoUser = {
+        username: 'demo',
+        password: 'demo123',
+        email: 'demo@clientdemoapp.com',
+        firstName: 'Demo',
+        lastName: 'User',
+        role: 'client'
+      };
+
+      // Check if demo user already exists
+      const existing = await storage.getUserByUsername('demo');
+      if (existing) {
+        return res.json({ 
+          success: true, 
+          message: 'Demo user already exists',
+          user: {
+            username: existing.username,
+            email: existing.email,
+            firstName: existing.firstName,
+            lastName: existing.lastName,
+            role: existing.role
+          }
+        });
+      }
+
+      const user = await storage.createUser(demoUser);
+      res.json({ 
+        success: true, 
+        message: 'Demo user created successfully',
+        user: {
+          username: user.username,
+          email: user.email,
+          firstName: user.firstName,
+          lastName: user.lastName,
+          role: user.role
+        }
+      });
+    } catch (error) {
+      console.error("Demo user creation error:", error);
+      res.status(500).json({ 
+        success: false, 
+        message: "Failed to create demo user" 
+      });
+    }
+  });
+
   // Newsletter subscription with validation
   app.post("/api/newsletter", 
     sanitizeInput([emailValidation()]), 

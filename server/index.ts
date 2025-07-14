@@ -4,6 +4,8 @@ import { setupVite, serveStatic, log } from "./vite";
 import rateLimit from "express-rate-limit";
 import helmet from "helmet";
 import { validateEnvironment, securityHeaders, securityLogger } from "./security";
+import session from 'express-session';
+import cookieParser from 'cookie-parser';
 
 const app = express();
 
@@ -31,7 +33,7 @@ app.use(helmet({
 // Rate limiting
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 100, // limit each IP to 100 requests per windowMs
+  max: 1000, // limit each IP to 1000 requests per windowMs (increased for development)
   message: {
     error: "Too many requests from this IP, please try again later."
   },
@@ -41,7 +43,7 @@ const limiter = rateLimit({
 
 const apiLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 50, // limit each IP to 50 API requests per windowMs
+  max: 500, // limit each IP to 500 API requests per windowMs (increased for development)
   message: {
     error: "Too many API requests from this IP, please try again later."
   }
@@ -52,6 +54,19 @@ app.use('/api/', apiLimiter);
 
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: false, limit: '10mb' }));
+app.use(cookieParser());
+
+// Session middleware for demo portal
+app.use(session({
+  secret: process.env.SESSION_SECRET || 'demo-secret-key-change-in-production',
+  resave: false,
+  saveUninitialized: false,
+  cookie: {
+    secure: process.env.NODE_ENV === 'production',
+    httpOnly: true,
+    maxAge: 24 * 60 * 60 * 1000 // 24 hours
+  }
+}));
 
 // Additional security middleware
 app.use(securityHeaders);
