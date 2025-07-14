@@ -170,7 +170,7 @@ const About = () => {
                 Modular construction involves many moving parts that must be expertly coordinated. The KMBX West team manages, implements, and coordinates every aspect on your behalf — providing the oversight and management necessary to bring your design and vision to <strong className="text-earth-primary">fruition</strong>.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/scope-of-work">
+                <Link href="/process">
                   <Button className="bg-gradient-to-r from-earth-primary to-earth-secondary hover:from-earth-primary/90 hover:to-earth-secondary/90 text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 hover:scale-105 shadow-lg">
                     See Our Process <ArrowRight className="w-5 h-5 ml-2" />
                   </Button>
