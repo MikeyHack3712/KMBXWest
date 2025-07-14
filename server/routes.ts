@@ -47,6 +47,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
         res.cookie('demo_session', session.id, {
           httpOnly: true,
           secure: process.env.NODE_ENV === 'production',
+          sameSite: 'lax',
+          path: '/',
           maxAge: 24 * 60 * 60 * 1000 // 24 hours
         });
 
@@ -76,7 +78,15 @@ export async function registerRoutes(app: Express): Promise<Server> {
       if (sessionId) {
         await storage.deleteSession(sessionId);
       }
-      res.clearCookie('demo_session');
+      
+      // Clear cookie with all the same options used when setting it
+      res.clearCookie('demo_session', {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === 'production',
+        sameSite: 'lax',
+        path: '/'
+      });
+      
       res.json({ success: true });
     } catch (error) {
       console.error("Logout error:", error);

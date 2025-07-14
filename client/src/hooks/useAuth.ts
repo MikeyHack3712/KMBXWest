@@ -42,15 +42,24 @@ export function useAuth() {
 
   const logout = async () => {
     try {
-      await fetch('/api/auth/logout', {
+      const response = await fetch('/api/auth/logout', {
         method: 'POST',
         credentials: 'include'
       });
+      
+      if (response.ok) {
+        console.log('Logout successful');
+      } else {
+        console.error('Logout failed:', response.status);
+      }
     } catch (error) {
       console.error('Logout failed:', error);
-    } finally {
-      setUser(null);
     }
+    
+    // Always clear user state and reload page
+    setUser(null);
+    // Force a page reload to clear any cached state and return to login
+    window.location.reload();
   };
 
   return {
