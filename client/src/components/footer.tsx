@@ -108,7 +108,7 @@ const Footer = () => {
                 alt="KMBX West" 
                 className="h-12 w-12 object-contain"
               />
-              <div className="font-bold text-2xl bg-gradient-to-r from-blue-400 to-sky-400 bg-clip-text text-transparent" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              <div className="font-bold text-2xl bg-gradient-to-r from-earth-primary to-earth-secondary bg-clip-text text-transparent" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 KMBX West
               </div>
             </div>
@@ -122,12 +122,12 @@ const Footer = () => {
                 <motion.a 
                   key={index}
                   href={social.href} 
-                  className="group relative p-3 bg-gradient-to-br from-gray-700/50 to-gray-800/50 rounded-xl hover:from-blue-600/20 hover:to-sky-600/20 transition-all duration-300 backdrop-blur-sm border border-gray-600/20 hover:border-blue-500/30"
+                  className="group relative p-3 bg-gradient-to-br from-gray-700/50 to-gray-800/50 rounded-xl hover:from-earth-primary/20 hover:to-earth-secondary/20 transition-all duration-300 backdrop-blur-sm border border-gray-600/20 hover:border-earth-primary/30"
                   aria-label={social.platform}
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                 >
-                  <social.icon className="w-5 h-5 text-gray-300 group-hover:text-blue-400 transition-colors duration-300" />
+                  <social.icon className="w-5 h-5 text-gray-300 group-hover:text-earth-primary transition-colors duration-300" />
                 </motion.a>
               ))}
             </div>
@@ -142,7 +142,7 @@ const Footer = () => {
             className="space-y-6"
           >
             <h3 className="font-bold text-xl text-white mb-6 flex items-center">
-              <div className="w-1 h-6 bg-gradient-to-b from-blue-400 to-sky-400 rounded-full mr-3"></div>
+              <div className="w-1 h-6 bg-gradient-to-b from-earth-primary to-earth-secondary rounded-full mr-3"></div>
               Quick Links
             </h3>
             <ul className="space-y-4">
@@ -153,10 +153,10 @@ const Footer = () => {
                       className="group flex items-center text-gray-300 hover:text-white transition-all duration-300 cursor-pointer text-lg"
                       whileHover={{ x: 4 }}
                     >
-                      {link.icon && <link.icon className="w-4 h-4 mr-3 text-blue-400 group-hover:text-sky-400 transition-colors duration-300" />}
+                      {link.icon && <link.icon className="w-4 h-4 mr-3 text-earth-primary group-hover:text-earth-secondary transition-colors duration-300" />}
                       <span className="relative">
                         {link.label}
-                        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-sky-400 group-hover:w-full transition-all duration-300"></span>
+                        <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-earth-primary to-earth-secondary group-hover:w-full transition-all duration-300"></span>
                       </span>
                     </motion.span>
                   </Link>
@@ -175,7 +175,7 @@ const Footer = () => {
             className="space-y-6"
           >
             <h3 className="font-bold text-xl text-white mb-6 flex items-center">
-              <div className="w-1 h-6 bg-gradient-to-b from-blue-400 to-sky-400 rounded-full mr-3"></div>
+              <div className="w-1 h-6 bg-gradient-to-b from-earth-primary to-earth-secondary rounded-full mr-3"></div>
               Design Specialties
             </h3>
             <ul className="space-y-4">
@@ -188,7 +188,7 @@ const Footer = () => {
                   viewport={{ once: true }}
                   className="flex items-center text-gray-300 hover:text-white transition-colors duration-300 text-lg group"
                 >
-                  <div className="w-2 h-2 bg-gradient-to-r from-blue-400 to-sky-400 rounded-full mr-4 group-hover:scale-125 transition-transform duration-300"></div>
+                  <div className="w-2 h-2 bg-gradient-to-r from-earth-primary to-earth-secondary rounded-full mr-4 group-hover:scale-125 transition-transform duration-300"></div>
                   {service.label}
                 </motion.li>
               ))}
@@ -206,7 +206,7 @@ const Footer = () => {
             {/* Contact Info */}
             <div className="space-y-6">
               <h3 className="font-bold text-xl text-white mb-6 flex items-center">
-                <div className="w-1 h-6 bg-gradient-to-b from-blue-400 to-sky-400 rounded-full mr-3"></div>
+                <div className="w-1 h-6 bg-gradient-to-b from-earth-primary to-earth-secondary rounded-full mr-3"></div>
                 Get In Touch
               </h3>
               <div className="space-y-4">
@@ -216,8 +216,8 @@ const Footer = () => {
                     className="flex items-center space-x-4 text-gray-300 hover:text-white transition-colors duration-300 group"
                     whileHover={{ x: 4 }}
                   >
-                    <div className="p-2 bg-gradient-to-br from-gray-700/50 to-gray-800/50 rounded-lg group-hover:from-blue-600/20 group-hover:to-sky-600/20 transition-all duration-300">
-                      <contact.icon className="w-4 h-4 text-blue-400" />
+                    <div className="p-2 bg-gradient-to-br from-gray-700/50 to-gray-800/50 rounded-lg group-hover:from-earth-primary/20 group-hover:to-earth-secondary/20 transition-all duration-300">
+                      <contact.icon className="w-4 h-4 text-earth-primary" />
                     </div>
                     <div>
                       <div className="text-sm text-gray-400">{contact.label}</div>
@@ -236,12 +236,12 @@ const Footer = () => {
                 <Input 
                   type="email" 
                   placeholder="Enter your email" 
-                  className="bg-gradient-to-br from-gray-800/80 to-gray-900/80 border border-gray-600/30 text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500/50 rounded-xl backdrop-blur-sm transition-all duration-300"
+                  className="bg-gradient-to-br from-gray-800/80 to-gray-900/80 border border-gray-600/30 text-white placeholder-gray-400 focus:ring-2 focus:ring-earth-primary/50 focus:border-earth-primary/50 rounded-xl backdrop-blur-sm transition-all duration-300"
                   {...form.register('email')}
                 />
                 <Button 
                   type="submit" 
-                  className="w-full bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-700 hover:to-sky-700 text-white py-3 rounded-xl font-medium hover:shadow-xl hover:shadow-blue-500/25 transition-all duration-300 transform hover:scale-[1.02]"
+                  className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary hover:from-earth-primary/90 hover:to-earth-secondary/90 text-white py-3 rounded-xl font-medium hover:shadow-xl hover:shadow-earth-primary/25 transition-all duration-300 transform hover:scale-[1.02]"
                   disabled={newsletterMutation.isPending}
                 >
                   {newsletterMutation.isPending ? 'Subscribing...' : 'Subscribe'}
@@ -286,7 +286,7 @@ const Footer = () => {
                   whileHover={{ y: -1 }}
                 >
                   {link.label}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-sky-400 group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-earth-primary to-earth-secondary group-hover:w-full transition-all duration-300"></span>
                 </motion.a>
               ))}
             </div>
