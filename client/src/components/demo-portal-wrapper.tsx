@@ -46,40 +46,40 @@ export default function DemoPortalWrapper({ children }: DemoPortalWrapperProps) 
               Role: {user?.role}
             </div>
           </div>
-          <div
-            onClick={() => {
-              console.log('LOGOUT CLICKED NOW!!!');
-              alert('Logging out...');
-              document.cookie = 'demo_session=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-              fetch('/api/auth/logout', { method: 'POST', credentials: 'include' })
-                .finally(() => window.location.replace('/'));
+          <a
+            href="#"
+            onClick={(e) => {
+              e.preventDefault();
+              console.log('LOGOUT LINK CLICKED');
+              
+              // Clear session cookie
+              document.cookie = 'demo_session=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; SameSite=Lax';
+              
+              // Call logout endpoint
+              fetch('/api/auth/logout', { 
+                method: 'POST', 
+                credentials: 'include',
+                headers: {
+                  'Content-Type': 'application/json'
+                }
+              }).then(response => {
+                console.log('Logout response:', response.status);
+                return response.json();
+              }).then(data => {
+                console.log('Logout data:', data);
+              }).catch(error => {
+                console.error('Logout error:', error);
+              }).finally(() => {
+                console.log('Redirecting to login...');
+                window.location.href = '/';
+              });
             }}
-            style={{ 
-              cursor: 'pointer', 
-              zIndex: 9999,
-              position: 'relative',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '8px',
-              backgroundColor: 'rgba(255,255,255,0.1)',
-              border: '1px solid rgba(255,255,255,0.2)',
-              color: 'white',
-              padding: '6px 12px',
-              borderRadius: '6px',
-              fontSize: '14px',
-              fontWeight: '500',
-              userSelect: 'none'
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = 'rgba(255,255,255,0.2)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = 'rgba(255,255,255,0.1)';
-            }}
+            className="flex items-center space-x-2 bg-white/10 border border-white/20 text-white hover:bg-white/20 hover:text-white px-3 py-1.5 rounded-md text-sm font-medium transition-colors no-underline"
+            style={{ textDecoration: 'none' }}
           >
             <LogOut className="w-4 h-4" />
             <span>Sign Out</span>
-          </div>
+          </a>
         </div>
       </motion.div>
 
