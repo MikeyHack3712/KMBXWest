@@ -185,6 +185,8 @@ Changelog:
 - July 17, 2025. Redesigned footer to be elegant and minimal with clean layout, essential navigation, and consistent styling
 - July 17, 2025. Enhanced gallery page with premium design - floating backgrounds, elegant cards, hover animations, and tempting visual effects
 - July 17, 2025. Updated gallery page text colors from blue to brown/amber tones for consistent branding
+- July 17, 2025. Revised all website content to reflect KMBX's role as project management team rather than home owners/builders
+- July 17, 2025. Updated gallery page text colors from blue to brown/amber tones for consistent branding
 ```
 
 ## User Preferences

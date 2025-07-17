@@ -57,7 +57,7 @@ const Gallery = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            Discover our stunning collection of modular homes where timeless architectural elegance meets innovative construction techniques.
+            Explore a curated showcase of modular home projects where timeless architectural elegance meets innovative construction techniques.
           </motion.p>
 
           <motion.div
@@ -183,7 +183,7 @@ const Gallery = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.9 }}
             >
-              Each home represents a perfect harmony of traditional architectural beauty and cutting-edge modular innovation. Click any image to explore the intricate details that make these homes exceptional.
+              Each project showcases a perfect harmony of traditional architectural beauty and cutting-edge modular innovation. Click any image to explore the intricate details that make these home projects exceptional.
             </motion.p>
             
             <motion.div 
@@ -193,7 +193,7 @@ const Gallery = () => {
               transition={{ duration: 0.8, delay: 1.1 }}
             >
               <div className="text-lg font-semibold text-amber-800">
-                {homes.length} Homes in Collection
+                {homes.length} Project Showcases
               </div>
               <div className="hidden sm:block w-1 h-1 bg-gray-400 rounded-full"></div>
               <div className="text-lg font-semibold text-yellow-800">

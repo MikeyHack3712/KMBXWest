@@ -137,7 +137,7 @@ const Homes = () => {
               Beautiful Homes, Beautifully Built
             </h1>
             <p className="text-xl text-gray-800 max-w-3xl mx-auto">
-              Explore our collection of modular homes that look and feel like traditional homes - from charming cottages to luxury estates
+              Explore a showcase of modular home projects that look and feel like traditional homes - from charming cottages to luxury estates
             </p>
           </motion.div>
 
