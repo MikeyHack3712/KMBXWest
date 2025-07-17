@@ -46,7 +46,7 @@ const Gallery = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="inline-block"
           >
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-br from-gray-900 via-blue-800 to-indigo-900 bg-clip-text text-transparent mb-8 leading-tight">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-br from-gray-900 via-amber-800 to-yellow-900 bg-clip-text text-transparent mb-8 leading-tight">
               Home Gallery
             </h1>
           </motion.div>
@@ -67,15 +67,15 @@ const Gallery = () => {
             transition={{ duration: 0.8, delay: 0.6 }}
           >
             <span className="flex items-center">
-              <div className="w-2 h-2 bg-blue-500 rounded-full mr-2"></div>
+              <div className="w-2 h-2 bg-amber-600 rounded-full mr-2"></div>
               {homes.length} Unique Designs
             </span>
             <span className="flex items-center">
-              <div className="w-2 h-2 bg-indigo-500 rounded-full mr-2"></div>
+              <div className="w-2 h-2 bg-yellow-700 rounded-full mr-2"></div>
               Traditional Styles
             </span>
             <span className="flex items-center">
-              <div className="w-2 h-2 bg-sky-500 rounded-full mr-2"></div>
+              <div className="w-2 h-2 bg-orange-600 rounded-full mr-2"></div>
               Modern Construction
             </span>
           </motion.div>
@@ -154,7 +154,7 @@ const Gallery = () => {
                 </div>
 
                 {/* Premium Border Glow */}
-                <div className="absolute inset-0 rounded-2xl ring-1 ring-white/20 group-hover:ring-2 group-hover:ring-blue-300/50 transition-all duration-500"></div>
+                <div className="absolute inset-0 rounded-2xl ring-1 ring-white/20 group-hover:ring-2 group-hover:ring-amber-300/50 transition-all duration-500"></div>
               </div>
             </motion.div>
           ))}
@@ -170,7 +170,7 @@ const Gallery = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-white/60 via-blue-50/80 to-indigo-50/60 rounded-3xl backdrop-blur-xl border border-white/30 shadow-xl"></div>
           <div className="relative z-10 px-8">
             <motion.h2 
-              className="text-4xl md:text-5xl font-bold bg-gradient-to-br from-gray-900 to-blue-800 bg-clip-text text-transparent mb-6"
+              className="text-4xl md:text-5xl font-bold bg-gradient-to-br from-gray-900 to-amber-800 bg-clip-text text-transparent mb-6"
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, delay: 0.7 }}
@@ -192,15 +192,15 @@ const Gallery = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1.1 }}
             >
-              <div className="text-lg font-semibold text-blue-800">
+              <div className="text-lg font-semibold text-amber-800">
                 {homes.length} Homes in Collection
               </div>
               <div className="hidden sm:block w-1 h-1 bg-gray-400 rounded-full"></div>
-              <div className="text-lg font-semibold text-indigo-800">
+              <div className="text-lg font-semibold text-yellow-800">
                 Traditional Architecture
               </div>
               <div className="hidden sm:block w-1 h-1 bg-gray-400 rounded-full"></div>
-              <div className="text-lg font-semibold text-sky-800">
+              <div className="text-lg font-semibold text-orange-800">
                 Modern Efficiency
               </div>
             </motion.div>
