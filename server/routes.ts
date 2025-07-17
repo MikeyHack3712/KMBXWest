@@ -44,7 +44,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
         });
 
         // Set session cookie
-        console.log('Setting session cookie:', session.id);
         res.cookie('demo_session', session.id, {
           httpOnly: true,
           secure: false, // Set to false for development
@@ -98,22 +97,17 @@ export async function registerRoutes(app: Express): Promise<Server> {
   app.get("/api/auth/me", async (req, res) => {
     try {
       const sessionId = req.cookies.demo_session;
-      console.log('Checking session ID:', sessionId);
       if (!sessionId) {
-        console.log('No session ID found in cookies');
         return res.status(401).json({ success: false, message: "Not authenticated" });
       }
 
       const session = await storage.getSession(sessionId);
       if (!session) {
-        console.log('Session not found in database');
         return res.status(401).json({ success: false, message: "Invalid session" });
       }
-      console.log('Session found, checking expiration');
       
       // Check if session is expired
       if (session.expiresAt < new Date()) {
-        console.log('Session expired');
         await storage.deleteSession(sessionId);
         return res.status(401).json({ success: false, message: "Session expired" });
       }

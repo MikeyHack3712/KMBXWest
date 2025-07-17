@@ -76,23 +76,13 @@ export class DatabaseStorage implements IStorage {
   }
 
   async validateUser(username: string, password: string): Promise<User | undefined> {
-    console.log('Validating user:', username);
     const [user] = await db.select().from(users).where(eq(users.username, username));
     
-    if (!user) {
-      console.log('User not found');
-      return undefined;
-    }
-    
-    if (!user.isActive) {
-      console.log('User is not active');
+    if (!user || !user.isActive) {
       return undefined;
     }
 
-    console.log('Comparing passwords...');
     const isValidPassword = await bcrypt.compare(password, user.password);
-    console.log('Password valid:', isValidPassword);
-    
     return isValidPassword ? user : undefined;
   }
 
