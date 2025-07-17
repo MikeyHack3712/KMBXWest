@@ -101,7 +101,7 @@ const Contact = () => {
             className="text-center"
           >
             <CheckCircle className="h-16 w-16 text-green-600 mx-auto mb-6" />
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">Thank You!</h1>
+            <h1 className="text-4xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-4">Thank You!</h1>
             <p className="text-xl text-gray-600 mb-8">
               Your message has been sent successfully. We'll get back to you within 24 hours.
             </p>
@@ -127,7 +127,7 @@ const Contact = () => {
       >
         {/* Header */}
         <motion.div variants={itemVariants} className="text-center mb-16">
-          <h1 className="text-5xl font-bold text-gray-900 mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h1 className="text-5xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Get In Touch
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -141,7 +141,7 @@ const Contact = () => {
           <motion.div variants={itemVariants}>
             <Card className="shadow-lg border-0 bg-white/80 backdrop-blur-sm">
               <CardHeader>
-                <CardTitle className="text-2xl font-semibold text-gray-900">Send Us a Message</CardTitle>
+                <CardTitle className="text-2xl font-semibold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent">Send Us a Message</CardTitle>
                 <CardDescription>
                   Fill out the form below and we'll get back to you as soon as possible.
                 </CardDescription>

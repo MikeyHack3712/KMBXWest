@@ -34,7 +34,7 @@ const About = () => {
               <span className="text-earth-primary font-medium">Your Dream. Our Expertise.</span>
             </motion.div>
             
-            <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-6 leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Meet the <span className="bg-gradient-to-r from-earth-primary to-earth-secondary bg-clip-text text-transparent">KMBX West</span> Team
             </h1>
             
@@ -60,7 +60,7 @@ const About = () => {
               <Shield className="w-5 h-5 text-earth-primary" />
               <span className="text-earth-primary font-medium">Your Journey Starts Here</span>
             </div>
-            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+            <h2 className="text-3xl md:text-5xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-6" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
               Why We Exist: <span className="text-earth-primary">For You</span>
             </h2>
           </motion.div>
@@ -82,7 +82,7 @@ const About = () => {
                     <Heart className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-bold text-gray-900 mb-2">Built Around You</h3>
+                    <h3 className="text-2xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-2">Built Around You</h3>
                     <p className="text-lg text-gray-700 leading-relaxed">
                       Whether you're a <strong>new homeowner</strong>, business owner, developer, church, or governmental entity — the KMBX West team exists to serve <strong className="text-earth-primary">YOU</strong>.
                     </p>
@@ -100,7 +100,7 @@ const About = () => {
                     <Award className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-bold text-gray-900 mb-2">60+ Years of Mastery</h3>
+                    <h3 className="text-2xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-2">60+ Years of Mastery</h3>
                     <p className="text-lg text-gray-700 leading-relaxed">
                       Our combined expertise spans <strong>every facet</strong> of real estate: construction, development, consultation, finance, legal, and sales.
                     </p>

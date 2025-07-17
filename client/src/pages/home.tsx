@@ -17,7 +17,7 @@ const Home = () => {
                 </svg>
               </div>
               
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+              <h2 className="text-2xl md:text-3xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-4" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
                 A Rich History of Innovation
               </h2>
               

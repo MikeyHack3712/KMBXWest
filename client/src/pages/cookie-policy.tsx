@@ -71,7 +71,7 @@ const CookiePolicy = () => {
             <span className="text-earth-primary font-medium">Cookie Information</span>
           </div>
           
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
+          <h1 className="text-4xl md:text-6xl font-bold bg-gradient-to-br from-amber-800 to-yellow-900 bg-clip-text text-transparent mb-6 leading-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
             Cookie Policy
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
