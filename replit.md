@@ -181,6 +181,7 @@ Changelog:
 - July 17, 2025. Updated portal credentials: username changed to "kmbxwest", password "portal2025", removed credential preview from login page
 - July 17, 2025. Completely rebuilt gallery page to match professional grid layout reference design with clean 4-column responsive grid
 - July 17, 2025. Removed all chat functionality including AI chatbot, smart chatbot, live chat widget, and OpenAI integration per user request
+- July 17, 2025. Updated all phone numbers throughout website to 800 315 0242
 ```
 
 ## User Preferences

@@ -157,8 +157,8 @@ const TermsOfService = () => {
                 legal@kmbxwest.com
               </a>
               <div className="hidden md:block w-1 h-1 bg-white/40 rounded-full"></div>
-              <a href="tel:+15551234567" className="text-white hover:text-white/80 transition-colors">
-                (555) 123-4567
+              <a href="tel:+18003150242" className="text-white hover:text-white/80 transition-colors">
+                (800) 315-0242
               </a>
             </div>
           </div>

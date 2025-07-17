@@ -177,7 +177,7 @@ const AppointmentForm = ({ isOpen, onClose }: AppointmentFormProps) => {
                   <FormItem>
                     <FormLabel>Phone (Optional)</FormLabel>
                     <FormControl>
-                      <Input type="tel" placeholder="(555) 123-4567" {...field} />
+                      <Input type="tel" placeholder="(800) 315-0242" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>

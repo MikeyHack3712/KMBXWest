@@ -63,7 +63,7 @@ const Footer = () => {
   ];
 
   const contactInfo = [
-    { icon: Phone, label: 'Call Us', value: '(555) 123-4567' },
+    { icon: Phone, label: 'Call Us', value: '(800) 315-0242' },
     { icon: Mail, label: 'Email', value: 'info@kmbxwest.com' },
     { icon: MapPin, label: 'Location', value: 'Serving Nationwide' }
   ];

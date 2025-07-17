@@ -290,7 +290,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm font-medium text-gray-900">Phone</p>
-                    <p className="text-sm text-gray-600">(555) 123-4567</p>
+                    <p className="text-sm text-gray-600">(800) 315-0242</p>
                   </div>
                 </div>
 
