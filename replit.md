@@ -185,7 +185,6 @@ Changelog:
 - July 17, 2025. Redesigned footer to be elegant and minimal with clean layout, essential navigation, and consistent styling
 - July 17, 2025. Enhanced gallery page with premium design - floating backgrounds, elegant cards, hover animations, and tempting visual effects
 - July 17, 2025. Updated gallery page text colors from blue to brown/amber tones for consistent branding
-- July 17, 2025. Updated all main page titles across the website to use appealing brown gradient colors (amber-800 to yellow-900) instead of black text
 ```
 
 ## User Preferences
