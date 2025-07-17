@@ -20,8 +20,7 @@ import TermsOfService from "@/pages/terms-of-service";
 import CookiePolicy from "@/pages/cookie-policy";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
-import LiveChatWidget from "@/components/live-chat-widget";
-import SmartChatbot from "@/components/smart-chatbot";
+
 import ScrollToTop from "@/components/scroll-to-top";
 import LoginPage from "@/pages/login";
 import { useAuth } from "@/hooks/useAuth";
@@ -83,7 +82,7 @@ function App() {
             <Router />
           </main>
           <Footer />
-          <SmartChatbot />
+
           <ScrollToTop />
           <Toaster />
         </div>

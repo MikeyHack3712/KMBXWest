@@ -3,7 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertNewsletterSchema, insertAppointmentSchema, insertContactSchema } from "@shared/schema";
 import { z } from "zod";
-import { generateChatResponse } from "./openai";
+
 import { 
   sanitizeInput, 
   emailValidation, 
@@ -307,28 +307,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Chat endpoint for AI chatbot
-  app.post("/api/chat", async (req, res) => {
-    try {
-      const { messages } = req.body;
-      
-      if (!messages || !Array.isArray(messages)) {
-        return res.status(400).json({ 
-          success: false, 
-          message: "Messages array is required" 
-        });
-      }
 
-      const response = await generateChatResponse(messages);
-      res.json({ success: true, response });
-    } catch (error) {
-      console.error("Chat API error:", error);
-      res.status(500).json({ 
-        success: false, 
-        message: "Failed to generate chat response" 
-      });
-    }
-  });
 
   const httpServer = createServer(app);
   return httpServer;
