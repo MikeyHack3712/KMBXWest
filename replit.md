@@ -1,60 +1,80 @@
-# KMBX West - Modular Housing Platform
+# Overview
 
-## Overview
-KMBX West is a full-stack web application for showcasing and managing modular homes, serving as a digital storefront for a modular housing company. It features home galleries, contact forms, newsletter subscriptions, and appointment scheduling, aiming to provide a modern user experience with a focus on design aesthetics and project management services. The business vision is to highlight modular building as a technological advantage in construction, offering professional project management expertise.
+KMBX West is a full-stack modular housing platform that serves as a digital showcase for a modular home company. The application functions as a visual-first experience, de-emphasizing pricing in favor of architectural beauty and design aesthetics. Built with React and Express, it features comprehensive home galleries, contact management, appointment scheduling, and a complete authentication system for client demos.
 
-## User Preferences
+The platform showcases various architectural styles including suburban, craftsman, farmhouse, contemporary, and luxury homes, with detailed specifications and high-quality imagery. The system supports both modular and container home types across different categories (studio, family, luxury, commercial) and sizes.
+
+# User Preferences
+
 Preferred communication style: Simple, everyday language.
-Company branding: KMBX West (shortened from KMBX West Homes per user request)
 
-## System Architecture
-The application is structured as a monorepo, separating client and server code.
+# System Architecture
 
-**Technical Stack:**
--   **Frontend**: React 18 with TypeScript, Wouter for routing, TanStack Query for state management, shadcn/ui (Radix UI) for UI components, Tailwind CSS for styling, Framer Motion for animations, and React Hook Form with Zod for forms.
--   **Backend**: Express.js with TypeScript, Drizzle ORM for PostgreSQL database interactions, and Zod for shared validation schemas.
--   **Database**: PostgreSQL with Drizzle ORM.
--   **Build System**: Vite for frontend, esbuild for backend production bundling.
+## Frontend Architecture
+- **Framework**: React 18 with TypeScript for type safety
+- **Routing**: Wouter for lightweight client-side routing
+- **State Management**: TanStack Query for server state with caching and optimistic updates
+- **UI Components**: shadcn/ui built on Radix UI primitives for accessibility
+- **Styling**: Tailwind CSS with custom earth-tone and tech-blue color schemes
+- **Animations**: Framer Motion for smooth transitions and micro-interactions
+- **Build System**: Vite for fast development and optimized production builds
 
-**Core Architectural Decisions:**
--   **Monorepo Structure**: Facilitates cohesive development between frontend and backend.
--   **Component-Based UI**: Utilizes shadcn/ui on Radix UI primitives for accessible and modern components.
--   **Server State Management**: TanStack Query for efficient data fetching, caching, and optimistic UI updates.
--   **Type Safety**: End-to-end type safety achieved with TypeScript and Zod schemas shared between client and server.
--   **Responsive Design**: Tailwind CSS and responsive grid layouts ensure adaptability across devices.
--   **Visual-First Approach**: The design emphasizes visual showcases of homes and architectural styles, de-emphasizing pricing upfront.
--   **Branding Consistency**: Consistent blue and earth-toned color themes (blue for interactive elements, earth tones for footer/gallery text) are applied throughout, with a subtle blue sky background.
--   **Navigation**: Smart navigation hides on scroll down and reappears on scroll up; dedicated consultation page.
--   **Security**: Implementation of Helmet.js, rate limiting, input validation/sanitization, security headers, and error handling for production readiness.
+## Backend Architecture
+- **Framework**: Express.js with TypeScript
+- **Database ORM**: Drizzle ORM for type-safe database operations
+- **Validation**: Zod schemas shared between client and server for end-to-end type safety
+- **Security**: Comprehensive security middleware including Helmet.js, rate limiting, input sanitization, and CSRF protection
+- **Session Management**: PostgreSQL-backed sessions with secure cookie handling
+- **Error Handling**: Centralized error handling with structured responses
 
-**Key Features:**
--   Home gallery with filtering by architectural style.
--   Detailed home information modals.
--   Contact forms and newsletter subscriptions.
--   Appointment/Consultation scheduling system.
--   Image enlargement functionality in gallery with modal popups.
--   Legal pages: Privacy Policy, Terms of Service, Cookie Policy.
+## Data Storage Solutions
+- **Primary Database**: PostgreSQL with connection pooling via Neon serverless
+- **Schema Management**: Drizzle Kit for migrations and schema evolution
+- **Data Models**: Users, contacts, newsletter subscriptions, appointments, and sessions
+- **Caching Strategy**: TanStack Query provides client-side caching with automatic invalidation
 
-**Data Management:**
--   Manages Users (authentication system prepared), Contacts, Newsletter Subscriptions, and Appointments.
--   Optimistic updates and automatic cache invalidation for responsive UI.
+## Authentication & Authorization
+- **Session-Based Auth**: Secure session management with PostgreSQL storage
+- **Password Security**: bcryptjs for password hashing with salt rounds
+- **Role-Based Access**: Support for admin, client, and demo user roles
+- **Demo Portal**: Dedicated authentication flow for client demonstrations
+- **Session Security**: HTTP-only cookies, secure flags, and proper expiration handling
 
-## External Dependencies
+## Design Patterns
+- **Monorepo Structure**: Unified codebase with shared TypeScript types and validation schemas
+- **Component Composition**: Reusable UI components with consistent prop interfaces
+- **Server State Management**: Optimistic updates and automatic cache invalidation for responsive UX
+- **Progressive Enhancement**: Mobile-first responsive design with graceful degradation
+- **Visual-First Approach**: Emphasis on architectural beauty over commercial messaging
 
-**Core Libraries:**
--   `@neondatabase/serverless`: PostgreSQL connection.
--   `drizzle-orm`: Type-safe ORM for PostgreSQL.
--   `@tanstack/react-query`: Server state management.
--   `framer-motion`: Animation library.
--   `wouter`: Lightweight React router.
+# External Dependencies
 
-**UI/Styling Libraries:**
--   `@radix-ui/*`: Accessible component primitives.
--   `tailwindcss`: Utility-first CSS framework.
--   `class-variance-authority`: Component variant management.
--   `react-hook-form`: Form state management.
+## Core Infrastructure
+- **Database**: Neon PostgreSQL serverless with connection pooling
+- **Build & Development**: Vite development server with hot module replacement
+- **Image Hosting**: Unsplash integration for high-quality home imagery
 
-**Development Tools:**
--   `vite`: Build tool and development server.
--   `typescript`: Type checking.
--   `tsx`: TypeScript execution for server.
+## Authentication Libraries
+- **bcryptjs**: Password hashing and verification
+- **express-session**: Session management middleware
+- **connect-pg-simple**: PostgreSQL session store
+
+## UI & Experience Libraries
+- **@radix-ui/**: Complete suite of accessible UI primitives
+- **framer-motion**: Animation and gesture library
+- **tailwindcss**: Utility-first CSS framework
+- **lucide-react**: Icon library with consistent styling
+
+## Development & Security
+- **typescript**: Static typing across the full stack
+- **drizzle-orm**: Type-safe database queries and migrations
+- **helmet**: Security headers and protection
+- **express-rate-limit**: DDoS protection and rate limiting
+- **express-validator**: Input validation and sanitization
+
+## Form & Data Management
+- **react-hook-form**: Performant form handling with validation
+- **@hookform/resolvers**: Zod integration for form validation
+- **@tanstack/react-query**: Server state management and caching
+
+The application is production-ready with comprehensive security measures, legal compliance pages (Privacy Policy, Terms of Service, Cookie Policy), and optimized performance for both development and production environments.
