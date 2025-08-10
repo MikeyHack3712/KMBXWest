@@ -3,9 +3,9 @@ import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { Menu, X, ChevronDown, LogOut } from 'lucide-react';
 import { useScrollPosition } from '@/lib/hooks';
-
+import { useAuth } from '@/hooks/useAuth';
 import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
 
 const Navigation = () => {
@@ -14,7 +14,7 @@ const Navigation = () => {
   const scrollPosition = useScrollPosition();
   const [lastScrollY, setLastScrollY] = useState(0);
   const [isVisible, setIsVisible] = useState(true);
-
+  const { logout } = useAuth();
 
   const navItems = [
     { href: '/', label: 'Home' },
@@ -143,7 +143,22 @@ const Navigation = () => {
                 ))}
               </DropdownMenuContent>
             </DropdownMenu>
-
+            
+            {/* Logout Button */}
+            <button
+              onClick={() => {
+                document.cookie = 'demo_session=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; SameSite=Lax';
+                fetch('/api/auth/logout', { method: 'POST', credentials: 'include' })
+                  .finally(() => {
+                    window.location.href = '/';
+                  });
+              }}
+              className="flex items-center space-x-1 text-gray-900 hover:text-gray-700 transition-colors duration-300 font-bold cursor-pointer bg-red-100 hover:bg-red-200 px-3 py-1 rounded-md border border-red-300"
+              style={{ textShadow: '2px 2px 4px rgba(255, 255, 255, 0.8)' }}
+            >
+              <LogOut className="h-4 w-4" />
+              <span>Logout</span>
+            </button>
           </div>
 
 
