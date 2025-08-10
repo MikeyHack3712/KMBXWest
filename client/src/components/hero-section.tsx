@@ -14,13 +14,7 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       {/* Background Image with Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700">
-        <img 
-          src="/attached_assets/IMG_3845_1754853803952.JPG" 
-          alt="Modern modular home exterior" 
-          className="w-full h-full object-cover opacity-40"
-        />
-      </div>
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700 hero-bg-home opacity-40"></div>
 
       {/* Content */}
       <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">

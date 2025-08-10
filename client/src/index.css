@@ -72,6 +72,14 @@
   }
 }
 
+/* Custom hero background for home page */
+.hero-bg-home {
+  background-image: url('IMG_3845.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 @layer utilities {
   .earth-primary {
     color: var(--earth-primary);
