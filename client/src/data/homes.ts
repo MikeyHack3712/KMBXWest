@@ -18,6 +18,25 @@ export interface HomeData {
 }
 
 export const homes: HomeData[] = [
+  // FEATURED PROJECT - HERO HOME
+  {
+    id: 'm0',
+    name: 'Contemporary Modular Showcase',
+    description: 'Modern two-story modular home featuring expansive glass walls, warm wood accents, and contemporary architectural design with outdoor living spaces.',
+    type: 'modular',
+    category: 'luxury',
+    architecturalStyle: 'contemporary',
+    size: 'large',
+    price: 285000,
+    bedrooms: 4,
+    bathrooms: 3,
+    squareFeet: 2200,
+    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    features: ['Floor-to-Ceiling Windows', 'Outdoor Decking', 'Modern Open Plan', 'Integrated Landscaping', 'Energy-Efficient Design'],
+    deliveryTime: '16-20 weeks',
+    energyRating: 'A+',
+    customizable: true
+  },
   // SUBURBAN TRADITIONAL HOMES
   {
     id: 'm1',
