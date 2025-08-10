@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Clock, Home, Leaf, ChevronDown } from 'lucide-react';
 import { Link } from 'wouter';
 import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
+import heroImage from '@assets/modern-home-hero.jpg';
 
 const HeroSection = () => {
   const benefits = [
@@ -14,7 +15,11 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       {/* Background Image with Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-gray-700 hero-bg-home opacity-40"></div>
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroImage})` }}
+      ></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-black/60"></div>
 
       {/* Content */}
       <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
