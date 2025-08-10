@@ -22,8 +22,6 @@ import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 
 import ScrollToTop from "@/components/scroll-to-top";
-import LoginPage from "@/pages/login";
-import { useAuth } from "@/hooks/useAuth";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 
 function Router() {
@@ -50,28 +48,6 @@ function Router() {
 
 function App() {
   useScrollToTop();
-  const { isAuthenticated, isLoading } = useAuth();
-
-  if (isLoading) {
-    return (
-      <QueryClientProvider client={queryClient}>
-        <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 flex items-center justify-center">
-          <div className="text-center">
-            <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-            <p className="text-white text-lg">Loading...</p>
-          </div>
-        </div>
-      </QueryClientProvider>
-    );
-  }
-
-  if (!isAuthenticated) {
-    return (
-      <QueryClientProvider client={queryClient}>
-        <LoginPage onLogin={() => window.location.reload()} />
-      </QueryClientProvider>
-    );
-  }
   
   return (
     <QueryClientProvider client={queryClient}>

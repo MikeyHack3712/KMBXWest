@@ -1,14 +1,7 @@
 import { 
-  users, 
-  sessions,
   contacts, 
   newsletterSubscriptions, 
   appointments, 
-  type User, 
-  type InsertUser, 
-  type LoginUser,
-  type Session,
-  type InsertSession,
   type Contact, 
   type InsertContact, 
   type NewsletterSubscription, 
@@ -18,21 +11,8 @@ import {
 } from "@shared/schema";
 import { db } from "./db";
 import { eq } from "drizzle-orm";
-import bcrypt from "bcryptjs";
-import crypto from "crypto";
 
 export interface IStorage {
-  // User management
-  getUser(id: number): Promise<User | undefined>;
-  getUserByUsername(username: string): Promise<User | undefined>;
-  createUser(user: InsertUser): Promise<User>;
-  validateUser(username: string, password: string): Promise<User | undefined>;
-  
-  // Session management
-  createSession(session: InsertSession): Promise<Session>;
-  getSession(sessionId: string): Promise<Session | undefined>;
-  deleteSession(sessionId: string): Promise<void>;
-  
   // Contact management
   createContact(contact: InsertContact): Promise<Contact>;
   getContacts(): Promise<Contact[]>;
@@ -51,72 +31,6 @@ export interface IStorage {
 
 // Database storage implementation
 export class DatabaseStorage implements IStorage {
-  async getUser(id: number): Promise<User | undefined> {
-    const [user] = await db.select().from(users).where(eq(users.id, id));
-    return user || undefined;
-  }
-
-  async getUserByUsername(username: string): Promise<User | undefined> {
-    const [user] = await db.select().from(users).where(eq(users.username, username));
-    return user || undefined;
-  }
-
-  async createUser(insertUser: InsertUser): Promise<User> {
-    // Hash password before storing
-    const hashedPassword = await bcrypt.hash(insertUser.password, 10);
-    
-    const [user] = await db
-      .insert(users)
-      .values({
-        ...insertUser,
-        password: hashedPassword
-      })
-      .returning();
-    return user;
-  }
-
-  async validateUser(username: string, password: string): Promise<User | undefined> {
-    const [user] = await db.select().from(users).where(eq(users.username, username));
-    
-    if (!user || !user.isActive) {
-      return undefined;
-    }
-
-    const isValidPassword = await bcrypt.compare(password, user.password);
-    return isValidPassword ? user : undefined;
-  }
-
-  async createSession(insertSession: InsertSession): Promise<Session> {
-    const sessionId = crypto.randomUUID();
-    const [session] = await db
-      .insert(sessions)
-      .values({
-        ...insertSession,
-        id: sessionId
-      })
-      .returning();
-    return session;
-  }
-
-  async getSession(sessionId: string): Promise<Session | undefined> {
-    const [session] = await db.select().from(sessions).where(eq(sessions.id, sessionId));
-    
-    if (!session) {
-      return undefined;
-    }
-
-    // Check if session is expired
-    if (session.expiresAt < new Date()) {
-      await this.deleteSession(sessionId);
-      return undefined;
-    }
-
-    return session;
-  }
-
-  async deleteSession(sessionId: string): Promise<void> {
-    await db.delete(sessions).where(eq(sessions.id, sessionId));
-  }
 
   async createContact(insertContact: InsertContact): Promise<Contact> {
     const [contact] = await db
