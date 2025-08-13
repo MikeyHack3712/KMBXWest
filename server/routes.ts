@@ -40,7 +40,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         const { username, password } = req.body;
 
         // Demo credentials
-        if (username === 'demo' && password === 'password') {
+        if (username === 'kmbxwest' && password === 'portal2025') {
           // Set session
           (req.session as any).authenticated = true;
           (req.session as any).username = username;
