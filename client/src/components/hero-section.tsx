@@ -73,12 +73,12 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <div>Modern. Traditional. Efficient.</div>
+          <div>Modern. Traditional. Efficient</div>
           <span className="text-gradient font-extrabold" style={{ 
             textShadow: '0 2px 4px rgba(0,0,0,0.3), 0 0 20px rgba(184,134,11,0.5)',
             filter: 'brightness(1.3) contrast(1.2)',
             position: 'relative'
-          }}>Forever Homes.</span>
+          }}>Forever Homes</span>
         </motion.h1>
         
         <motion.p 
