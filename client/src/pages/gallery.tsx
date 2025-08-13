@@ -43,57 +43,13 @@ const Gallery = () => {
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pt-32">
-        {/* Spectacular Page Header */}
+        {/* Elegant Page Header */}
         <motion.div 
-          className="text-center mb-20 relative"
+          className="text-center mb-20"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          {/* Floating Particles */}
-          <div className="absolute inset-0 overflow-hidden pointer-events-none">
-            <motion.div
-              className="absolute top-0 left-1/4 w-2 h-2 bg-amber-300 rounded-full"
-              animate={{
-                y: [0, -20, 0],
-                x: [0, 10, 0],
-                opacity: [0.3, 1, 0.3]
-              }}
-              transition={{
-                duration: 4,
-                repeat: Infinity,
-                ease: "easeInOut"
-              }}
-            />
-            <motion.div
-              className="absolute top-10 right-1/3 w-1 h-1 bg-orange-400 rounded-full"
-              animate={{
-                y: [0, -30, 0],
-                x: [0, -15, 0],
-                opacity: [0.4, 1, 0.4]
-              }}
-              transition={{
-                duration: 5,
-                repeat: Infinity,
-                ease: "easeInOut",
-                delay: 1
-              }}
-            />
-            <motion.div
-              className="absolute top-5 left-2/3 w-1.5 h-1.5 bg-yellow-300 rounded-full"
-              animate={{
-                y: [0, -25, 0],
-                x: [0, 8, 0],
-                opacity: [0.5, 1, 0.5]
-              }}
-              transition={{
-                duration: 3.5,
-                repeat: Infinity,
-                ease: "easeInOut",
-                delay: 2
-              }}
-            />
-          </div>
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
