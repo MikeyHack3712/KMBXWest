@@ -186,10 +186,7 @@ const Gallery = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-amber-100/10 rounded-2xl pointer-events-none"></div>
                 <div className="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-white/5 rounded-2xl pointer-events-none"></div>
                 
-                {/* Premium Badge */}
-                <div className="absolute top-4 left-4 z-20 bg-gradient-to-r from-amber-600 to-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-500 transform -translate-y-2 group-hover:translate-y-0">
-                  {home.category.toUpperCase()}
-                </div>
+
                 
                 <div className="aspect-[4/3] overflow-hidden rounded-3xl relative">
                   {/* Shimmer Effect */}
@@ -237,10 +234,7 @@ const Gallery = () => {
                     <div className="w-4 h-4 border-2 border-white rounded-full animate-pulse"></div>
                   </div>
                   
-                  {/* Price Tag */}
-                  <div className="absolute top-4 left-4 bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-sm font-bold px-3 py-1 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-2 group-hover:translate-y-0">
-                    ${(home.price / 1000).toFixed(0)}K
-                  </div>
+
                 </div>
 
                 {/* Enhanced Border Effects */}
