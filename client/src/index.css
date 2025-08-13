@@ -253,12 +253,12 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, #d4af37, #ffd700, #ffed4e, #f9ca24);
+    background: linear-gradient(135deg, #b8860b, #daa520, #cd853f, #d2b48c);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     filter: brightness(1.2) contrast(1.1);
-    text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+    text-shadow: 0 0 20px rgba(184, 134, 11, 0.4);
     position: relative;
   }
   
@@ -268,7 +268,7 @@
     top: 0;
     left: 0;
     z-index: -1;
-    background: linear-gradient(135deg, #d4af37, #ffd700, #ffed4e, #f9ca24);
+    background: linear-gradient(135deg, #b8860b, #daa520, #cd853f, #d2b48c);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

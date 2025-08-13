@@ -75,7 +75,7 @@ const HeroSection = () => {
         >
           Modern Traditional and Efficient.<br/>
           <span className="text-gradient font-extrabold" style={{ 
-            textShadow: '0 2px 4px rgba(0,0,0,0.3), 0 0 20px rgba(212,175,55,0.5)',
+            textShadow: '0 2px 4px rgba(0,0,0,0.3), 0 0 20px rgba(184,134,11,0.5)',
             filter: 'brightness(1.3) contrast(1.2)',
             position: 'relative'
           }}>Forever Homes.</span>
