@@ -14,7 +14,7 @@ const Process = () => {
     },
     {
       step: "03",
-      title: "Fabricator Selection", 
+      title: "Licensed Modular Builder", 
       content: "We will advise, determine, and select a licensed Fabricator in the Modular building industry, that best fits the needs and desires associated with your specific project"
     },
     {
