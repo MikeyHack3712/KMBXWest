@@ -79,7 +79,7 @@ const GallerySection = () => {
             <Button
               key={filter.id}
               onClick={() => setActiveFilter(filter.id)}
-              className={`px-6 py-3 rounded-full font-medium transition-all duration-300 hover:shadow-lg ${
+              className={`px-6 py-3 rounded-full font-medium ${
                 activeFilter === filter.id
                   ? 'bg-earth-primary text-white'
                   : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
@@ -100,12 +100,12 @@ const GallerySection = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
-              <Card className="overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group">
+              <Card className="overflow-hidden group">
                 <div className="relative overflow-hidden">
                   <img 
                     src={home.image} 
                     alt={home.name}
-                    className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110"
+                    className="w-full h-64 object-cover"
                   />
                   <div className="absolute top-4 left-4">
                     <Badge className={`${getCategoryColor(home.category)} text-white`}>
@@ -138,7 +138,7 @@ const GallerySection = () => {
                     </span>
                   </div>
                   <Button 
-                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium hover:shadow-lg transition-all duration-300 group"
+                    className="w-full bg-gradient-to-r from-earth-primary to-earth-secondary text-white py-3 rounded-xl font-medium group"
                     onClick={() => setSelectedHome(home)}
                   >
                     View Details
