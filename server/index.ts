@@ -3,7 +3,7 @@ import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
 import rateLimit from "express-rate-limit";
 import helmet from "helmet";
-import { validateEnvironment, securityHeaders, securityLogger } from "./security";
+import { validateEnvironment, securityHeaders, securityLogger, preventSQLInjection, csrfProtection } from "./security";
 import session from 'express-session';
 import cookieParser from 'cookie-parser';
 
@@ -30,23 +30,30 @@ app.use(helmet({
   crossOriginEmbedderPolicy: false // Allow YouTube embeds
 }));
 
-// Rate limiting
+// Production-ready rate limiting
+const isProduction = process.env.NODE_ENV === 'production';
+
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 1000, // limit each IP to 1000 requests per windowMs (increased for development)
+  max: isProduction ? 300 : 1000, // Stricter limits in production
   message: {
     error: "Too many requests from this IP, please try again later."
   },
   standardHeaders: true,
   legacyHeaders: false,
+  skip: (req) => {
+    // Skip rate limiting for static assets in development
+    return !isProduction && (req.path.includes('.') || req.path.startsWith('/assets'));
+  }
 });
 
 const apiLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 500, // limit each IP to 500 API requests per windowMs (increased for development)
+  max: isProduction ? 100 : 500, // Much stricter API limits in production
   message: {
     error: "Too many API requests from this IP, please try again later."
-  }
+  },
+  skipSuccessfulRequests: true // Don't count successful requests
 });
 
 app.use(limiter);
@@ -56,21 +63,25 @@ app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: false, limit: '10mb' }));
 app.use(cookieParser());
 
-// Session middleware for demo portal
+// Session middleware with enhanced security
 app.use(session({
   secret: process.env.SESSION_SECRET || 'demo-secret-key-change-in-production',
   resave: false,
   saveUninitialized: false,
+  name: 'sessionId', // Don't use default session name
   cookie: {
     secure: process.env.NODE_ENV === 'production',
     httpOnly: true,
-    maxAge: 24 * 60 * 60 * 1000 // 24 hours
+    maxAge: 24 * 60 * 60 * 1000, // 24 hours
+    sameSite: process.env.NODE_ENV === 'production' ? 'strict' : 'lax'
   }
 }));
 
 // Additional security middleware
 app.use(securityHeaders);
 app.use(securityLogger);
+app.use(preventSQLInjection);
+app.use(csrfProtection);
 
 app.use((req, res, next) => {
   const start = Date.now();

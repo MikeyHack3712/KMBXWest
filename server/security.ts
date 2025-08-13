@@ -1,5 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
 import { body, validationResult, ValidationChain } from 'express-validator';
+import crypto from 'crypto';
+import rateLimit from 'express-rate-limit';
 
 // Input sanitization middleware
 export const sanitizeInput = (validations: ValidationChain[]) => {
@@ -61,6 +63,18 @@ export const validateEnvironment = () => {
   if (missingVars.length > 0) {
     throw new Error(`Missing required environment variables: ${missingVars.join(', ')}`);
   }
+
+  // Validate production environment settings
+  if (process.env.NODE_ENV === 'production') {
+    const productionVars = ['SESSION_SECRET'];
+    const missingProdVars = productionVars.filter(varName => 
+      !process.env[varName] || process.env[varName] === 'demo-secret-key-change-in-production'
+    );
+    
+    if (missingProdVars.length > 0) {
+      console.warn(`⚠️  Production security warning: Set proper values for: ${missingProdVars.join(', ')}`);
+    }
+  }
 };
 
 // Security headers middleware
@@ -97,4 +111,89 @@ export const securityLogger = (req: Request, res: Response, next: NextFunction) 
   }
   
   next();
+};
+
+// SQL injection prevention middleware
+export const preventSQLInjection = (req: Request, res: Response, next: NextFunction) => {
+  const suspiciousPatterns = [
+    /(\b(ALTER|CREATE|DELETE|DROP|EXEC(UTE)?|INSERT|MERGE|SELECT|UNION|UPDATE)\b)/i,
+    /((\%27)|(\')|(--)|(\%23)|(\#))/i,
+    /(((\%3D)|(=))[^\n]*((\%27)|(\')|(--)|(\%23)|(#)))/i,
+    /(\/\*(.|\n)*\*\/)/i
+  ];
+
+  const checkForInjection = (value: string): boolean => {
+    return suspiciousPatterns.some(pattern => pattern.test(value));
+  };
+
+  const checkObject = (obj: any): boolean => {
+    for (const key in obj) {
+      if (typeof obj[key] === 'string' && checkForInjection(obj[key])) {
+        return true;
+      } else if (typeof obj[key] === 'object' && obj[key] !== null) {
+        if (checkObject(obj[key])) return true;
+      }
+    }
+    return false;
+  };
+
+  if (req.body && checkObject(req.body)) {
+    console.warn(`[SECURITY] SQL injection attempt blocked from ${req.ip}: ${JSON.stringify(req.body)}`);
+    return res.status(400).json({ 
+      success: false, 
+      message: 'Invalid input detected' 
+    });
+  }
+
+  next();
+};
+
+// CSRF protection middleware
+export const csrfProtection = (req: Request, res: Response, next: NextFunction) => {
+  // Skip CSRF for GET, HEAD, OPTIONS
+  if (['GET', 'HEAD', 'OPTIONS'].includes(req.method)) {
+    return next();
+  }
+
+  const origin = req.get('origin');
+  const host = req.get('host');
+
+  // In production, validate origin
+  if (process.env.NODE_ENV === 'production') {
+    const allowedOrigins = [
+      `https://${host}`,
+      `https://www.${host}`
+    ];
+
+    if (origin && !allowedOrigins.includes(origin)) {
+      console.warn(`[SECURITY] CSRF attempt blocked - Invalid origin: ${origin} for host: ${host}`);
+      return res.status(403).json({ 
+        success: false, 
+        message: 'Request origin not allowed' 
+      });
+    }
+  }
+
+  next();
+};
+
+// Data encryption utilities
+export const hashSensitiveData = (data: string): string => {
+  return crypto.createHash('sha256').update(data).digest('hex');
+};
+
+// Rate limiting for sensitive endpoints
+export const sensitiveEndpointLimiter = (windowMs: number = 5 * 60 * 1000, max: number = 5) => {
+  return rateLimit({
+    windowMs,
+    max,
+    message: {
+      error: "Too many attempts from this IP. Please try again later."
+    },
+    standardHeaders: true,
+    legacyHeaders: false,
+    keyGenerator: (req: Request) => {
+      return req.ip || 'unknown';
+    }
+  });
 };

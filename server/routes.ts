@@ -3,6 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertNewsletterSchema, insertAppointmentSchema, insertContactSchema } from "@shared/schema";
 import { z } from "zod";
+import { healthCheck, readinessCheck } from "./health";
 
 import { 
   sanitizeInput, 
@@ -10,14 +11,20 @@ import {
   nameValidation, 
   phoneValidation, 
   messageValidation,
-  inquiryTypeValidation 
+  inquiryTypeValidation,
+  sensitiveEndpointLimiter
 } from "./security";
 import { body } from "express-validator";
 
 export async function registerRoutes(app: Express): Promise<Server> {
+  // Health and readiness endpoints (no authentication required)
+  app.get("/api/health", healthCheck);
+  app.get("/api/ready", readinessCheck);
+  app.get("/api/status", healthCheck); // Alternative endpoint name
 
-  // Newsletter subscription with validation
+  // Newsletter subscription with validation and rate limiting
   app.post("/api/newsletter", 
+    sensitiveEndpointLimiter(15 * 60 * 1000, 3), // 3 attempts per 15 minutes
     sanitizeInput([emailValidation()]), 
     async (req, res) => {
     try {
@@ -46,8 +53,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Contact form submission with validation
+  // Contact form submission with validation and rate limiting
   app.post("/api/contact", 
+    sensitiveEndpointLimiter(10 * 60 * 1000, 2), // 2 attempts per 10 minutes
     sanitizeInput([
       nameValidation(), 
       emailValidation(), 
@@ -91,8 +99,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Appointment booking with validation
+  // Appointment booking with validation and rate limiting
   app.post("/api/appointments", 
+    sensitiveEndpointLimiter(15 * 60 * 1000, 2), // 2 attempts per 15 minutes
     sanitizeInput([
       nameValidation(), 
       emailValidation(), 
