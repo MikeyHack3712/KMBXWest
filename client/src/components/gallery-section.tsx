@@ -100,12 +100,14 @@ const GallerySection = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
-              <Card className="overflow-hidden group">
+              <Card className="overflow-hidden group hover:shadow-lg transition-shadow duration-300">
                 <div className="relative overflow-hidden">
+                  {/* Glossy shine effect */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10"></div>
                   <img 
                     src={home.image} 
                     alt={home.name}
-                    className="w-full h-64 object-cover"
+                    className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                   <div className="absolute top-4 left-4">
                     <Badge className={`${getCategoryColor(home.category)} text-white`}>

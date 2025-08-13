@@ -135,7 +135,7 @@ const Gallery = () => {
             >
 
               
-              <div className="relative overflow-hidden rounded-3xl shadow-2xl bg-gradient-to-br from-white/95 via-amber-50/90 to-orange-50/80 backdrop-blur-xl border border-amber-200/40">
+              <div className="relative overflow-hidden rounded-3xl shadow-2xl bg-gradient-to-br from-white/95 via-amber-50/90 to-orange-50/80 backdrop-blur-xl border border-amber-200/40 group-hover:shadow-xl transition-shadow duration-300">
                 {/* Luxury Frame Effect */}
                 <div className="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-amber-100/10 rounded-2xl pointer-events-none"></div>
                 <div className="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-white/5 rounded-2xl pointer-events-none"></div>
@@ -143,12 +143,13 @@ const Gallery = () => {
 
                 
                 <div className="aspect-[4/3] overflow-hidden rounded-3xl relative">
-
+                  {/* Glossy shine effect */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10"></div>
                   
                   <img 
                     src={home.image} 
                     alt={home.name}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
                     onError={(e) => {
@@ -202,8 +203,11 @@ const Gallery = () => {
 
                 </div>
 
-                {/* Border Effects */}
-                <div className="absolute inset-0 rounded-2xl ring-1 ring-white/30"></div>
+                {/* Glossy border effects */}
+                <div className="absolute inset-0 rounded-2xl ring-1 ring-white/30 group-hover:ring-white/50 transition-all duration-300"></div>
+                
+                {/* Subtle glossy overlay */}
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/5 via-transparent to-black/5 group-hover:from-white/10 transition-all duration-300"></div>
               </div>
             </motion.div>
           ))}
