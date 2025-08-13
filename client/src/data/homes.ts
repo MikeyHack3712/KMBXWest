@@ -171,24 +171,6 @@ export const homes: HomeData[] = [
 
   // LUXURY SHOWCASE HOMES
   {
-    id: 'm9',
-    name: 'Executive Estate',
-    description: 'Large traditional estate home with grand foyer, multiple gables, and three-car garage.',
-    type: 'modular',
-    category: 'luxury',
-    architecturalStyle: 'traditional',
-    size: 'xl',
-    price: 295000,
-    bedrooms: 5,
-    bathrooms: 4,
-    squareFeet: 3200,
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Grand Foyer', 'Gourmet Kitchen', 'Master Wing', 'Home Office', 'Three-Car Garage'],
-    deliveryTime: '16-20 weeks',
-    energyRating: 'A++',
-    customizable: true
-  },
-  {
     id: 'm10',
     name: 'Luxury Contemporary',
     description: 'Contemporary luxury home with floor-to-ceiling windows, flat roof, and modern geometric design.',
