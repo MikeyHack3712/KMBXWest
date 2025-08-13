@@ -24,41 +24,29 @@ export async function registerRoutes(app: Express): Promise<Server> {
   app.get("/api/status", healthCheck); // Alternative endpoint name
 
   // Demo portal authentication
-  app.post("/api/auth/login", 
-    body('username').trim().notEmpty().withMessage('Username is required'),
-    body('password').notEmpty().withMessage('Password is required'),
-    async (req, res) => {
-      try {
-        const errors = validationResult(req);
-        if (!errors.isEmpty()) {
-          return res.status(400).json({ 
-            message: 'Validation failed',
-            errors: errors.array() 
-          });
-        }
+  app.post("/api/auth/login", (req, res) => {
+    try {
+      const { username, password } = req.body;
 
-        const { username, password } = req.body;
-
-        // Demo credentials
-        if (username === 'kmbxwest' && password === 'portal2025') {
-          // Set session
-          (req.session as any).authenticated = true;
-          (req.session as any).username = username;
-          
-          res.json({ 
-            success: true, 
-            message: 'Login successful',
-            user: { username }
-          });
-        } else {
-          res.status(401).json({ message: 'Invalid username or password' });
-        }
-      } catch (error) {
-        console.error('Login error:', error);
-        res.status(500).json({ message: 'Internal server error' });
+      // Demo credentials - kmbxwest/portal2025
+      if (username === 'kmbxwest' && password === 'portal2025') {
+        // Set session
+        (req.session as any).authenticated = true;
+        (req.session as any).username = username;
+        
+        res.json({ 
+          success: true, 
+          message: 'Login successful',
+          user: { username }
+        });
+      } else {
+        res.status(401).json({ message: 'Invalid username or password' });
       }
+    } catch (error) {
+      console.error('Login error:', error);
+      res.status(500).json({ message: 'Internal server error' });
     }
-  );
+  });
 
   // Logout endpoint
   app.post("/api/auth/logout", (req, res) => {
