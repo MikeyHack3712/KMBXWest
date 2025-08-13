@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Phone, Clock, CheckCircle } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Consultation = () => {
@@ -58,31 +58,7 @@ const Consultation = () => {
             Call Now
           </Button>
 
-          <div className="grid md:grid-cols-2 gap-6 mt-12 text-left">
-            <div className="flex items-start space-x-3">
-              <Clock className="h-6 w-6 text-earth-primary mt-1" />
-              <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Business Hours</h3>
-                <p className="text-gray-600">
-                  Monday - Friday: 8:00 AM - 6:00 PM<br />
-                  Saturday: 9:00 AM - 4:00 PM<br />
-                  Sunday: Closed
-                </p>
-              </div>
-            </div>
-            <div className="flex items-start space-x-3">
-              <CheckCircle className="h-6 w-6 text-earth-primary mt-1" />
-              <div>
-                <h3 className="font-semibold text-gray-900 mb-1">What We'll Discuss</h3>
-                <ul className="text-gray-600 space-y-1">
-                  <li>• Your vision and requirements</li>
-                  <li>• Site analysis and feasibility</li>
-                  <li>• Timeline and budget planning</li>
-                  <li>• Design options and customization</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+
         </motion.div>
       </div>
     </div>
