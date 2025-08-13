@@ -151,24 +151,6 @@ export const homes: HomeData[] = [
 
   // FARMHOUSE MODERN HOMES
   {
-    id: 'm7',
-    name: 'Modern Farmhouse',
-    description: 'Two-story farmhouse with board and batten siding, covered front porch, and modern windows.',
-    type: 'modular',
-    category: 'family',
-    architecturalStyle: 'farmhouse',
-    size: 'large',
-    price: 205000,
-    bedrooms: 4,
-    bathrooms: 3,
-    squareFeet: 1950,
-    image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Shiplap Walls', 'Farmhouse Sink', 'Wide Plank Flooring', 'Barn Door Details'],
-    deliveryTime: '12-16 weeks',
-    energyRating: 'A+',
-    customizable: true
-  },
-  {
     id: 'm8',
     name: 'Rustic Contemporary',
     description: 'Living room with exposed wooden beams, stone accent wall, and vaulted ceilings.',
