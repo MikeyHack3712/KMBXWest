@@ -126,7 +126,7 @@ const Gallery = () => {
                   ease: "easeOut"
                 }
               }}
-              onClick={() => openImageModal(home.image, `${home.architecturalStyle} Style Home`, `${home.architecturalStyle} Style Home`)}
+              onClick={() => openImageModal(home.image, 'Modular Home Design', 'Modular Home Design')}
               style={{
                 transformStyle: "preserve-3d",
                 perspective: "1000px",
@@ -149,7 +149,7 @@ const Gallery = () => {
                   
                   <img 
                     src={home.image} 
-                    alt={`${home.architecturalStyle} Style Home`}
+                    alt="Modular Home Design"
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
@@ -177,9 +177,7 @@ const Gallery = () => {
                       whileHover={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 0.1 }}
                     >
-                      <h3 className="text-white font-bold text-xl drop-shadow-2xl mb-3 tracking-wide">
-                        {home.architecturalStyle.charAt(0).toUpperCase() + home.architecturalStyle.slice(1)} Style
-                      </h3>
+                      <div className="mb-3"></div>
                       <div className="flex items-center justify-between mb-2">
                         <p className="text-white/95 text-sm font-semibold drop-shadow-lg capitalize bg-white/10 backdrop-blur-sm px-2 py-1 rounded-full">
                           {home.architecturalStyle} Style
