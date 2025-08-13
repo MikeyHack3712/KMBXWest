@@ -26,6 +26,10 @@ export default function Portal() {
     setIsLoading(true);
     setError('');
 
+    console.log('=== FRONTEND LOGIN ATTEMPT ===');
+    console.log('Credentials state:', credentials);
+    console.log('JSON to send:', JSON.stringify(credentials));
+
     try {
       const response = await fetch('/api/auth/login', {
         method: 'POST',
