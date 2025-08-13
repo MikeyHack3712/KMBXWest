@@ -100,12 +100,8 @@ const Gallery = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="inline-block"
           >
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-br from-amber-200 via-orange-300 to-yellow-400 bg-clip-text text-transparent mb-8 leading-tight drop-shadow-2xl relative">
-              <span className="relative z-10">Home Gallery</span>
-              {/* Text Glow Effect */}
-              <div className="absolute inset-0 text-5xl md:text-6xl lg:text-7xl font-bold text-amber-300/20 blur-md animate-pulse">
-                Home Gallery
-              </div>
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-br from-amber-200 via-orange-300 to-yellow-400 bg-clip-text text-transparent mb-8 leading-tight">
+              Home Gallery
             </h1>
           </motion.div>
           
