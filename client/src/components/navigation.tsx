@@ -3,9 +3,8 @@ import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
-import { Menu, X, ChevronDown, LogOut } from 'lucide-react';
+import { Menu, X, ChevronDown } from 'lucide-react';
 import { useScrollPosition } from '@/lib/hooks';
-import { useToast } from '@/hooks/use-toast';
 import logoPath from '@assets/KMBX-LOGO-TRANSPARENT-300x300_1751630995813.webp';
 
 const Navigation = () => {
@@ -14,37 +13,8 @@ const Navigation = () => {
   const scrollPosition = useScrollPosition();
   const [lastScrollY, setLastScrollY] = useState(0);
   const [isVisible, setIsVisible] = useState(true);
-  const { toast } = useToast();
 
-  const handleLogout = async () => {
-    try {
-      const response = await fetch('/api/auth/logout', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-      });
 
-      if (response.ok) {
-        // Clear local storage and session storage
-        sessionStorage.removeItem('portalAuth');
-        
-        toast({
-          title: "Logged Out",
-          description: "You have been successfully logged out",
-        });
-        
-        // Refresh the page to return to portal
-        window.location.reload();
-      }
-    } catch (error) {
-      toast({
-        title: "Logout Failed",
-        description: "There was an error logging out",
-        variant: "destructive",
-      });
-    }
-  };
 
   const navItems = [
     { href: '/', label: 'Home' },
@@ -174,16 +144,7 @@ const Navigation = () => {
               </DropdownMenuContent>
             </DropdownMenu>
 
-            {/* Logout Button */}
-            <Button 
-              variant="outline" 
-              size="sm" 
-              onClick={handleLogout}
-              className="bg-white/90 border-gray-300 text-gray-700 hover:bg-gray-50 hover:text-gray-900"
-            >
-              <LogOut className="h-4 w-4 mr-2" />
-              Logout
-            </Button>
+
           </div>
 
           {/* Mobile Menu Button */}
@@ -253,17 +214,7 @@ const Navigation = () => {
                     </div>
                   </div>
 
-                  {/* Logout button in mobile menu */}
-                  <div className="pt-6 border-t border-gray-200">
-                    <Button 
-                      variant="outline" 
-                      onClick={handleLogout}
-                      className="w-full flex items-center justify-center gap-2"
-                    >
-                      <LogOut className="h-4 w-4" />
-                      Logout
-                    </Button>
-                  </div>
+
                 </div>
               </SheetContent>
             </Sheet>
