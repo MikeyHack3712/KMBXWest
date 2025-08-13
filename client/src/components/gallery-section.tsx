@@ -103,7 +103,8 @@ const GallerySection = () => {
               <Card className="overflow-hidden group hover:shadow-lg transition-shadow duration-300">
                 <div className="relative overflow-hidden">
                   {/* Glossy shine effect */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10"></div>
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/60 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 transform -translate-x-full group-hover:translate-x-full skew-x-12 z-10"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent opacity-60 pointer-events-none"></div>
                   <img 
                     src={home.image} 
                     alt={home.name}
