@@ -15,10 +15,26 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-12 sm:pt-16">
       {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroImage})` }}
-      ></div>
+      <div className="absolute inset-0">
+        <img
+          src={heroImage}
+          alt="Modern modular home showcase"
+          className="w-full h-full object-cover"
+          loading="eager"
+          decoding="async"
+          onError={(e) => {
+            console.warn('Hero image failed to load:', heroImage);
+            e.currentTarget.style.backgroundColor = '#1f2937';
+          }}
+          onLoad={(e) => {
+            e.currentTarget.style.opacity = '1';
+          }}
+          style={{ 
+            opacity: '0', 
+            transition: 'opacity 0.8s ease-in-out'
+          }}
+        />
+      </div>
       <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-black/60"></div>
 
       {/* Content */}
@@ -34,6 +50,19 @@ const HeroSection = () => {
             src={logoPath} 
             alt="KMBX West" 
             className="h-20 w-20 xs:h-24 xs:w-24 sm:h-32 sm:w-32 md:h-40 md:w-40"
+            loading="eager"
+            decoding="async"
+            onError={(e) => {
+              console.warn('Logo failed to load:', logoPath);
+              e.currentTarget.style.display = 'none';
+            }}
+            onLoad={(e) => {
+              e.currentTarget.style.opacity = '1';
+            }}
+            style={{ 
+              opacity: '0', 
+              transition: 'opacity 0.5s ease-in-out'
+            }}
           />
         </motion.div>
         

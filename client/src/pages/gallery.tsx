@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { homes } from '@/data/homes';
 import { ImageModal } from '@/components/image-modal';
+import PageWrapper from '@/components/page-wrapper';
 
 const Gallery = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -24,7 +25,8 @@ const Gallery = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-stone-900 to-amber-900 relative overflow-hidden">
+    <PageWrapper>
+      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-stone-900 to-amber-900 relative overflow-hidden">
       {/* Enhanced Background Elements */}
       <div className="absolute inset-0 bg-gradient-to-br from-black/20 via-transparent to-amber-900/20"></div>
       <div className="absolute inset-0 opacity-30">
@@ -158,6 +160,18 @@ const Gallery = () => {
                     alt={home.name}
                     className="w-full h-full object-cover transition-all duration-1200 group-hover:scale-125 group-hover:brightness-115 group-hover:contrast-110 group-hover:saturate-120 group-hover:hue-rotate-3"
                     loading="lazy"
+                    decoding="async"
+                    onError={(e) => {
+                      console.warn('Gallery image failed to load:', home.image);
+                      e.currentTarget.src = '/api/placeholder/400/300';
+                    }}
+                    onLoad={(e) => {
+                      e.currentTarget.style.opacity = '1';
+                    }}
+                    style={{ 
+                      opacity: '0', 
+                      transition: 'opacity 0.5s ease-in-out'
+                    }}
                   />
                   {/* Subtle Vignette */}
                   <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-black/5 rounded-2xl"></div>
@@ -256,15 +270,15 @@ const Gallery = () => {
         </motion.div>
       </div>
 
-      {/* Premium Image Modal */}
-      <ImageModal
+      <ImageModal 
         isOpen={isModalOpen}
         onClose={closeImageModal}
         src={modalImageSrc}
         alt={modalImageAlt}
         title={modalImageTitle}
       />
-    </div>
+      </div>
+    </PageWrapper>
   );
 };
 
