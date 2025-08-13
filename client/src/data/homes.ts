@@ -133,24 +133,7 @@ export const homes: HomeData[] = [
   },
 
   // FARMHOUSE MODERN HOMES
-  {
-    id: 'm8',
-    name: 'Rustic Contemporary',
-    description: 'Living room with exposed wooden beams, stone accent wall, and vaulted ceilings.',
-    type: 'modular',
-    category: 'family',
-    architecturalStyle: 'farmhouse',
-    size: 'medium',
-    price: 185000,
-    bedrooms: 3,
-    bathrooms: 2,
-    squareFeet: 1500,
-    image: 'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Exposed Beams', 'Stone Accent Wall', 'Vaulted Ceilings', 'Mudroom Entry'],
-    deliveryTime: '10-14 weeks',
-    energyRating: 'A+',
-    customizable: true
-  },
+
 
   // LUXURY SHOWCASE HOMES
   {
