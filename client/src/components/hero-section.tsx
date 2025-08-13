@@ -13,7 +13,7 @@ const HeroSection = () => {
   ];
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-12 sm:pt-16">
       {/* Background Image with Overlay */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -22,7 +22,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-black/60"></div>
 
       {/* Content */}
-      <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+      <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-3 sm:px-4 md:px-6">
         {/* Logo */}
         <motion.div
           className="flex justify-center mb-8"
@@ -33,12 +33,12 @@ const HeroSection = () => {
           <img 
             src={logoPath} 
             alt="KMBX West" 
-            className="h-32 w-32 md:h-40 md:w-40"
+            className="h-20 w-20 xs:h-24 xs:w-24 sm:h-32 sm:w-32 md:h-40 md:w-40"
           />
         </motion.div>
         
         <motion.h1 
-          className="text-5xl md:text-7xl font-bold mb-6"
+          className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-3 sm:mb-4 md:mb-6 leading-tight"
           style={{ fontFamily: 'Space Grotesk, sans-serif' }}
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -49,7 +49,7 @@ const HeroSection = () => {
         </motion.h1>
         
         <motion.p 
-          className="text-xl md:text-2xl mb-8 text-white"
+          className="text-base sm:text-lg md:text-xl lg:text-2xl mb-4 sm:mb-6 md:mb-8 text-white px-2"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
@@ -59,7 +59,7 @@ const HeroSection = () => {
         
         {/* Quick Benefits */}
         <motion.div 
-          className="flex flex-wrap justify-center gap-6 mb-12"
+          className="flex flex-wrap justify-center gap-2 sm:gap-3 md:gap-4 lg:gap-6 mb-6 sm:mb-8 md:mb-12 px-2"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
@@ -67,9 +67,9 @@ const HeroSection = () => {
           {benefits.map((benefit, index) => (
             <div 
               key={index}
-              className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 border border-white/20"
+              className="bg-white/10 backdrop-blur-sm rounded-lg px-3 sm:px-4 md:px-6 py-2 sm:py-3 border border-white/20 text-sm sm:text-base"
             >
-              <benefit.icon className={`inline-block w-5 h-5 mr-2 ${benefit.color}`} />
+              <benefit.icon className={`inline-block w-4 h-4 sm:w-5 sm:h-5 mr-1 sm:mr-2 ${benefit.color}`} />
               <span>{benefit.text}</span>
             </div>
           ))}
@@ -77,14 +77,14 @@ const HeroSection = () => {
 
         {/* CTA Buttons */}
         <motion.div 
-          className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-2"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.8 }}
         >
           <Link href="/gallery">
             <Button 
-              className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
             >
               View Project Gallery
             </Button>
@@ -92,7 +92,7 @@ const HeroSection = () => {
           <Link href="/about">
             <Button 
               variant="outline" 
-              className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300 bg-transparent"
+              className="w-full sm:w-auto border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300 bg-transparent"
             >
               Learn More
             </Button>

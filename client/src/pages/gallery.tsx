@@ -42,10 +42,10 @@ const Gallery = () => {
         <div className="absolute top-1/2 right-1/4 w-16 h-16 bg-amber-300/8 rounded-full blur-xl animate-pulse delay-3000"></div>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pt-32">
+      <div className="relative max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 py-6 sm:py-8 md:py-12 pt-20 sm:pt-24 md:pt-32">
         {/* Elegant Page Header */}
         <motion.div 
-          className="text-center mb-20"
+          className="text-center mb-8 sm:mb-12 md:mb-16 lg:mb-20"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
@@ -56,13 +56,13 @@ const Gallery = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="inline-block"
           >
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-br from-amber-200 via-orange-300 to-yellow-400 bg-clip-text text-transparent mb-8 leading-tight">
+            <h1 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold bg-gradient-to-br from-amber-200 via-orange-300 to-yellow-400 bg-clip-text text-transparent mb-4 sm:mb-6 md:mb-8 leading-tight">
               Home Gallery
             </h1>
           </motion.div>
           
           <motion.p 
-            className="text-xl md:text-2xl text-amber-100/90 max-w-4xl mx-auto leading-relaxed mb-8 drop-shadow-lg"
+            className="text-base sm:text-lg md:text-xl lg:text-2xl text-amber-100/90 max-w-4xl mx-auto leading-relaxed mb-4 sm:mb-6 md:mb-8 drop-shadow-lg px-2 sm:px-0"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
@@ -71,7 +71,7 @@ const Gallery = () => {
           </motion.p>
 
           <motion.div
-            className="flex items-center justify-center space-x-6 text-sm text-amber-200/80"
+            className="flex flex-wrap items-center justify-center gap-2 sm:gap-4 md:gap-6 text-xs sm:text-sm text-amber-200/80 px-2"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
@@ -93,7 +93,7 @@ const Gallery = () => {
 
         {/* Premium Image Grid with Masonry Effect */}
         <motion.div 
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4 md:gap-6 lg:gap-8"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.3 }}
@@ -101,7 +101,7 @@ const Gallery = () => {
           {homes.map((home, index) => (
             <motion.div
               key={home.id}
-              className="group cursor-pointer relative"
+              className="group cursor-pointer relative touch-manipulation"
               initial={{ opacity: 0, y: 50, rotateY: -15 }}
               animate={{ opacity: 1, y: 0, rotateY: 0 }}
               transition={{ 
@@ -112,21 +112,30 @@ const Gallery = () => {
                 damping: 20
               }}
               whileHover={{ 
-                y: -16,
-                scale: 1.03,
-                rotateX: 8,
-                rotateY: 8,
+                y: -8,
+                scale: 1.02,
+                rotateX: 4,
+                rotateY: 4,
                 transition: { 
-                  duration: 0.5,
+                  duration: 0.3,
                   type: "spring",
                   stiffness: 200,
                   damping: 15
                 }
               }}
+              whileTap={{ 
+                scale: 0.98, 
+                y: -4,
+                transition: { 
+                  duration: 0.1,
+                  ease: "easeOut"
+                }
+              }}
               onClick={() => openImageModal(home.image, home.name, home.name)}
               style={{
                 transformStyle: "preserve-3d",
-                perspective: "1000px"
+                perspective: "1000px",
+                minHeight: "44px"
               }}
             >
               {/* Enhanced Magic Glow Effect */}
