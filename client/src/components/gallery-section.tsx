@@ -107,7 +107,7 @@ const GallerySection = () => {
                   <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent opacity-60 pointer-events-none"></div>
                   <img 
                     src={home.image} 
-                    alt={home.name}
+                    alt={`${home.architecturalStyle} Style Home`}
                     className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                   <div className="absolute top-4 left-4">
@@ -123,7 +123,7 @@ const GallerySection = () => {
                 </div>
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                    {home.name}
+                    {home.architecturalStyle.charAt(0).toUpperCase() + home.architecturalStyle.slice(1)} Style Home
                   </h3>
                   <p className="text-gray-600 mb-4">{home.description}</p>
                   <div className="flex justify-between items-center text-sm text-gray-500 mb-4">
