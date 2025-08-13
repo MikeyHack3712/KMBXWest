@@ -59,8 +59,8 @@ export const homes: HomeData[] = [
 
   {
     id: 'm3',
-    name: 'Traditional Two-Story',
-    description: 'Two-story traditional home with front entry, multiple windows, and classic residential styling.',
+    name: 'Modern Indoor-Outdoor Living',
+    description: 'Modular home featuring seamless indoor-outdoor design with floor-to-ceiling windows, contemporary furnishings, and integrated outdoor spaces.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'traditional',
