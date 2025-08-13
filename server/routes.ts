@@ -25,29 +25,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
   // Demo portal authentication
   app.post("/api/auth/login", (req, res) => {
-    console.log('=== LOGIN ATTEMPT FROM FRONTEND ===');
-    console.log('Full request body:', JSON.stringify(req.body, null, 2));
-    console.log('Body keys:', Object.keys(req.body || {}));
-    console.log('Content-Type header:', req.headers['content-type']);
-    
     try {
       const { username, password } = req.body;
-      
-      console.log('Extracted values:');
-      console.log('  username:', JSON.stringify(username), 'type:', typeof username);
-      console.log('  password:', JSON.stringify(password), 'type:', typeof password);
-      console.log('  username length:', username?.length);
-      console.log('  password length:', password?.length);
-      
-      console.log('Comparison results:');
-      console.log('  username === "kmbxwest":', username === 'kmbxwest');
-      console.log('  password === "portal2025":', password === 'portal2025');
-      console.log('  username trim === "kmbxwest":', username?.trim() === 'kmbxwest');
-      console.log('  password trim === "portal2025":', password?.trim() === 'portal2025');
 
       // Demo credentials - kmbxwest/portal2025
       if (username?.trim() === 'kmbxwest' && password?.trim() === 'portal2025') {
-        console.log('=== LOGIN SUCCESS ===');
         // Set session
         (req.session as any).authenticated = true;
         (req.session as any).username = username;
@@ -58,7 +40,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
           user: { username }
         });
       } else {
-        console.log('=== LOGIN FAILED ===');
         res.status(401).json({ message: 'Invalid username or password' });
       }
     } catch (error) {

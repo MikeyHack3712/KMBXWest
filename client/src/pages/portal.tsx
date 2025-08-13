@@ -42,13 +42,22 @@ export default function Portal() {
       const data = await response.json();
 
       if (response.ok) {
+        console.log('=== LOGIN SUCCESS - NAVIGATING ===');
         toast({
           title: "Welcome to KMBX West",
           description: "Successfully logged into the client portal",
         });
         // Store authentication status
         sessionStorage.setItem('portalAuth', 'true');
-        navigate('/');
+        console.log('Session storage set, navigating to home...');
+        
+        // Force navigation with a small delay to ensure state is updated
+        setTimeout(() => {
+          console.log('Executing navigation...');
+          navigate('/');
+          // Also try window.location as backup
+          window.location.href = '/';
+        }, 100);
       } else {
         setError(data.message || 'Invalid username or password');
       }
