@@ -56,24 +56,7 @@ export const homes: HomeData[] = [
     energyRating: 'A+',
     customizable: true
   },
-  {
-    id: 'm2',
-    name: 'Suburban Ranch',
-    description: 'Single-story ranch home with attached garage, front windows, and traditional ranch styling.',
-    type: 'modular',
-    category: 'family',
-    architecturalStyle: 'ranch',
-    size: 'medium',
-    price: 165000,
-    bedrooms: 3,
-    bathrooms: 2,
-    squareFeet: 1350,
-    image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Attached Garage', 'Spacious Living Room', 'Private Master Suite', 'Landscaped Yard'],
-    deliveryTime: '8-12 weeks',
-    energyRating: 'A+',
-    customizable: true
-  },
+
   {
     id: 'm3',
     name: 'Traditional Two-Story',
@@ -208,24 +191,7 @@ export const homes: HomeData[] = [
     energyRating: 'A+',
     customizable: true
   },
-  {
-    id: 'm12',
-    name: 'Traditional Starter',
-    description: 'Small traditional home with formal entry, classic styling, and two-bedroom layout.',
-    type: 'modular',
-    category: 'studio',
-    architecturalStyle: 'traditional',
-    size: 'small',
-    price: 135000,
-    bedrooms: 2,
-    bathrooms: 1.5,
-    squareFeet: 1050,
-    image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Traditional Styling', 'Formal Entry', 'Dining Area', 'Upstairs Bedrooms'],
-    deliveryTime: '8-12 weeks',
-    energyRating: 'A+',
-    customizable: true
-  },
+
 
   // MODERN ARCHITECTURAL HOMES
 
