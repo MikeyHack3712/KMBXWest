@@ -228,24 +228,7 @@ export const homes: HomeData[] = [
   },
 
   // MODERN ARCHITECTURAL HOMES
-  {
-    id: 'm13',
-    name: 'Sleek Modern',
-    description: 'Modern interior with floor-to-ceiling windows, open concept layout, and minimalist design.',
-    type: 'modular',
-    category: 'family',
-    architecturalStyle: 'modern',
-    size: 'medium',
-    price: 195000,
-    bedrooms: 3,
-    bathrooms: 2,
-    squareFeet: 1400,
-    image: 'https://images.unsplash.com/photo-1605146769289-440113cc3d00?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Floor-to-Ceiling Windows', 'Open Concept', 'Minimalist Design', 'Smart Home Ready'],
-    deliveryTime: '10-14 weeks',
-    energyRating: 'A++',
-    customizable: true
-  },
+
 
   {
     id: 'm15',
