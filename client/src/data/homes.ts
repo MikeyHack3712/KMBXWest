@@ -21,7 +21,7 @@ export const homes: HomeData[] = [
   // FEATURED PROJECT - HERO HOME
   {
     id: 'm0',
-    name: 'Contemporary Modular Showcase',
+    name: 'Contemporary Design',
     description: 'Modern two-story modular home featuring expansive glass walls, warm wood accents, and contemporary architectural design with outdoor living spaces.',
     type: 'modular',
     category: 'luxury',
@@ -40,7 +40,7 @@ export const homes: HomeData[] = [
   // SUBURBAN TRADITIONAL HOMES
   {
     id: 'm1',
-    name: 'Colonial Revival',
+    name: 'Colonial Style',
     description: 'Two-story colonial home with symmetrical facade, covered front porch, and traditional shutters.',
     type: 'modular',
     category: 'family',
@@ -59,7 +59,7 @@ export const homes: HomeData[] = [
 
   {
     id: 'm3',
-    name: 'Modern Indoor-Outdoor Living',
+    name: 'Indoor-Outdoor Design',
     description: 'Modular home featuring seamless indoor-outdoor design with floor-to-ceiling windows, contemporary furnishings, and integrated outdoor spaces.',
     type: 'modular',
     category: 'family',
@@ -77,7 +77,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'm4',
-    name: 'Sleek Modern Kitchen Design',
+    name: 'Modern Kitchen Design',
     description: 'Modular home showcasing contemporary kitchen design with crisp white cabinetry, stainless steel appliances, and statement pendant lighting.',
     type: 'modular',
     category: 'family',
@@ -98,7 +98,7 @@ export const homes: HomeData[] = [
 
   {
     id: 'm6',
-    name: 'Prairie Style',
+    name: 'Craftsman Style',
     description: 'Prairie-style home with horizontal lines, overhanging eaves, and natural stone accents.',
     type: 'modular',
     category: 'family',
@@ -121,7 +121,7 @@ export const homes: HomeData[] = [
   // LUXURY SHOWCASE HOMES
   {
     id: 'm10',
-    name: 'Luxury Contemporary',
+    name: 'Contemporary Luxury',
     description: 'Contemporary luxury home with floor-to-ceiling windows, flat roof, and modern geometric design.',
     type: 'modular',
     category: 'luxury',
@@ -145,7 +145,7 @@ export const homes: HomeData[] = [
   // MODERN ARCHITECTURAL HOMES
   {
     id: 'phoebe',
-    name: 'Phoebe Modern',
+    name: 'Modern Multi-Level',
     description: 'Contemporary two-story home with clean lines, extensive windows, and multiple outdoor decks.',
     type: 'modular',
     category: 'luxury',
@@ -163,7 +163,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'adudio',
-    name: 'Adudio Studio',
+    name: 'Contemporary Single-Story',
     description: 'Modern single-story home with wood accents, covered patio, and contemporary design.',
     type: 'modular',
     category: 'family',
@@ -181,7 +181,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'luna',
-    name: 'Luna Farmhouse',
+    name: 'Modern Farmhouse',
     description: 'Modern farmhouse with metal roof, covered porch, and stone pathway entrance.',
     type: 'modular',
     category: 'family',
@@ -199,7 +199,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'haumea',
-    name: 'Haumea Spanish Colonial',
+    name: 'Spanish Colonial',
     description: 'Spanish colonial style home with clay tile roof, stucco exterior, and attached garage.',
     type: 'modular',
     category: 'luxury',
@@ -217,7 +217,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'summer',
-    name: 'Summer Estate',
+    name: 'Estate Design',
     description: 'Large contemporary estate with multiple dormers, extensive windows, and dual garage.',
     type: 'modular',
     category: 'luxury',
@@ -235,7 +235,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'spicebush',
-    name: 'Spicebush Contemporary',
+    name: 'Contemporary Ranch',
     description: 'Modern single-story home with dark vertical siding, large windows, and clean lines.',
     type: 'modular',
     category: 'family',
@@ -253,7 +253,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'sierra',
-    name: 'Sierra Modern',
+    name: 'Modern Ranch',
     description: 'Contemporary single-story home with mixed materials, central entry, and attached garage.',
     type: 'modular',
     category: 'family',
@@ -271,7 +271,7 @@ export const homes: HomeData[] = [
   },
   {
     id: 'm15',
-    name: 'Modern Studio Loft',
+    name: 'Studio Loft',
     description: 'Modern loft with high ceilings, industrial finishes, and urban design.',
     type: 'modular',
     category: 'studio',
