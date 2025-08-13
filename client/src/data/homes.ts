@@ -95,24 +95,7 @@ export const homes: HomeData[] = [
   },
 
   // CRAFTSMAN STYLE HOMES
-  {
-    id: 'm5',
-    name: 'Craftsman Bungalow',
-    description: 'Single-story craftsman home with covered front porch, exposed wood beams, and natural stone details.',
-    type: 'modular',
-    category: 'family',
-    architecturalStyle: 'craftsman',
-    size: 'medium',
-    price: 175000,
-    bedrooms: 3,
-    bathrooms: 2,
-    squareFeet: 1400,
-    image: 'https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Exposed Wood Beams', 'Built-in Cabinetry', 'Stone Fireplace', 'Covered Porch'],
-    deliveryTime: '12-16 weeks',
-    energyRating: 'A+',
-    customizable: true
-  },
+
   {
     id: 'm6',
     name: 'Prairie Style',
@@ -156,24 +139,7 @@ export const homes: HomeData[] = [
   },
 
   // COMPACT STUDIO HOMES
-  {
-    id: 'm11',
-    name: 'Studio Cottage',
-    description: 'Single-level cottage with covered patio, traditional siding, and compact design.',
-    type: 'modular',
-    category: 'studio',
-    architecturalStyle: 'traditional',
-    size: 'small',
-    price: 125000,
-    bedrooms: 1,
-    bathrooms: 1,
-    squareFeet: 950,
-    image: 'https://images.unsplash.com/photo-1449844908441-8829872d2607?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Open Living Space', 'Single-Level Living', 'Covered Patio', 'Energy Efficient'],
-    deliveryTime: '6-10 weeks',
-    energyRating: 'A+',
-    customizable: true
-  },
+
 
 
   // MODERN ARCHITECTURAL HOMES
