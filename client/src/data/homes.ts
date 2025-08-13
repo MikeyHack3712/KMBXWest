@@ -155,7 +155,7 @@ export const homes: HomeData[] = [
     bedrooms: 4,
     bathrooms: 3,
     squareFeet: 2400,
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: '/images/phoebe.webp',
     features: ['Multiple Decks', 'Floor-to-Ceiling Windows', 'Open Concept', 'Modern Design'],
     deliveryTime: '16-20 weeks',
     energyRating: 'A++',
