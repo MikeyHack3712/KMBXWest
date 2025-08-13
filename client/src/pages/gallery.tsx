@@ -169,38 +169,7 @@ const Gallery = () => {
                   <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-black/5 rounded-2xl"></div>
                 </div>
                 
-                {/* Enhanced Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700 rounded-2xl">
-                  <div className="absolute bottom-6 left-6 right-6">
-                    <motion.div
-                      initial={{ opacity: 0, y: 30 }}
-                      whileHover={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.5, delay: 0.1 }}
-                    >
-                      <div className="mb-3"></div>
-                      <div className="flex items-center justify-between mb-2">
-                        <p className="text-white/95 text-sm font-semibold drop-shadow-lg capitalize bg-white/10 backdrop-blur-sm px-2 py-1 rounded-full">
-                          {home.architecturalStyle} Style
-                        </p>
-                        <div className="flex items-center text-white/90 text-xs font-medium bg-black/20 backdrop-blur-sm px-2 py-1 rounded-full">
-                          <span>{home.bedrooms} bed</span>
-                          <span className="mx-2">•</span>
-                          <span>{home.bathrooms} bath</span>
-                        </div>
-                      </div>
-                      <div className="text-white/80 text-xs">
-                        {home.squareFeet.toLocaleString()} sq ft
-                      </div>
-                    </motion.div>
-                  </div>
-                  
-                  {/* Enhanced Click Indicator */}
-                  <div className="absolute top-4 right-4 w-10 h-10 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 transform scale-75 group-hover:scale-100">
-                    <div className="w-4 h-4 border-2 border-white rounded-full animate-pulse"></div>
-                  </div>
-                  
 
-                </div>
 
                 {/* Glossy border effects */}
                 <div className="absolute inset-0 rounded-2xl ring-1 ring-white/30 group-hover:ring-white/50 transition-all duration-300"></div>

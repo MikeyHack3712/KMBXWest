@@ -110,16 +110,8 @@ const GallerySection = () => {
                     alt="Modular Home Design"
                     className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
                   />
-                  <div className="absolute top-4 left-4">
-                    <Badge className={`${getCategoryColor(home.category)} text-white`}>
-                      {getCategoryLabel(home.category)}
-                    </Badge>
-                  </div>
-                  <div className="absolute top-4 right-4">
-                    <Badge variant="secondary" className="bg-white/90 text-gray-900">
-                      ${home.price.toLocaleString()}
-                    </Badge>
-                  </div>
+
+
                 </div>
                 <CardContent className="p-6">
                   <div className="mb-2"></div>
