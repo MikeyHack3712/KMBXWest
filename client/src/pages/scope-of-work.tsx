@@ -141,7 +141,7 @@ const ScopeOfWork = () => {
                   },
                   {
                     title: "Vendor Relations",
-                    description: "Established relationships with trusted fabricators, contractors, and suppliers."
+                    description: "Established relationships with trusted quality factory construction, contractors, and vendors."
                   },
                   {
                     title: "Timeline Management",
