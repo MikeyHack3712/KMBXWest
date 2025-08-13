@@ -1,14 +1,10 @@
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Contact = () => {
   const handleCall = () => {
     window.location.href = 'tel:8003150242';
-  };
-
-  const handleEmail = () => {
-    window.location.href = 'mailto:info@kmbxwest.com';
   };
 
   return (
@@ -52,40 +48,19 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="flex items-center space-x-4">
-                <Mail className="h-6 w-6 text-earth-primary" />
-                <div>
-                  <p className="font-semibold text-gray-900">Email</p>
-                  <a 
-                    href="mailto:info@kmbxwest.com"
-                    className="text-earth-primary hover:text-earth-secondary transition-colors duration-300"
-                  >
-                    info@kmbxwest.com
-                  </a>
-                </div>
-              </div>
+
 
 
             </div>
 
             <div className="mt-8 pt-6 border-t border-gray-200">
-              <div className="grid grid-cols-2 gap-4">
-                <Button 
-                  onClick={handleCall}
-                  className="bg-earth-primary hover:bg-earth-secondary text-white flex items-center justify-center gap-2"
-                >
-                  <Phone className="h-4 w-4" />
-                  Call Now
-                </Button>
-                <Button 
-                  onClick={handleEmail}
-                  variant="outline"
-                  className="border-earth-primary text-earth-primary hover:bg-earth-primary hover:text-white flex items-center justify-center gap-2"
-                >
-                  <Mail className="h-4 w-4" />
-                  Email Us
-                </Button>
-              </div>
+              <Button 
+                onClick={handleCall}
+                className="w-full bg-earth-primary hover:bg-earth-secondary text-white flex items-center justify-center gap-2"
+              >
+                <Phone className="h-4 w-4" />
+                Call Now
+              </Button>
             </div>
           </motion.div>
 
