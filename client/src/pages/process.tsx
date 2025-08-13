@@ -30,7 +30,7 @@ const Process = () => {
     {
       step: "06",
       title: "Concurrent Construction",
-      content: "Factory construction site work can take place concurrently, which in turn can be a potential savings in time and money"
+      content: "Factory construction and site work can take place concurrently, which in turn can be a potential savings in time and money"
     },
     {
       step: "07",
