@@ -4,6 +4,7 @@ import { storage } from "./storage";
 import { insertNewsletterSchema, insertAppointmentSchema, insertContactSchema } from "@shared/schema";
 import { z } from "zod";
 import { healthCheck, readinessCheck } from "./health";
+import { validationResult } from "express-validator";
 
 import { 
   sanitizeInput, 
@@ -21,6 +22,63 @@ export async function registerRoutes(app: Express): Promise<Server> {
   app.get("/api/health", healthCheck);
   app.get("/api/ready", readinessCheck);
   app.get("/api/status", healthCheck); // Alternative endpoint name
+
+  // Demo portal authentication
+  app.post("/api/auth/login", 
+    body('username').trim().notEmpty().withMessage('Username is required'),
+    body('password').notEmpty().withMessage('Password is required'),
+    async (req, res) => {
+      try {
+        const errors = validationResult(req);
+        if (!errors.isEmpty()) {
+          return res.status(400).json({ 
+            message: 'Validation failed',
+            errors: errors.array() 
+          });
+        }
+
+        const { username, password } = req.body;
+
+        // Demo credentials
+        if (username === 'demo' && password === 'password') {
+          // Set session
+          (req.session as any).authenticated = true;
+          (req.session as any).username = username;
+          
+          res.json({ 
+            success: true, 
+            message: 'Login successful',
+            user: { username }
+          });
+        } else {
+          res.status(401).json({ message: 'Invalid username or password' });
+        }
+      } catch (error) {
+        console.error('Login error:', error);
+        res.status(500).json({ message: 'Internal server error' });
+      }
+    }
+  );
+
+  // Logout endpoint
+  app.post("/api/auth/logout", (req, res) => {
+    req.session.destroy((err) => {
+      if (err) {
+        console.error('Logout error:', err);
+        return res.status(500).json({ message: 'Logout failed' });
+      }
+      res.json({ success: true, message: 'Logout successful' });
+    });
+  });
+
+  // Check authentication status
+  app.get("/api/auth/status", (req, res) => {
+    const isAuthenticated = (req.session as any)?.authenticated === true;
+    res.json({ 
+      authenticated: isAuthenticated,
+      username: (req.session as any)?.username || null
+    });
+  });
 
   // Newsletter subscription with validation and rate limiting
   app.post("/api/newsletter", 
