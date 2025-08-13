@@ -114,15 +114,8 @@ const Gallery = () => {
                 damping: 20
               }}
               whileHover={{ 
-                y: -8,
-                scale: 1.02,
-                rotateX: 4,
-                rotateY: 4,
                 transition: { 
-                  duration: 0.3,
-                  type: "spring",
-                  stiffness: 200,
-                  damping: 15
+                  duration: 0.3
                 }
               }}
               whileTap={{ 
@@ -140,11 +133,9 @@ const Gallery = () => {
                 minHeight: "44px"
               }}
             >
-              {/* Enhanced Magic Glow Effect */}
-              <div className="absolute -inset-6 bg-gradient-to-r from-amber-400 via-orange-400 to-yellow-400 rounded-3xl opacity-0 group-hover:opacity-30 blur-2xl transition-all duration-1000 group-hover:animate-pulse"></div>
-              <div className="absolute -inset-3 bg-gradient-to-r from-cyan-400/20 via-blue-400/20 to-purple-400/20 rounded-3xl opacity-0 group-hover:opacity-20 blur-xl transition-all duration-700 delay-100"></div>
+
               
-              <div className="relative overflow-hidden rounded-3xl shadow-2xl hover:shadow-[0_35px_60px_-12px_rgba(251,191,36,0.4)] transition-all duration-1000 bg-gradient-to-br from-white/95 via-amber-50/90 to-orange-50/80 backdrop-blur-xl border border-amber-200/40 group-hover:border-amber-300/60">
+              <div className="relative overflow-hidden rounded-3xl shadow-2xl bg-gradient-to-br from-white/95 via-amber-50/90 to-orange-50/80 backdrop-blur-xl border border-amber-200/40">
                 {/* Luxury Frame Effect */}
                 <div className="absolute inset-0 bg-gradient-to-br from-white/20 via-transparent to-amber-100/10 rounded-2xl pointer-events-none"></div>
                 <div className="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-white/5 rounded-2xl pointer-events-none"></div>
@@ -152,13 +143,12 @@ const Gallery = () => {
 
                 
                 <div className="aspect-[4/3] overflow-hidden rounded-3xl relative">
-                  {/* Shimmer Effect */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 transform -translate-x-full group-hover:translate-x-full transition-transform duration-1000 z-10"></div>
+
                   
                   <img 
                     src={home.image} 
                     alt={home.name}
-                    className="w-full h-full object-cover transition-all duration-1200 group-hover:scale-125 group-hover:brightness-115 group-hover:contrast-110 group-hover:saturate-120 group-hover:hue-rotate-3"
+                    className="w-full h-full object-cover"
                     loading="lazy"
                     decoding="async"
                     onError={(e) => {
@@ -212,11 +202,8 @@ const Gallery = () => {
 
                 </div>
 
-                {/* Enhanced Border Effects */}
-                <div className="absolute inset-0 rounded-2xl ring-1 ring-white/30 group-hover:ring-2 group-hover:ring-amber-400/60 transition-all duration-700"></div>
-                
-                {/* Shimmer Effect */}
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-transparent via-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000 translate-x-[-100%] group-hover:translate-x-[100%] transform transition-transform duration-1000"></div>
+                {/* Border Effects */}
+                <div className="absolute inset-0 rounded-2xl ring-1 ring-white/30"></div>
               </div>
             </motion.div>
           ))}
