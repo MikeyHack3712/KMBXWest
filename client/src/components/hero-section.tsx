@@ -54,7 +54,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
-          Expertly managed modular home projects — traditional style, modern efficiency
+          Expertly Managed Modular Building Projects
         </motion.p>
         
         {/* Quick Benefits */}
