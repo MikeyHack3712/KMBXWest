@@ -77,8 +77,8 @@ export const homes: HomeData[] = [
   },
   {
     id: 'm4',
-    name: 'Contemporary Split-Level',
-    description: 'Open kitchen with modern cabinetry, large island, and contemporary lighting fixtures.',
+    name: 'Sleek Modern Kitchen Design',
+    description: 'Modular home showcasing contemporary kitchen design with crisp white cabinetry, stainless steel appliances, and statement pendant lighting.',
     type: 'modular',
     category: 'family',
     architecturalStyle: 'contemporary',
