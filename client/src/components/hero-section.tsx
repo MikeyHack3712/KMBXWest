@@ -44,7 +44,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          Fast Builds.<br/>
+          Modern Traditional and Efficient<br/>
           <span className="text-gradient">Forever Homes.</span>
         </motion.h1>
         
