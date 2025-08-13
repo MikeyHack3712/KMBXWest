@@ -264,24 +264,7 @@ export const homes: HomeData[] = [
     energyRating: 'A++',
     customizable: true
   },
-  {
-    id: 'm14',
-    name: 'Contemporary Cube',
-    description: 'Geometric modern home with cubic design, industrial materials, and rooftop deck.',
-    type: 'modular',
-    category: 'luxury',
-    architecturalStyle: 'modern',
-    size: 'large',
-    price: 275000,
-    bedrooms: 4,
-    bathrooms: 3,
-    squareFeet: 2100,
-    image: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    features: ['Geometric Design', 'Industrial Materials', 'Rooftop Deck', 'Energy Efficient Systems'],
-    deliveryTime: '14-18 weeks',
-    energyRating: 'A++',
-    customizable: true
-  },
+
   {
     id: 'm15',
     name: 'Modern Studio Loft',
