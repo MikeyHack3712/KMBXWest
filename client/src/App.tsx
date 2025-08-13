@@ -1,11 +1,11 @@
 import { Switch, Route } from "wouter";
 import { queryClient } from "./lib/queryClient";
-import { QueryClientProvider, useQuery } from "@tanstack/react-query";
+import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
-import Portal from "@/pages/portal";
+
 
 import Homes from "@/pages/homes";
 import Gallery from "@/pages/gallery";
@@ -24,44 +24,9 @@ import Footer from "@/components/footer";
 
 import ScrollToTop from "@/components/scroll-to-top";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
-import { useEffect, useState } from "react";
+
 
 function Router() {
-  const [isAuthenticated, setIsAuthenticated] = useState<boolean | null>(null);
-
-  // Check authentication status
-  const { data: authStatus } = useQuery({
-    queryKey: ['/api/auth/status'],
-    retry: false,
-  });
-
-  useEffect(() => {
-    // Check session storage for immediate auth state
-    const portalAuth = sessionStorage.getItem('portalAuth');
-    const isServerAuthenticated = authStatus && typeof authStatus === 'object' && 'authenticated' in authStatus ? authStatus.authenticated : false;
-    
-    if (portalAuth === 'true' || isServerAuthenticated) {
-      setIsAuthenticated(true);
-    } else if (authStatus !== undefined) {
-      setIsAuthenticated(false);
-    }
-  }, [authStatus]);
-
-  // Show loading state while checking authentication
-  if (isAuthenticated === null) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
-      </div>
-    );
-  }
-
-  // Show portal login if not authenticated
-  if (!isAuthenticated) {
-    return <Portal />;
-  }
-
-  // Show main app if authenticated
   return (
     <>
       <Navigation />
