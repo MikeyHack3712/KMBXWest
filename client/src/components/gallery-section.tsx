@@ -107,7 +107,7 @@ const GallerySection = () => {
                   <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent opacity-60 pointer-events-none"></div>
                   <img 
                     src={home.image} 
-                    alt="Modular Home Design"
+                    alt=""
                     className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"
                   />
 
