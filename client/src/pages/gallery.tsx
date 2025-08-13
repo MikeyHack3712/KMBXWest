@@ -68,7 +68,7 @@ const Gallery = () => {
           >
             <span className="flex items-center">
               <div className="w-2 h-2 bg-amber-600 rounded-full mr-2"></div>
-              {homes.length} Unique Designs
+              Unique Designs
             </span>
             <span className="flex items-center">
               <div className="w-2 h-2 bg-yellow-700 rounded-full mr-2"></div>
@@ -193,7 +193,7 @@ const Gallery = () => {
               transition={{ duration: 0.8, delay: 1.1 }}
             >
               <div className="text-lg font-semibold text-amber-800">
-                {homes.length} Project Showcases
+                Curated Collection
               </div>
               <div className="hidden sm:block w-1 h-1 bg-gray-400 rounded-full"></div>
               <div className="text-lg font-semibold text-yellow-800">
