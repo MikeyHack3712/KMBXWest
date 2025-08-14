@@ -307,8 +307,8 @@ const About = () => {
                 </Button>
               </Link>
               <Link href="/gallery">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-earth-primary font-semibold px-8 py-4">
-                  View Our Gallery
+                <Button size="lg" className="bg-gradient-to-r from-amber-500 via-orange-500 to-yellow-500 text-white hover:from-yellow-400 hover:via-orange-400 hover:to-amber-400 font-bold px-10 py-4 shadow-xl border-2 border-white/30 transform hover:scale-105 transition-all duration-300">
+                  🎨 View Our Gallery
                 </Button>
               </Link>
             </div>
