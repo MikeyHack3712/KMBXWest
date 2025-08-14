@@ -1,3 +1,5 @@
+import adudioImage from '@assets/adudio-624-elevation-1_1755136137152.webp';
+
 export interface HomeData {
   id: string;
   name: string;
@@ -299,7 +301,7 @@ export const homes: HomeData[] = [
     bedrooms: 4,
     bathrooms: 3,
     squareFeet: 2400,
-    image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: adudioImage,
     features: ['Wood Siding', 'Stone Accents', 'Large Windows', 'Tropical Design', 'Modern Architecture'],
     deliveryTime: '16-20 weeks',
     energyRating: 'A+',
