@@ -286,5 +286,23 @@ export const homes: HomeData[] = [
     deliveryTime: '8-12 weeks',
     energyRating: 'A+',
     customizable: true
+  },
+  {
+    id: 'adudio',
+    name: 'Contemporary Tropical',
+    description: 'Modern two-story home with wood siding, stone accents, and large windows surrounded by tropical landscaping.',
+    type: 'modular',
+    category: 'luxury',
+    architecturalStyle: 'contemporary',
+    size: 'large',
+    price: 320000,
+    bedrooms: 4,
+    bathrooms: 3,
+    squareFeet: 2400,
+    image: '/attached_assets/adudio-624-elevation-1_1755131764485.webp',
+    features: ['Wood Siding', 'Stone Accents', 'Large Windows', 'Tropical Design', 'Modern Architecture'],
+    deliveryTime: '16-20 weeks',
+    energyRating: 'A+',
+    customizable: true
   }
 ];
