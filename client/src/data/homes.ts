@@ -288,7 +288,7 @@ export const homes: HomeData[] = [
     customizable: true
   },
   {
-    id: 'adudio',
+    id: 'adudio624',
     name: 'Contemporary Tropical',
     description: 'Modern two-story home with wood siding, stone accents, and large windows surrounded by tropical landscaping.',
     type: 'modular',
@@ -299,7 +299,7 @@ export const homes: HomeData[] = [
     bedrooms: 4,
     bathrooms: 3,
     squareFeet: 2400,
-    image: '/attached_assets/adudio-624-elevation-1_1755131764485.webp',
+    image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     features: ['Wood Siding', 'Stone Accents', 'Large Windows', 'Tropical Design', 'Modern Architecture'],
     deliveryTime: '16-20 weeks',
     energyRating: 'A+',
