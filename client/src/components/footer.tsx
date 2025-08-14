@@ -80,6 +80,17 @@ const Footer = () => {
             <p className="text-gray-600 text-sm">
               © 2025 KMBX West. All rights reserved.
             </p>
+            <p className="text-gray-500 text-xs mt-1">
+              Powered by{' '}
+              <a 
+                href="https://primorpho.com" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-earth-primary hover:text-earth-secondary transition-colors duration-300"
+              >
+                primorpho.com
+              </a>
+            </p>
           </div>
 
           {/* Legal Links */}
