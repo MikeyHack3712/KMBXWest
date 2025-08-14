@@ -25,44 +25,7 @@ const Contact = () => {
         </motion.div>
 
         <div className="max-w-2xl mx-auto">
-          {/* Contact Information */}
-          <motion.div 
-            className="bg-white rounded-2xl shadow-xl p-8"
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Contact Information</h2>
-            
-            <div className="space-y-6">
-              <div className="flex items-center space-x-4">
-                <Phone className="h-6 w-6 text-earth-primary" />
-                <div>
-                  <p className="font-semibold text-gray-900">Phone</p>
-                  <a 
-                    href="tel:8003150242"
-                    className="text-earth-primary hover:text-earth-secondary transition-colors duration-300 text-lg font-medium"
-                  >
-                    (800) 315-0242
-                  </a>
-                </div>
-              </div>
 
-
-
-
-            </div>
-
-            <div className="mt-8 pt-6 border-t border-gray-200">
-              <Button 
-                onClick={handleCall}
-                className="w-full bg-earth-primary hover:bg-earth-secondary text-white flex items-center justify-center gap-2"
-              >
-                <Phone className="h-4 w-4" />
-                Call Now
-              </Button>
-            </div>
-          </motion.div>
 
 
         </div>
