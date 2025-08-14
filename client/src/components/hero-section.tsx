@@ -117,9 +117,12 @@ const HeroSection = () => {
         >
           <Link href="/gallery">
             <Button 
-              className="w-full sm:w-auto bg-gradient-to-r from-earth-primary to-earth-secondary text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              className="w-full sm:w-auto bg-gradient-to-r from-amber-500 via-orange-500 to-yellow-500 text-white px-8 sm:px-10 py-4 sm:py-5 rounded-full text-lg sm:text-xl font-bold hover:shadow-2xl transition-all duration-300 transform hover:scale-110 shadow-lg border-2 border-white/30 relative overflow-hidden group"
             >
-              View Project Gallery
+              <span className="relative z-10 flex items-center gap-2">
+                🎨 View Gallery
+              </span>
+              <div className="absolute inset-0 bg-gradient-to-r from-yellow-400 via-orange-400 to-amber-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </Button>
           </Link>
           <Link href="/about">
