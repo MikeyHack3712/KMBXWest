@@ -139,11 +139,11 @@ const PrivacyPolicy = () => {
             If you have any questions about this Privacy Policy or how we handle your personal information, please contact us.
           </p>
           <div className="flex flex-col md:flex-row gap-4 justify-center items-center">
-            <a href="mailto:privacy@kmbxwest.com" className="text-white hover:text-white/80 transition-colors">
-              privacy@kmbxwest.com
+            <a href="mailto:rod@kmbxwest.com" className="text-white hover:text-white/80 transition-colors" data-testid="link-email">
+              rod@kmbxwest.com
             </a>
             <div className="hidden md:block w-1 h-1 bg-white/40 rounded-full"></div>
-            <a href="tel:+18003150242" className="text-white hover:text-white/80 transition-colors">
+            <a href="tel:+18003150242" className="text-white hover:text-white/80 transition-colors" data-testid="link-phone">
               (800) 315-0242
             </a>
           </div>

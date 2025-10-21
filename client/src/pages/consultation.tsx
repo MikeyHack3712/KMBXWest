@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Phone } from 'lucide-react';
+import { Phone, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Consultation = () => {
@@ -31,34 +31,47 @@ const Consultation = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <div className="mb-8">
-            <Phone className="h-16 w-16 text-earth-primary mx-auto mb-4" />
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Call Us Today
+              Get In Touch
             </h2>
             <p className="text-lg text-gray-600 mb-8">
               Speak directly with our modular home specialists to discuss your project, timeline, and budget.
             </p>
           </div>
 
-          <div className="mb-8">
-            <a 
-              href="tel:8003150242"
-              className="text-4xl md:text-5xl font-bold text-earth-primary hover:text-earth-secondary transition-colors duration-300"
-            >
-              (800) 315-0242
-            </a>
+          <div className="grid md:grid-cols-2 gap-8 mb-8">
+            <div className="flex flex-col items-center">
+              <Phone className="h-12 w-12 text-earth-primary mb-3" />
+              <p className="text-gray-600 mb-2">Phone</p>
+              <a 
+                href="tel:8003150242"
+                className="text-2xl font-bold text-earth-primary hover:text-earth-secondary transition-colors duration-300"
+                data-testid="link-phone"
+              >
+                (800) 315-0242
+              </a>
+            </div>
+            <div className="flex flex-col items-center">
+              <Mail className="h-12 w-12 text-earth-primary mb-3" />
+              <p className="text-gray-600 mb-2">Email</p>
+              <a 
+                href="mailto:rod@kmbxwest.com"
+                className="text-2xl font-bold text-earth-primary hover:text-earth-secondary transition-colors duration-300"
+                data-testid="link-email"
+              >
+                rod@kmbxwest.com
+              </a>
+            </div>
           </div>
 
           <Button 
             onClick={handleCall}
             size="lg"
-            className="bg-earth-primary hover:bg-earth-secondary text-white px-8 py-4 text-lg mb-8"
+            className="bg-earth-primary hover:bg-earth-secondary text-white px-8 py-4 text-lg"
           >
             <Phone className="h-5 w-5 mr-2" />
             Call Now
           </Button>
-
-
         </motion.div>
       </div>
     </div>
