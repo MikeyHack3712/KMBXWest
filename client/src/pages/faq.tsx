@@ -26,7 +26,7 @@ const FAQ = () => {
     },
     {
       question: "Are floor plans available for Modular home buyers to see?",
-      answer: "There are state approved floor plans a home buyer can see and review. As well, customizations and modifications are possible to the floor plans, finishes, and other amenities, but may include additional costs."
+      answer: "There are floor plans a home buyer can see and review. As well, customizations and modifications are possible to the floor plans, finishes, and other amenities, but may include additional costs."
     },
     {
       question: "Can you finance a Modular home?",

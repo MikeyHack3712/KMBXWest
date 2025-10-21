@@ -25,9 +25,38 @@ const Contact = () => {
         </motion.div>
 
         <div className="max-w-2xl mx-auto">
-
-
-
+          <motion.div 
+            className="bg-white rounded-2xl shadow-lg p-8 mb-8"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
+            <div className="text-center">
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Contact Information</h2>
+              <div className="space-y-4">
+                <div>
+                  <p className="text-gray-600 mb-2">Email</p>
+                  <a 
+                    href="mailto:rod@kmbxwest.com" 
+                    className="text-lg font-semibold text-earth-primary hover:text-earth-secondary transition-colors"
+                    data-testid="link-email"
+                  >
+                    rod@kmbxwest.com
+                  </a>
+                </div>
+                <div>
+                  <p className="text-gray-600 mb-2">Phone</p>
+                  <a 
+                    href="tel:8003150242" 
+                    className="text-lg font-semibold text-earth-primary hover:text-earth-secondary transition-colors"
+                    data-testid="link-phone"
+                  >
+                    (800) 315-0242
+                  </a>
+                </div>
+              </div>
+            </div>
+          </motion.div>
         </div>
 
         {/* Call to Action */}
